@@ -224,3 +224,87 @@
     flex: 1 1 220px;
   }
 }
+
+/* ---------- Oefeningen ---------- */
+.exercise-page {
+  max-width: 1200px;
+  text-align: left;
+}
+
+.exercise-page h1,
+.exercise-page .text-center {
+  text-align: center;
+}
+
+.exercise-chips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+}
+
+.exercise-card {
+  cursor: pointer;
+  transition: transform 0.12s ease, box-shadow 0.12s ease;
+  background: #fff;
+}
+
+.exercise-card:hover,
+.exercise-card:focus-visible {
+  transform: translateY(-2px);
+  box-shadow: 0 0.5rem 1rem rgba(0, 0, 0, 0.12) !important;
+}
+
+.exercise-goal {
+  display: -webkit-box;
+  -webkit-line-clamp: 3;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+}
+
+.exercise-detail {
+  text-align: left;
+}
+
+.exercise-detail ul,
+.exercise-detail ol {
+  padding-left: 1.25rem;
+}
+
+.exercise-detail li {
+  margin-bottom: 0.25rem;
+}
+
+.exercise-detail ul.exercise-links {
+  list-style: none;
+  padding-left: 0;
+}
+
+.exercise-figures {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 0.75rem;
+  margin-bottom: 0.75rem;
+}
+
+.exercise-figure {
+  margin: 0;
+}
+
+.exercise-figure img {
+  width: 100%;
+  height: auto;
+  border-radius: 0.5rem;
+  border: 1px solid #dee2e6;
+}
+
+@media (max-width: 576px) {
+  .exercise-chips {
+    flex-wrap: nowrap;
+    overflow-x: auto;
+    padding-bottom: 0.25rem;
+    -webkit-overflow-scrolling: touch;
+  }
+  .exercise-chips .btn {
+    white-space: nowrap;
+  }
+}
