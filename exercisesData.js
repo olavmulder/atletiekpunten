@@ -35,6 +35,7 @@ const CATEGORIES = {
   kracht:       { label: "Kracht",       icon: "🏋️", kleur: "dark" },
   techniek:     { label: "Techniek",     icon: "🎯", kleur: "primary" },
   cues:         { label: "Cue's",         icon: "💬", kleur: "secondary" },
+  loopscholing: { label: "Loopscholing",  icon: "🏃", kleur: "success" },
 };
 
 const EVENT_GROUPS = {
@@ -54,7 +55,7 @@ const EXERCISES = [
   {
     id: "a-skip",
     naam: "A-skip",
-    categorie: "snelheid",
+    categorie: "loopscholing",
     onderdelen: ["sprint", "horden", "algemeen"],
     doel: "Aanleren van een actieve, hoge knieheffing en snelle voetplaatsing onder het lichaam. Basis voor een goede sprintactie.",
     materiaal: ["Lijn of kegels voor 20 m"],
@@ -119,7 +120,7 @@ const EXERCISES = [
     categorie: "plyometrics",
     onderdelen: ["algemeen", "hoog", "ver"],
     doel: "Ontwikkelen van sprongkracht en coördinatie door opeenvolgende sprongen over lage horden.",
-    materiaal: ["4–6 lage horden of minihorden (15–30 cm)", "Mat of gras"],
+    materiaal: ["4–6 Lage horden of minihorden (15–30 cm)", "Mat of gras"],
     variaties: [
       "Makkelijker: lagere hoogte of afstand verkleinen",
       "Moeilijker: éénbenig, of horden steeds iets hoger",
@@ -189,7 +190,7 @@ const EXERCISES = [
     coaching: [
       "Romp stabiel houden, alleen het been beweegt",
       "Cirkel zo groot mogelijk maar zonder compensatie in de rug",
-      "8–10 per richting per been",
+      "8–10 Per richting per been",
     ],
     niveau: "Alle niveaus",
     resources: [],
@@ -217,12 +218,12 @@ const EXERCISES = [
   },
   {
   "id": "x-afstand-in-x-richting",
-  "naam": "x afstand in x richting",
+  "naam": "X afstand in x richting",
   "categorie": "snelheid",
   "onderdelen": [
     "algemeen"
   ],
-  "doel": "raise, harstlag omhoog, lichmaastemperatuur omhoog etc.",
+  "doel": "Raise, harstlag omhoog, lichmaastemperatuur omhoog etc.",
   "materiaal": [],
   "variaties": [],
   "coaching": [],
@@ -231,12 +232,12 @@ const EXERCISES = [
 },
   {
   "id": "palen-tikken",
-  "naam": "palen tikken",
+  "naam": "Palen tikken",
   "categorie": "snelheid",
   "onderdelen": [
     "algemeen"
   ],
-  "doel": "raise, harstlag omhoog, lichmaastemperatuur omhoog etc.",
+  "doel": "Raise, harstlag omhoog, lichmaastemperatuur omhoog etc.",
   "materiaal": [],
   "variaties": [],
   "coaching": [],
@@ -245,12 +246,12 @@ const EXERCISES = [
 },
   {
   "id": "dobbel-steen",
-  "naam": "dobbel steen",
+  "naam": "Dobbel steen",
   "categorie": "snelheid",
   "onderdelen": [
     "algemeen"
   ],
-  "doel": "raise, harstlag omhoog, lichmaastemperatuur omhoog etc.",
+  "doel": "Raise, harstlag omhoog, lichmaastemperatuur omhoog etc.",
   "materiaal": [],
   "variaties": [],
   "coaching": [],
@@ -259,12 +260,12 @@ const EXERCISES = [
 },
   {
   "id": "stofzuiger",
-  "naam": "stofzuiger",
+  "naam": "Stofzuiger",
   "categorie": "snelheid",
   "onderdelen": [
     "algemeen"
   ],
-  "doel": "raise, harstlag omhoog, lichmaastemperatuur omhoog etc.",
+  "doel": "Raise, harstlag omhoog, lichmaastemperatuur omhoog etc.",
   "materiaal": [],
   "variaties": [],
   "coaching": [],
@@ -273,12 +274,12 @@ const EXERCISES = [
 },
   {
   "id": "kaarttrekken",
-  "naam": "kaarttrekken",
+  "naam": "Kaarttrekken",
   "categorie": "snelheid",
   "onderdelen": [
     "algemeen"
   ],
-  "doel": "raise, harstlag omhoog, lichmaastemperatuur omhoog etc.",
+  "doel": "Raise, harstlag omhoog, lichmaastemperatuur omhoog etc.",
   "materiaal": [],
   "variaties": [],
   "coaching": [],
@@ -287,12 +288,12 @@ const EXERCISES = [
 },
   {
   "id": "joggen-draaien",
-  "naam": "joggen + draaien",
+  "naam": "Joggen + draaien",
   "categorie": "snelheid",
   "onderdelen": [
     "algemeen"
   ],
-  "doel": "raise, harstlag omhoog, lichmaastemperatuur omhoog etc.",
+  "doel": "Raise, harstlag omhoog, lichmaastemperatuur omhoog etc.",
   "materiaal": [],
   "variaties": [],
   "coaching": [],
@@ -306,7 +307,7 @@ const EXERCISES = [
   "onderdelen": [
     "algemeen"
   ],
-  "doel": "raise, harstlag omhoog, lichmaastemperatuur omhoog etc. + specifieke loopscholing",
+  "doel": "Raise, harstlag omhoog, lichmaastemperatuur omhoog etc. + specifieke loopscholing",
   "materiaal": [],
   "variaties": [],
   "coaching": [],
@@ -320,7 +321,7 @@ const EXERCISES = [
   "onderdelen": [
     "algemeen"
   ],
-  "doel": "raise, harstlag omhoog, lichmaastemperatuur omhoog etc. beetje coordinatie",
+  "doel": "Raise, harstlag omhoog, lichmaastemperatuur omhoog etc. beetje coordinatie",
   "materiaal": [],
   "variaties": [],
   "coaching": [],
@@ -329,12 +330,12 @@ const EXERCISES = [
 },
   {
   "id": "vierkant-sprint",
-  "naam": "vierkant sprint",
+  "naam": "Vierkant sprint",
   "categorie": "snelheid",
   "onderdelen": [
     "algemeen"
   ],
-  "doel": "ren rondje om vierkant, bij jou pion naar binnen naar het midden. Wie is als eerste in het midden?",
+  "doel": "Ren rondje om vierkant, bij jou pion naar binnen naar het midden. Wie is als eerste in het midden?",
   "materiaal": [],
   "variaties": [],
   "coaching": [],
@@ -343,39 +344,39 @@ const EXERCISES = [
 },
   {
   "id": "in-drie-tal-oefeningen-doen-over-een-stuk-van-10m",
-  "naam": "in drie tal oefeningen doen over een stuk van 10m",
+  "naam": "In drie tal oefeningen doen over een stuk van 10m",
   "categorie": "techniek",
   "onderdelen": [
     "algemeen"
   ],
-  "doel": "raise, activate & mobilise, aeroob door korte wacht tijd",
+  "doel": "Raise, activate & mobilise, aeroob door korte wacht tijd",
   "materiaal": [],
   "variaties": [],
   "coaching": [
-    "doe kracht, coordinatie(ritmes etc), statbiliteit, mobiliteit, plyo reactiviteit."
+    "Doe kracht, coordinatie(ritmes etc), statbiliteit, mobiliteit, plyo reactiviteit."
   ],
   "niveau": "Alle niveaus",
   "resources": []
 },
   {
   "id": "elke-atleet-krijg-drie-pionnen",
-  "naam": "elke atleet krijg drie pionnen",
+  "naam": "Elke atleet krijg drie pionnen",
   "categorie": "techniek",
   "onderdelen": [
     "algemeen"
   ],
-  "doel": "raise, activate & mobilise, aeroob door korte wacht tijd",
+  "doel": "Raise, activate & mobilise, aeroob door korte wacht tijd",
   "materiaal": [],
   "variaties": [],
   "coaching": [
-    "— raise",
-    "trippeling, vooruit achteruit skippings slalom .",
+    "— Raise",
+    "Trippeling, vooruit achteruit skippings slalom .",
     "Over kruis skippings",
-    "— activate",
-    "plyo, hink stil squat sprongen.",
+    "— Activate",
+    "Plyo, hink stil squat sprongen.",
     "SL squat. 123 skip stil.",
-    "— mobiliseren",
-    "crawls & deep range squats.",
+    "— Mobiliseren",
+    "Crawls & deep range squats.",
     "Lat leg raise vanaf op 1 been staan"
   ],
   "niveau": "Alle niveaus",
@@ -383,12 +384,12 @@ const EXERCISES = [
 },
   {
   "id": "hoepels-in-raster",
-  "naam": "hoepels in raster",
+  "naam": "Hoepels in raster",
   "categorie": "techniek",
   "onderdelen": [
     "algemeen"
   ],
-  "doel": "raise, activate & mobilise.",
+  "doel": "Raise, activate & mobilise.",
   "materiaal": [],
   "variaties": [],
   "coaching": [
@@ -408,11 +409,11 @@ const EXERCISES = [
   "onderdelen": [
     "algemeen"
   ],
-  "doel": "raise, activate & mobilise.",
+  "doel": "Raise, activate & mobilise.",
   "materiaal": [],
   "variaties": [],
   "coaching": [
-    "gebruiken voor frequentie, vooruit zijwaarts ritmes, achteruit trippeling.",
+    "Gebruiken voor frequentie, vooruit zijwaarts ritmes, achteruit trippeling.",
     "Hink stil, squat sprongen etc. 1 benig skips"
   ],
   "niveau": "Alle niveaus",
@@ -420,12 +421,12 @@ const EXERCISES = [
 },
   {
   "id": "estafette-treintje-inc-loopscholing",
-  "naam": "estafette treintje inc loopscholing",
+  "naam": "Estafette treintje inc loopscholing",
   "categorie": "techniek",
   "onderdelen": [
     "algemeen"
   ],
-  "doel": "treintje; bunny, skippings, scharen, fast legs etc, open sluit, borst crawl, deed bug, SL squat, hink stil, kikkersprong. Combineer snelheid in treintje met reactie",
+  "doel": "Treintje; bunny, skippings, scharen, fast legs etc, open sluit, borst crawl, deed bug, SL squat, hink stil, kikkersprong. Combineer snelheid in treintje met reactie",
   "materiaal": [],
   "variaties": [],
   "coaching": [],
@@ -434,12 +435,12 @@ const EXERCISES = [
 },
   {
   "id": "in-drietal-2-doen-kracht-1-doet-8tje-rondom-de-andere-twee",
-  "naam": "in drietal; 2 doen kracht, 1 doet 8’tje rondom de andere twee",
+  "naam": "In drietal; 2 doen kracht, 1 doet 8’tje rondom de andere twee",
   "categorie": "techniek",
   "onderdelen": [
     "algemeen"
   ],
-  "doel": "raise, activate & mobilise.",
+  "doel": "Raise, activate & mobilise.",
   "materiaal": [],
   "variaties": [],
   "coaching": [],
@@ -448,12 +449,12 @@ const EXERCISES = [
 },
   {
   "id": "medbal-mijnen-veld",
-  "naam": "medbal mijnen veld",
+  "naam": "Medbal mijnen veld",
   "categorie": "techniek",
   "onderdelen": [
     "algemeen"
   ],
-  "doel": "algemene atletische ontwikkeling",
+  "doel": "Algemene atletische ontwikkeling",
   "materiaal": [],
   "variaties": [],
   "coaching": [],
@@ -462,12 +463,12 @@ const EXERCISES = [
 },
   {
   "id": "heen-terug-en-bij-terugkomst-oefening",
-  "naam": "heen terug en bij terugkomst oefening",
+  "naam": "Heen terug en bij terugkomst oefening",
   "categorie": "techniek",
   "onderdelen": [
     "algemeen"
   ],
-  "doel": "algemene atletische ontwikkeling",
+  "doel": "Algemene atletische ontwikkeling",
   "materiaal": [],
   "variaties": [],
   "coaching": [],
@@ -476,12 +477,12 @@ const EXERCISES = [
 },
   {
   "id": "matjes-op-plek-in-een-vierkant",
-  "naam": "matjes op plek in een vierkant",
+  "naam": "Matjes op plek in een vierkant",
   "categorie": "techniek",
   "onderdelen": [
     "algemeen"
   ],
-  "doel": "algemene atletische ontwikkeling",
+  "doel": "Algemene atletische ontwikkeling",
   "materiaal": [],
   "variaties": [],
   "coaching": [
@@ -498,12 +499,12 @@ const EXERCISES = [
 },
   {
   "id": "2-rijen-van-matjes-of-op-gras-en-dan-de-matjes-verplaatsen-voor-pionnen",
-  "naam": "2 rijen van matjes of op gras en dan de matjes verplaatsen voor pionnen;",
+  "naam": "2 Rijen van matjes of op gras en dan de matjes verplaatsen voor pionnen;",
   "categorie": "techniek",
   "onderdelen": [
     "algemeen"
   ],
-  "doel": "algemene atletische ontwikkeling",
+  "doel": "Algemene atletische ontwikkeling",
   "materiaal": [],
   "variaties": [],
   "coaching": [],
@@ -517,7 +518,7 @@ const EXERCISES = [
   "onderdelen": [
     "algemeen"
   ],
-  "doel": "algemene atletische ontwikkeling",
+  "doel": "Algemene atletische ontwikkeling",
   "materiaal": [],
   "variaties": [],
   "coaching": [
@@ -539,7 +540,7 @@ const EXERCISES = [
   "onderdelen": [
     "algemeen"
   ],
-  "doel": "algemene atletische ontwikkeling",
+  "doel": "Algemene atletische ontwikkeling",
   "materiaal": [],
   "variaties": [],
   "coaching": [],
@@ -548,12 +549,12 @@ const EXERCISES = [
 },
   {
   "id": "blokken-plaaten-in-vierkant-aan-elkaar-gesloten-met-gaten-in-de-hoeken",
-  "naam": "blokken/ plaaten in vierkant aan elkaar gesloten met gaten in de hoeken",
+  "naam": "Blokken/ plaaten in vierkant aan elkaar gesloten met gaten in de hoeken",
   "categorie": "techniek",
   "onderdelen": [
     "algemeen"
   ],
-  "doel": "algemene atletische ontwikkeling",
+  "doel": "Algemene atletische ontwikkeling",
   "materiaal": [],
   "variaties": [],
   "coaching": [
@@ -570,12 +571,12 @@ const EXERCISES = [
 },
   {
   "id": "op-de-grote-blokken-platen-in-een-rij-met-gaten-er-tussen",
-  "naam": "op de grote blokken/platen in een rij met gaten er tussen;",
+  "naam": "Op de grote blokken/platen in een rij met gaten er tussen;",
   "categorie": "techniek",
   "onderdelen": [
     "algemeen"
   ],
-  "doel": "algemene atletische ontwikkeling",
+  "doel": "Algemene atletische ontwikkeling",
   "materiaal": [],
   "variaties": [],
   "coaching": [
@@ -592,12 +593,12 @@ const EXERCISES = [
 },
   {
   "id": "breede-verhoging-zoals-step-up-of-dubbele-bank-met-een-gat-er-tussen-dus-twee-setjes",
-  "naam": "breede verhoging zoals step-up of dubbele bank. Met een gat er tussen. Dus twee setjes",
+  "naam": "Breede verhoging zoals step-up of dubbele bank. Met een gat er tussen. Dus twee setjes",
   "categorie": "techniek",
   "onderdelen": [
     "algemeen"
   ],
-  "doel": "algemene atletische ontwikkeling",
+  "doel": "Algemene atletische ontwikkeling",
   "materiaal": [],
   "variaties": [],
   "coaching": [
@@ -619,7 +620,7 @@ const EXERCISES = [
   "onderdelen": [
     "algemeen"
   ],
-  "doel": "algemene atletische ontwikkeling",
+  "doel": "Algemene atletische ontwikkeling",
   "materiaal": [],
   "variaties": [],
   "coaching": [
@@ -641,7 +642,7 @@ const EXERCISES = [
   "onderdelen": [
     "algemeen"
   ],
-  "doel": "algemene atletische ontwikkeling",
+  "doel": "Algemene atletische ontwikkeling",
   "materiaal": [],
   "variaties": [],
   "coaching": [
@@ -659,11 +660,11 @@ const EXERCISES = [
   {
   "id": "tennisbal",
   "naam": "Tennisbal",
-  "categorie": "techniek",
+  "categorie": "loopscholing",
   "onderdelen": [
     "algemeen"
   ],
-  "doel": "algemene atletische ontwikkeling",
+  "doel": "Algemene atletische ontwikkeling",
   "materiaal": [],
   "variaties": [],
   "coaching": [
@@ -692,7 +693,7 @@ const EXERCISES = [
   "onderdelen": [
     "algemeen"
   ],
-  "doel": "algemene atletische ontwikkeling",
+  "doel": "Algemene atletische ontwikkeling",
   "materiaal": [],
   "variaties": [],
   "coaching": [
@@ -714,7 +715,7 @@ const EXERCISES = [
   "onderdelen": [
     "algemeen"
   ],
-  "doel": "algemene atletische ontwikkeling met na druk op ritme & mobiliteit",
+  "doel": "Algemene atletische ontwikkeling met na druk op ritme & mobiliteit",
   "materiaal": [],
   "variaties": [],
   "coaching": [
@@ -731,7 +732,7 @@ const EXERCISES = [
 },
   {
   "id": "5-gele-hekjes-op-6-ft-achter-elkaar-in-vier-vijf-banen-naast-elkaar",
-  "naam": "5 gele hekjes op 6 ft achter elkaar in vier/vijf banen naast elkaar",
+  "naam": "5 Gele hekjes op 6 ft achter elkaar in vier/vijf banen naast elkaar",
   "categorie": "techniek",
   "onderdelen": [
     "algemeen"
@@ -802,7 +803,7 @@ const EXERCISES = [
   "onderdelen": [
     "algemeen"
   ],
-  "doel": "hekjes op 3meter, ieder bij een hekje met 1 er tussen. \nOefeningen: \ntrippeling kniehef, aap loop in achtje\nzijwaarts aansluit/vooruit&achteruit dribbel tussen hekjes bunny/hink over en terug over hekje \nop de plek; split springen over hekje, double feet mountain climbers",
+  "doel": "Hekjes op 3meter, ieder bij een hekje met 1 er tussen. \nOefeningen: \ntrippeling kniehef, aap loop in achtje\nzijwaarts aansluit/vooruit&achteruit dribbel tussen hekjes bunny/hink over en terug over hekje \nop de plek; split springen over hekje, double feet mountain climbers",
   "materiaal": [],
   "variaties": [],
   "coaching": [
@@ -885,12 +886,12 @@ const EXERCISES = [
 },
   {
   "id": "blind-lopen",
-  "naam": "blind lopen",
+  "naam": "Blind lopen",
   "categorie": "snelheid",
   "onderdelen": [
     "algemeen"
   ],
-  "doel": "wandel en dribbel met ogen dicht ander stuurt bij met commando’s, die loopt er achter",
+  "doel": "Wandel en dribbel met ogen dicht ander stuurt bij met commando’s, die loopt er achter",
   "materiaal": [],
   "variaties": [],
   "coaching": [],
@@ -904,7 +905,7 @@ const EXERCISES = [
   "onderdelen": [
     "algemeen"
   ],
-  "doel": "fluit bal naar elkaar gooien terwijl je blijft rennen, lekker random op gras.",
+  "doel": "Fluit bal naar elkaar gooien terwijl je blijft rennen, lekker random op gras.",
   "materiaal": [],
   "variaties": [],
   "coaching": [],
@@ -918,7 +919,7 @@ const EXERCISES = [
   "onderdelen": [
     "algemeen"
   ],
-  "doel": "op op af af\nplyo->twee op, gesplitst af. \nLower body kracht-> Sl Step down. Splitsprongen. Step up sprongen. Bridge\nUpper body-> push up, op op af af, triceps dips. Handen op, over weer springen.",
+  "doel": "Op op af af\nplyo->twee op, gesplitst af. \nLower body kracht-> Sl Step down. Splitsprongen. Step up sprongen. Bridge\nUpper body-> push up, op op af af, triceps dips. Handen op, over weer springen.",
   "materiaal": [],
   "variaties": [],
   "coaching": [],
@@ -954,7 +955,7 @@ const EXERCISES = [
   "onderdelen": [
     "algemeen"
   ],
-  "doel": "--medbal vanuit zit met gestrekte benen over hoofd werpen\n--Op 1 been gooien\n--vanaf de knieen met rechte rug.\n--vanuit splitsprong houden\n--Onder je benen door gooien\n--andere medbal stoot oefeningen\nCore / arm kracht\n--push-up met 1 hand op de bal\n--side plank / plank met medbal (rollen of handen op de bal)\n--1 voet op de bal, andere knie naar voor",
+  "doel": "--Medbal vanuit zit met gestrekte benen over hoofd werpen\n--Op 1 been gooien\n--vanaf de knieen met rechte rug.\n--vanuit splitsprong houden\n--Onder je benen door gooien\n--andere medbal stoot oefeningen\nCore / arm kracht\n--push-up met 1 hand op de bal\n--side plank / plank met medbal (rollen of handen op de bal)\n--1 voet op de bal, andere knie naar voor",
   "materiaal": [],
   "variaties": [],
   "coaching": [
@@ -976,7 +977,7 @@ const EXERCISES = [
   "onderdelen": [
     "algemeen"
   ],
-  "doel": "--push-up sprongen over het hekjes\n--ligsteun over het hekje stappen met handen(vooruit & zijwaarts)\n--om gekeerde ligsteun, met voeten over hekje stappen\n--DL/SL hip trust hops over het hekjes\n--side plank over het hekje\n--plank met voeten hoppen over hekje(DL/SL)\n--splitspronge over het hekje\n--uitvals pas hold met twist daarna wissel over hekje\n--bunny hup vooruit en achteruit, ook zijwaarts\n--hink stil op commando met handen gekruist op borst\n--hekje op voet vang op met ander voet\nLange rij makne van de hekjes\n--kniehef 2 voet per vak, hakken bil (miss in lekaars ritme)\n--lopen met handen Jesuz stijl, cycle kniehef achtig.",
+  "doel": "--Push-up sprongen over het hekjes\n--ligsteun over het hekje stappen met handen(vooruit & zijwaarts)\n--om gekeerde ligsteun, met voeten over hekje stappen\n--DL/SL hip trust hops over het hekjes\n--side plank over het hekje\n--plank met voeten hoppen over hekje(DL/SL)\n--splitspronge over het hekje\n--uitvals pas hold met twist daarna wissel over hekje\n--bunny hup vooruit en achteruit, ook zijwaarts\n--hink stil op commando met handen gekruist op borst\n--hekje op voet vang op met ander voet\nLange rij makne van de hekjes\n--kniehef 2 voet per vak, hakken bil (miss in lekaars ritme)\n--lopen met handen Jesuz stijl, cycle kniehef achtig.",
   "materiaal": [],
   "variaties": [],
   "coaching": [
@@ -992,7 +993,7 @@ const EXERCISES = [
   "onderdelen": [
     "algemeen"
   ],
-  "doel": "cirkel van hoepels.\n-- in in out out\n--schaar \n--aansluit pas 2 voet in vak\n--Kikkersprongen overslaan\n--kikkersprong + reactie omhoog\n--jumping jacks\n--hink stil + sl squat\n--Bunnies. In out kan ook\n--hinken\n--bunnies met tussen hup\n--skippings met 3 ft per vak",
+  "doel": "Cirkel van hoepels.\n-- in in out out\n--schaar \n--aansluit pas 2 voet in vak\n--Kikkersprongen overslaan\n--kikkersprong + reactie omhoog\n--jumping jacks\n--hink stil + sl squat\n--Bunnies. In out kan ook\n--hinken\n--bunnies met tussen hup\n--skippings met 3 ft per vak",
   "materiaal": [],
   "variaties": [],
   "coaching": [
@@ -1008,7 +1009,7 @@ const EXERCISES = [
   "onderdelen": [
     "algemeen"
   ],
-  "doel": "leg hoepel neer in cirkel, hoe raise, activatie(kracht, reactiviteit, power), mobiliseren en (potentiate) hier in",
+  "doel": "Leg hoepel neer in cirkel, hoe raise, activatie(kracht, reactiviteit, power), mobiliseren en (potentiate) hier in",
   "materiaal": [],
   "variaties": [],
   "coaching": [],
@@ -1017,12 +1018,12 @@ const EXERCISES = [
 },
   {
   "id": "punten-tikkertje",
-  "naam": "punten tikkertje",
+  "naam": "Punten tikkertje",
   "categorie": "snelheid",
   "onderdelen": [
     "algemeen"
   ],
-  "doel": "raise, harstlag omhoog, lichmaastemperatuur omhoog etc. Fun, omgevings coordinatie",
+  "doel": "Raise, harstlag omhoog, lichmaastemperatuur omhoog etc. Fun, omgevings coordinatie",
   "materiaal": [],
   "variaties": [],
   "coaching": [],
@@ -1036,7 +1037,7 @@ const EXERCISES = [
   "onderdelen": [
     "algemeen"
   ],
-  "doel": "acclereren",
+  "doel": "Acclereren",
   "materiaal": [],
   "variaties": [],
   "coaching": [],
@@ -1050,7 +1051,7 @@ const EXERCISES = [
   "onderdelen": [
     "algemeen"
   ],
-  "doel": "2 tikkers houden elkaars handen vast",
+  "doel": "2 Tikkers houden elkaars handen vast",
   "materiaal": [],
   "variaties": [],
   "coaching": [],
@@ -1059,12 +1060,12 @@ const EXERCISES = [
 },
   {
   "id": "sloot-tikkertje",
-  "naam": "sloot tikkertje",
+  "naam": "Sloot tikkertje",
   "categorie": "snelheid",
   "onderdelen": [
     "algemeen"
   ],
-  "doel": "springen",
+  "doel": "Springen",
   "materiaal": [],
   "variaties": [],
   "coaching": [],
@@ -1073,12 +1074,12 @@ const EXERCISES = [
 },
   {
   "id": "kreeft-tikkertje",
-  "naam": "kreeft tikkertje",
+  "naam": "Kreeft tikkertje",
   "categorie": "snelheid",
   "onderdelen": [
     "algemeen"
   ],
-  "doel": "armen en core",
+  "doel": "Armen en core",
   "materiaal": [],
   "variaties": [],
   "coaching": [],
@@ -1092,7 +1093,7 @@ const EXERCISES = [
   "onderdelen": [
     "algemeen"
   ],
-  "doel": "samen werken",
+  "doel": "Samen werken",
   "materiaal": [],
   "variaties": [],
   "coaching": [],
@@ -1101,12 +1102,12 @@ const EXERCISES = [
 },
   {
   "id": "60sec",
-  "naam": "60sec",
+  "naam": "60Sec",
   "categorie": "snelheid",
   "onderdelen": [
     "algemeen"
   ],
-  "doel": "acclereren",
+  "doel": "Acclereren",
   "materiaal": [],
   "variaties": [],
   "coaching": [],
@@ -1115,12 +1116,12 @@ const EXERCISES = [
 },
   {
   "id": "chinese-muur",
-  "naam": "chinese muur",
+  "naam": "Chinese muur",
   "categorie": "snelheid",
   "onderdelen": [
     "algemeen"
   ],
-  "doel": "fun",
+  "doel": "Fun",
   "materiaal": [],
   "variaties": [],
   "coaching": [],
@@ -1129,12 +1130,12 @@ const EXERCISES = [
 },
   {
   "id": "lintje-pakken",
-  "naam": "lintje pakken",
+  "naam": "Lintje pakken",
   "categorie": "snelheid",
   "onderdelen": [
     "algemeen"
   ],
-  "doel": "samen werken",
+  "doel": "Samen werken",
   "materiaal": [],
   "variaties": [],
   "coaching": [],
@@ -1143,12 +1144,12 @@ const EXERCISES = [
 },
   {
   "id": "horde-tikkertje",
-  "naam": "horde tikkertje",
+  "naam": "Horde tikkertje",
   "categorie": "snelheid",
   "onderdelen": [
     "algemeen"
   ],
-  "doel": "ritme",
+  "doel": "Ritme",
   "materiaal": [],
   "variaties": [],
   "coaching": [],
@@ -1157,12 +1158,12 @@ const EXERCISES = [
 },
   {
   "id": "enkel-tikkertje",
-  "naam": "enkel tikkertje",
+  "naam": "Enkel tikkertje",
   "categorie": "snelheid",
   "onderdelen": [
     "algemeen"
   ],
-  "doel": "armen en core",
+  "doel": "Armen en core",
   "materiaal": [],
   "variaties": [],
   "coaching": [],
@@ -1171,12 +1172,12 @@ const EXERCISES = [
 },
   {
   "id": "circle-tikkertje",
-  "naam": "circle tikkertje",
+  "naam": "Circle tikkertje",
   "categorie": "snelheid",
   "onderdelen": [
     "algemeen"
   ],
-  "doel": "reactie, accleratie",
+  "doel": "Reactie, accleratie",
   "materiaal": [],
   "variaties": [],
   "coaching": [],
@@ -1185,12 +1186,12 @@ const EXERCISES = [
 },
   {
   "id": "achteruit-ren-tik-tweetal",
-  "naam": "achteruit ren tik (tweetal)",
+  "naam": "Achteruit ren tik (tweetal)",
   "categorie": "snelheid",
   "onderdelen": [
     "algemeen"
   ],
-  "doel": "coordinatie & accleratie",
+  "doel": "Coordinatie & accleratie",
   "materiaal": [],
   "variaties": [],
   "coaching": [],
@@ -1199,12 +1200,12 @@ const EXERCISES = [
 },
   {
   "id": "ultimet-tikkertje",
-  "naam": "ultimet tikkertje",
+  "naam": "Ultimet tikkertje",
   "categorie": "snelheid",
   "onderdelen": [
     "algemeen"
   ],
-  "doel": "gewoon wat blokken, hekjes in het vak zetten als extra obstacel",
+  "doel": "Gewoon wat blokken, hekjes in het vak zetten als extra obstacel",
   "materiaal": [],
   "variaties": [],
   "coaching": [],
@@ -1232,7 +1233,7 @@ const EXERCISES = [
   "onderdelen": [
     "algemeen"
   ],
-  "doel": "explosiviteit benen armen & uithoudingsvermogen",
+  "doel": "Explosiviteit benen armen & uithoudingsvermogen",
   "materiaal": [],
   "variaties": [],
   "coaching": [],
@@ -1246,7 +1247,7 @@ const EXERCISES = [
   "onderdelen": [
     "algemeen"
   ],
-  "doel": "bal/speer, uithoudings vermogen",
+  "doel": "Bal/speer, uithoudings vermogen",
   "materiaal": [],
   "variaties": [],
   "coaching": [],
@@ -1260,7 +1261,7 @@ const EXERCISES = [
   "onderdelen": [
     "algemeen"
   ],
-  "doel": "balans door op 1 been te staan. Gooien vangen",
+  "doel": "Balans door op 1 been te staan. Gooien vangen",
   "materiaal": [],
   "variaties": [],
   "coaching": [],
@@ -1283,12 +1284,12 @@ const EXERCISES = [
 },
   {
   "id": "medbal-stoot-sprint",
-  "naam": "medbal stoot + sprint",
+  "naam": "Medbal stoot + sprint",
   "categorie": "techniek",
   "onderdelen": [
     "algemeen"
   ],
-  "doel": "sprint, accleratie en stoot explosiviteit",
+  "doel": "Sprint, accleratie en stoot explosiviteit",
   "materiaal": [],
   "variaties": [],
   "coaching": [],
@@ -1302,7 +1303,7 @@ const EXERCISES = [
   "onderdelen": [
     "algemeen"
   ],
-  "doel": "explosiviteit benen armen & uithoudingsvermogen",
+  "doel": "Explosiviteit benen armen & uithoudingsvermogen",
   "materiaal": [],
   "variaties": [],
   "coaching": [],
@@ -1311,12 +1312,12 @@ const EXERCISES = [
 },
   {
   "id": "medbal-lummelen",
-  "naam": "medbal lummelen",
+  "naam": "Medbal lummelen",
   "categorie": "techniek",
   "onderdelen": [
     "algemeen"
   ],
-  "doel": "arm kracht",
+  "doel": "Arm kracht",
   "materiaal": [],
   "variaties": [],
   "coaching": [],
@@ -1325,12 +1326,12 @@ const EXERCISES = [
 },
   {
   "id": "tennisbal-overgooien",
-  "naam": "tennisbal overgooien",
+  "naam": "Tennisbal overgooien",
   "categorie": "techniek",
   "onderdelen": [
     "algemeen"
   ],
-  "doel": "balans coordinatie",
+  "doel": "Balans coordinatie",
   "materiaal": [],
   "variaties": [],
   "coaching": [],
@@ -1344,7 +1345,7 @@ const EXERCISES = [
   "onderdelen": [
     "algemeen"
   ],
-  "doel": "werpen",
+  "doel": "Werpen",
   "materiaal": [],
   "variaties": [],
   "coaching": [],
@@ -1353,7 +1354,7 @@ const EXERCISES = [
 },
   {
   "id": "zware-bal-weggooien",
-  "naam": "zware bal weggooien",
+  "naam": "Zware bal weggooien",
   "categorie": "techniek",
   "onderdelen": [
     "algemeen"
@@ -1372,7 +1373,7 @@ const EXERCISES = [
   "onderdelen": [
     "algemeen"
   ],
-  "doel": "3v3 handbal. 1/2 passen max. Daarna gooien. Scoor in horde als doel",
+  "doel": "3V3 handbal. 1/2 passen max. Daarna gooien. Scoor in horde als doel",
   "materiaal": [],
   "variaties": [],
   "coaching": [],
@@ -1381,7 +1382,7 @@ const EXERCISES = [
 },
   {
   "id": "tennisen-met-handen",
-  "naam": "tennisen met handen",
+  "naam": "Tennisen met handen",
   "categorie": "techniek",
   "onderdelen": [
     "algemeen"
@@ -1400,7 +1401,7 @@ const EXERCISES = [
   "onderdelen": [
     "algemeen"
   ],
-  "doel": "springen & explosiviteit",
+  "doel": "Springen & explosiviteit",
   "materiaal": [],
   "variaties": [],
   "coaching": [],
@@ -1414,7 +1415,7 @@ const EXERCISES = [
   "onderdelen": [
     "algemeen"
   ],
-  "doel": "add kracht oefeningen",
+  "doel": "Add kracht oefeningen",
   "materiaal": [],
   "variaties": [],
   "coaching": [],
@@ -1424,11 +1425,11 @@ const EXERCISES = [
   {
   "id": "springtouw",
   "naam": "Springtouw",
-  "categorie": "plyometrics",
+  "categorie": "loopscholing",
   "onderdelen": [
     "algemeen"
   ],
-  "doel": "springtouw met z’n twee /drieen in een, kniehef, in groep slingeren",
+  "doel": "Springtouw met z’n twee /drieen in een, kniehef, in groep slingeren",
   "materiaal": [],
   "variaties": [],
   "coaching": [],
@@ -1437,12 +1438,12 @@ const EXERCISES = [
 },
   {
   "id": "voor-uit-naar-kleur-pion-achter-uit-terug",
-  "naam": "voor uit naar kleur pion, achter uit terug",
+  "naam": "Voor uit naar kleur pion, achter uit terug",
   "categorie": "snelheid",
   "onderdelen": [
     "algemeen"
   ],
-  "doel": "(de)accleraties, coördinatie",
+  "doel": "(De)accleraties, coördinatie",
   "materiaal": [],
   "variaties": [],
   "coaching": [],
@@ -1456,7 +1457,7 @@ const EXERCISES = [
   "onderdelen": [
     "algemeen"
   ],
-  "doel": "(de)accleraties, coördinatie",
+  "doel": "(De)accleraties, coördinatie",
   "materiaal": [],
   "variaties": [],
   "coaching": [],
@@ -1470,7 +1471,7 @@ const EXERCISES = [
   "onderdelen": [
     "algemeen"
   ],
-  "doel": "zijwaarts aansluit pas rennen. Bij tik stil staan in zijwaarts lunge hold, andere bevrijden je.",
+  "doel": "Zijwaarts aansluit pas rennen. Bij tik stil staan in zijwaarts lunge hold, andere bevrijden je.",
   "materiaal": [],
   "variaties": [],
   "coaching": [],
@@ -1479,12 +1480,12 @@ const EXERCISES = [
 },
   {
   "id": "chinese-muur-in-1v1-1v2",
-  "naam": "chinese muur in 1v1 / 1v2",
+  "naam": "Chinese muur in 1v1 / 1v2",
   "categorie": "snelheid",
   "onderdelen": [
     "algemeen"
   ],
-  "doel": "(de)accleraties, coördinatie",
+  "doel": "(De)accleraties, coördinatie",
   "materiaal": [],
   "variaties": [],
   "coaching": [],
@@ -1512,7 +1513,7 @@ const EXERCISES = [
   "onderdelen": [
     "algemeen"
   ],
-  "doel": "(de)accleraties, coördinatie",
+  "doel": "(De)accleraties, coördinatie",
   "materiaal": [],
   "variaties": [],
   "coaching": [],
@@ -1563,7 +1564,7 @@ const EXERCISES = [
 },
   {
   "id": "rubics-cube-relay",
-  "naam": "rubics cube relay",
+  "naam": "Rubics cube relay",
   "categorie": "snelheid",
   "onderdelen": [
     "algemeen"
@@ -1578,13 +1579,13 @@ const EXERCISES = [
   {
   "id": "a-switch-stil",
   "naam": "A-switch stil",
-  "categorie": "snelheid",
+  "categorie": "loopscholing",
   "onderdelen": [
     "sprint",
     "horden",
     "algemeen"
   ],
-  "doel": "snelle switch, front-side, enkel stiffness\nStabiliteit",
+  "doel": "Snelle switch, front-side, enkel stiffness\nStabiliteit",
   "materiaal": [],
   "variaties": [],
   "coaching": [
@@ -1598,13 +1599,13 @@ const EXERCISES = [
   {
   "id": "a-switch-continues-met-tussen-hupje",
   "naam": "A switch continues met tussen hupje",
-  "categorie": "snelheid",
+  "categorie": "loopscholing",
   "onderdelen": [
     "sprint",
     "horden",
     "algemeen"
   ],
-  "doel": "snelle switch, front-side, enkel stiffness",
+  "doel": "Snelle switch, front-side, enkel stiffness",
   "materiaal": [],
   "variaties": [],
   "coaching": [
@@ -1617,13 +1618,13 @@ const EXERCISES = [
   {
   "id": "a-switch-1-2",
   "naam": "A switch 1-2",
-  "categorie": "snelheid",
+  "categorie": "loopscholing",
   "onderdelen": [
     "sprint",
     "horden",
     "algemeen"
   ],
-  "doel": "snelle switch, front-side, enkel stiffness",
+  "doel": "Snelle switch, front-side, enkel stiffness",
   "materiaal": [],
   "variaties": [],
   "coaching": [
@@ -1636,13 +1637,13 @@ const EXERCISES = [
   {
   "id": "skipping-1-2-3-still",
   "naam": "Skipping 1-2-3 still",
-  "categorie": "snelheid",
+  "categorie": "loopscholing",
   "onderdelen": [
     "sprint",
     "horden",
     "algemeen"
   ],
-  "doel": "snelle switch, front-side, enkel stiffness",
+  "doel": "Snelle switch, front-side, enkel stiffness",
   "materiaal": [],
   "variaties": [],
   "coaching": [
@@ -1655,7 +1656,7 @@ const EXERCISES = [
   {
   "id": "korte-schaar",
   "naam": "Korte schaar",
-  "categorie": "snelheid",
+  "categorie": "loopscholing",
   "onderdelen": [
     "sprint",
     "horden",
@@ -1676,7 +1677,7 @@ const EXERCISES = [
   {
   "id": "lange-schaar",
   "naam": "Lange schaar",
-  "categorie": "snelheid",
+  "categorie": "loopscholing",
   "onderdelen": [
     "sprint",
     "horden",
@@ -1696,20 +1697,20 @@ const EXERCISES = [
 },
   {
   "id": "taps",
-  "naam": "taps",
-  "categorie": "snelheid",
+  "naam": "Taps",
+  "categorie": "loopscholing",
   "onderdelen": [
     "sprint",
     "horden",
     "algemeen"
   ],
-  "doel": "enkel stiffness",
+  "doel": "Enkel stiffness",
   "materiaal": [],
   "variaties": [],
   "coaching": [
-    "korte en hard de grond in.",
+    "Korte en hard de grond in.",
     "Coare aanspannen, recht op",
-    "gebruik ladder om snelheid te beperken"
+    "Gebruik ladder om snelheid te beperken"
   ],
   "niveau": "Alle niveaus",
   "resources": []
@@ -1717,13 +1718,13 @@ const EXERCISES = [
   {
   "id": "hink-kniehoog",
   "naam": "Hink, kniehoog,",
-  "categorie": "snelheid",
+  "categorie": "loopscholing",
   "onderdelen": [
     "sprint",
     "horden",
     "algemeen"
   ],
-  "doel": "enkel stiffness",
+  "doel": "Enkel stiffness",
   "materiaal": [],
   "variaties": [],
   "coaching": [
@@ -1736,7 +1737,7 @@ const EXERCISES = [
   {
   "id": "hoge-kniehef",
   "naam": "Hoge kniehef",
-  "categorie": "snelheid",
+  "categorie": "loopscholing",
   "onderdelen": [
     "sprint",
     "horden",
@@ -1755,7 +1756,7 @@ const EXERCISES = [
   {
   "id": "hoge-kniehef-op-tempo",
   "naam": "Hoge kniehef op tempo",
-  "categorie": "snelheid",
+  "categorie": "loopscholing",
   "onderdelen": [
     "sprint",
     "horden",
@@ -1775,7 +1776,7 @@ const EXERCISES = [
   {
   "id": "hoge-kniehef-op-tempo-met-sweeffase",
   "naam": "Hoge kniehef op tempo met sweeffase",
-  "categorie": "snelheid",
+  "categorie": "loopscholing",
   "onderdelen": [
     "sprint",
     "horden",
@@ -1795,7 +1796,7 @@ const EXERCISES = [
   {
   "id": "hoge-kniehef-op-tempo-met-hoge-frequentie",
   "naam": "Hoge kniehef op tempo met hoge frequentie",
-  "categorie": "snelheid",
+  "categorie": "loopscholing",
   "onderdelen": [
     "sprint",
     "horden",
@@ -1808,15 +1809,15 @@ const EXERCISES = [
     "Voet direct naar voor brengen.",
     "Hard de grond hameren.",
     "Behoud van grote front-side, niks gebeurt achter.",
-    "je mag een beetje doorzakken?"
+    "Je mag een beetje doorzakken?"
   ],
   "niveau": "Alle niveaus",
   "resources": []
 },
   {
   "id": "enkelingen",
-  "naam": "enkelingen",
-  "categorie": "snelheid",
+  "naam": "Enkelingen",
+  "categorie": "loopscholing",
   "onderdelen": [
     "sprint",
     "horden",
@@ -1826,7 +1827,7 @@ const EXERCISES = [
   "materiaal": [],
   "variaties": [],
   "coaching": [
-    "enkel spanning en blijf goed onder lichaam de grond grijpen.",
+    "Enkel spanning en blijf goed onder lichaam de grond grijpen.",
     "Voet dorisiflexed",
     "https://youtu.be/U40Lg8dwacY"
   ],
@@ -1841,8 +1842,8 @@ const EXERCISES = [
 },
   {
   "id": "over-de-kuiten",
-  "naam": "over de kuiten",
-  "categorie": "snelheid",
+  "naam": "Over de kuiten",
+  "categorie": "loopscholing",
   "onderdelen": [
     "sprint",
     "horden",
@@ -1852,7 +1853,7 @@ const EXERCISES = [
   "materiaal": [],
   "variaties": [],
   "coaching": [
-    "enkel spanning en blijf goed onder lichaam de grond grijpen.",
+    "Enkel spanning en blijf goed onder lichaam de grond grijpen.",
     "Voet dorisiflexed",
     "https://youtu.be/U40Lg8dwacY"
   ],
@@ -1867,8 +1868,8 @@ const EXERCISES = [
 },
   {
   "id": "cycle-kniehef",
-  "naam": "cycle kniehef",
-  "categorie": "snelheid",
+  "naam": "Cycle kniehef",
+  "categorie": "loopscholing",
   "onderdelen": [
     "sprint",
     "horden",
@@ -1878,7 +1879,7 @@ const EXERCISES = [
   "materiaal": [],
   "variaties": [],
   "coaching": [
-    "enkel spanning en blijf goed onder lichaam de grond grijpen.",
+    "Enkel spanning en blijf goed onder lichaam de grond grijpen.",
     "Voet dorisiflexed",
     "https://youtu.be/U40Lg8dwacY"
   ],
@@ -1894,7 +1895,7 @@ const EXERCISES = [
   {
   "id": "huppel-pendel",
   "naam": "Huppel pendel",
-  "categorie": "snelheid",
+  "categorie": "loopscholing",
   "onderdelen": [
     "sprint",
     "horden",
@@ -1913,7 +1914,7 @@ const EXERCISES = [
   {
   "id": "fast-legs",
   "naam": "Fast legs",
-  "categorie": "snelheid",
+  "categorie": "loopscholing",
   "onderdelen": [
     "sprint",
     "horden",
@@ -1932,7 +1933,7 @@ const EXERCISES = [
   {
   "id": "sprinters-uitvalspas",
   "naam": "Sprinters uitvalspas",
-  "categorie": "snelheid",
+  "categorie": "loopscholing",
   "onderdelen": [
     "sprint",
     "horden",
@@ -1950,7 +1951,7 @@ const EXERCISES = [
   {
   "id": "sl-stand-uitvalspas-hold-arm-swing",
   "naam": "SL stand / Uitvalspas hold – arm swing",
-  "categorie": "snelheid",
+  "categorie": "loopscholing",
   "onderdelen": [
     "sprint",
     "horden",
@@ -1960,7 +1961,7 @@ const EXERCISES = [
   "materiaal": [],
   "variaties": [],
   "coaching": [
-    "hand tot ogen, ellebogen hoog achter",
+    "Hand tot ogen, ellebogen hoog achter",
     "Voeg partner toe die handen op schouder hoogte heeft aan de achter kant kom tot daar"
   ],
   "niveau": "Alle niveaus",
@@ -1969,7 +1970,7 @@ const EXERCISES = [
   {
   "id": "a-march",
   "naam": "A-march",
-  "categorie": "snelheid",
+  "categorie": "loopscholing",
   "onderdelen": [
     "sprint",
     "horden",
@@ -1987,7 +1988,7 @@ const EXERCISES = [
   {
   "id": "b-skip",
   "naam": "B-skip",
-  "categorie": "snelheid",
+  "categorie": "loopscholing",
   "onderdelen": [
     "sprint",
     "horden",
@@ -1997,7 +1998,7 @@ const EXERCISES = [
   "materiaal": [],
   "variaties": [],
   "coaching": [
-    "enkel spanning en blijf goed onder lichaam de grond grijpen."
+    "Enkel spanning en blijf goed onder lichaam de grond grijpen."
   ],
   "niveau": "Alle niveaus",
   "resources": []
@@ -2005,7 +2006,7 @@ const EXERCISES = [
   {
   "id": "hakken-bil-trippeling",
   "naam": "Hakken bil & trippeling",
-  "categorie": "snelheid",
+  "categorie": "loopscholing",
   "onderdelen": [
     "sprint",
     "horden",
@@ -2020,8 +2021,8 @@ const EXERCISES = [
 },
   {
   "id": "fast-feet",
-  "naam": "fast feet",
-  "categorie": "snelheid",
+  "naam": "Fast feet",
+  "categorie": "loopscholing",
   "onderdelen": [
     "sprint",
     "horden",
@@ -2031,7 +2032,7 @@ const EXERCISES = [
   "materiaal": [],
   "variaties": [],
   "coaching": [
-    "op hoge frequentie je lichaam aansturen. kijk vooruit, armen mee met de benen.",
+    "Op hoge frequentie je lichaam aansturen. kijk vooruit, armen mee met de benen.",
     "Wees geconcentreert"
   ],
   "niveau": "Alle niveaus",
@@ -2039,8 +2040,8 @@ const EXERCISES = [
 },
   {
   "id": "huppel-varianten",
-  "naam": "huppel varianten",
-  "categorie": "snelheid",
+  "naam": "Huppel varianten",
+  "categorie": "loopscholing",
   "onderdelen": [
     "sprint",
     "horden",
@@ -2055,8 +2056,8 @@ const EXERCISES = [
 },
   {
   "id": "xxx-oefening-sl-vartiatie",
-  "naam": "xxx oefening – SL vartiatie",
-  "categorie": "snelheid",
+  "naam": "Xxx oefening – SL vartiatie",
+  "categorie": "loopscholing",
   "onderdelen": [
     "sprint",
     "horden",
@@ -2071,8 +2072,8 @@ const EXERCISES = [
 },
   {
   "id": "ladder-oefeningen",
-  "naam": "ladder oefeningen",
-  "categorie": "snelheid",
+  "naam": "Ladder oefeningen",
+  "categorie": "loopscholing",
   "onderdelen": [
     "sprint",
     "horden",
@@ -2087,8 +2088,8 @@ const EXERCISES = [
 },
   {
   "id": "achteruit-rennen-skippings",
-  "naam": "achteruit rennen & skippings",
-  "categorie": "snelheid",
+  "naam": "Achteruit rennen & skippings",
+  "categorie": "loopscholing",
   "onderdelen": [
     "sprint",
     "horden",
@@ -2098,7 +2099,7 @@ const EXERCISES = [
   "materiaal": [],
   "variaties": [],
   "coaching": [
-    "voeten optillen, recht lopen"
+    "Voeten optillen, recht lopen"
   ],
   "niveau": "Alle niveaus",
   "resources": []
@@ -2106,7 +2107,7 @@ const EXERCISES = [
   {
   "id": "zijwaarts-laag-blijven",
   "naam": "Zijwaarts laag blijven",
-  "categorie": "snelheid",
+  "categorie": "loopscholing",
   "onderdelen": [
     "sprint",
     "horden",
@@ -2116,7 +2117,7 @@ const EXERCISES = [
   "materiaal": [],
   "variaties": [],
   "coaching": [
-    "deeper range lateral movement, kan bijdragen aan coordinatie en blessure preventie"
+    "Deeper range lateral movement, kan bijdragen aan coordinatie en blessure preventie"
   ],
   "niveau": "Alle niveaus",
   "resources": []
@@ -2124,7 +2125,7 @@ const EXERCISES = [
   {
   "id": "kruispas",
   "naam": "Kruispas",
-  "categorie": "snelheid",
+  "categorie": "loopscholing",
   "onderdelen": [
     "sprint",
     "horden",
@@ -2134,7 +2135,7 @@ const EXERCISES = [
   "materiaal": [],
   "variaties": [],
   "coaching": [
-    "alleen voor, voor speerwerp"
+    "Alleen voor, voor speerwerp"
   ],
   "niveau": "Alle niveaus",
   "resources": []
@@ -2142,7 +2143,7 @@ const EXERCISES = [
   {
   "id": "wat-doen-elastiekjes",
   "naam": "Wat doen elastiekjes?",
-  "categorie": "snelheid",
+  "categorie": "loopscholing",
   "onderdelen": [
     "sprint",
     "horden",
@@ -2158,7 +2159,7 @@ const EXERCISES = [
   {
   "id": "hekjes-op-paar-voet",
   "naam": "Hekjes op paar voet",
-  "categorie": "snelheid",
+  "categorie": "loopscholing",
   "onderdelen": [
     "sprint",
     "horden",
@@ -2174,7 +2175,7 @@ const EXERCISES = [
   {
   "id": "hoge-pionnen",
   "naam": "Hoge pionnen",
-  "categorie": "snelheid",
+  "categorie": "loopscholing",
   "onderdelen": [
     "sprint",
     "horden",
@@ -2193,7 +2194,7 @@ const EXERCISES = [
   {
   "id": "stokken-voor",
   "naam": "Stokken voor",
-  "categorie": "snelheid",
+  "categorie": "loopscholing",
   "onderdelen": [
     "sprint",
     "horden",
@@ -2209,7 +2210,7 @@ const EXERCISES = [
   {
   "id": "stokken-hoog",
   "naam": "Stokken hoog",
-  "categorie": "snelheid",
+  "categorie": "loopscholing",
   "onderdelen": [
     "sprint",
     "horden",
@@ -2228,7 +2229,7 @@ const EXERCISES = [
   {
   "id": "medbal-hoog",
   "naam": "Medbal hoog",
-  "categorie": "snelheid",
+  "categorie": "loopscholing",
   "onderdelen": [
     "sprint",
     "horden",
@@ -2244,7 +2245,7 @@ const EXERCISES = [
   {
   "id": "medbal-voor",
   "naam": "Medbal voor",
-  "categorie": "snelheid",
+  "categorie": "loopscholing",
   "onderdelen": [
     "sprint",
     "horden",
@@ -2260,7 +2261,7 @@ const EXERCISES = [
   {
   "id": "elastiekjes-tussen-polsen",
   "naam": "Elastiekjes tussen polsen",
-  "categorie": "snelheid",
+  "categorie": "loopscholing",
   "onderdelen": [
     "sprint",
     "horden",
@@ -2276,7 +2277,7 @@ const EXERCISES = [
   {
   "id": "handen-op-heupen",
   "naam": "Handen op heupen",
-  "categorie": "snelheid",
+  "categorie": "loopscholing",
   "onderdelen": [
     "sprint",
     "horden",
@@ -2286,7 +2287,7 @@ const EXERCISES = [
   "materiaal": [],
   "variaties": [],
   "coaching": [
-    "echt op de heupen en voel dat ze kantelen"
+    "Echt op de heupen en voel dat ze kantelen"
   ],
   "niveau": "Alle niveaus",
   "resources": []
@@ -2294,7 +2295,7 @@ const EXERCISES = [
   {
   "id": "handen-jezus-handen-hoog-zombie",
   "naam": "Handen: Jezus, handen hoog, zombie",
-  "categorie": "snelheid",
+  "categorie": "loopscholing",
   "onderdelen": [
     "sprint",
     "horden",
@@ -2309,14 +2310,14 @@ const EXERCISES = [
 },
   {
   "id": "arm-side-to-action",
-  "naam": "arm side to action",
-  "categorie": "snelheid",
+  "naam": "Arm side to action",
+  "categorie": "loopscholing",
   "onderdelen": [
     "sprint",
     "horden",
     "algemeen"
   ],
-  "doel": "leren armen te sychroniseren en te laten merken dat benen belangrijk zijn.",
+  "doel": "Leren armen te sychroniseren en te laten merken dat benen belangrijk zijn.",
   "materiaal": [],
   "variaties": [],
   "coaching": [],
@@ -2326,7 +2327,7 @@ const EXERCISES = [
   {
   "id": "downhill",
   "naam": "Downhill",
-  "categorie": "snelheid",
+  "categorie": "loopscholing",
   "onderdelen": [
     "sprint",
     "horden",
@@ -2336,7 +2337,7 @@ const EXERCISES = [
   "materiaal": [],
   "variaties": [],
   "coaching": [
-    "paar graden omlaag is voldoende"
+    "Paar graden omlaag is voldoende"
   ],
   "niveau": "Alle niveaus",
   "resources": []
@@ -2344,24 +2345,24 @@ const EXERCISES = [
   {
   "id": "barevoet",
   "naam": "Barevoet",
-  "categorie": "snelheid",
+  "categorie": "loopscholing",
   "onderdelen": [
     "sprint",
     "horden",
     "algemeen"
   ],
-  "doel": "versterken van voeten, om power leak te voorkomen",
+  "doel": "Versterken van voeten, om power leak te voorkomen",
   "materiaal": [],
   "variaties": [],
   "coaching": [
-    "doe het met mate en bouw het volume en intensiteit op."
+    "Doe het met mate en bouw het volume en intensiteit op."
   ],
   "niveau": "Alle niveaus",
   "resources": []
 },
   {
   "id": "onder-je",
-  "naam": "\"onder je\"",
+  "naam": "\"Onder je\"",
   "categorie": "cues",
   "onderdelen": [
     "sprint",
@@ -2377,7 +2378,7 @@ const EXERCISES = [
 },
   {
   "id": "voet-naar-de-grond",
-  "naam": "\"voet naar de grond\"",
+  "naam": "\"Voet naar de grond\"",
   "categorie": "cues",
   "onderdelen": [
     "sprint",
@@ -2393,7 +2394,7 @@ const EXERCISES = [
 },
   {
   "id": "sla-met-je-hammer-zo-hard-mogelijk-in-de-grond",
-  "naam": "sla met je hammer zo hard mogelijk in de grond",
+  "naam": "Sla met je hammer zo hard mogelijk in de grond",
   "categorie": "cues",
   "onderdelen": [
     "sprint",
@@ -2409,7 +2410,7 @@ const EXERCISES = [
 },
   {
   "id": "trek-je-tenen-naar-je-neus",
-  "naam": "trek je tenen naar je neus",
+  "naam": "Trek je tenen naar je neus",
   "categorie": "cues",
   "onderdelen": [
     "sprint",
@@ -2425,7 +2426,7 @@ const EXERCISES = [
 },
   {
   "id": "houd-de-kop-van-de-hammer-gespannen",
-  "naam": "houd de kop van de hammer gespannen",
+  "naam": "Houd de kop van de hammer gespannen",
   "categorie": "cues",
   "onderdelen": [
     "sprint",
@@ -2473,7 +2474,7 @@ const EXERCISES = [
 },
   {
   "id": "loop-door-een-smal-steegje-bij-elke-afwijkende-beweging-raak-je-de-muur",
-  "naam": "loop door een smal steegje, bij elke afwijkende beweging raak je de muur",
+  "naam": "Loop door een smal steegje, bij elke afwijkende beweging raak je de muur",
   "categorie": "cues",
   "onderdelen": [
     "sprint",
@@ -2489,7 +2490,7 @@ const EXERCISES = [
 },
   {
   "id": "trek-je-voet-direct-weer-naar-voren",
-  "naam": "trek je voet direct weer naar voren.",
+  "naam": "Trek je voet direct weer naar voren.",
   "categorie": "cues",
   "onderdelen": [
     "sprint",
@@ -2548,7 +2549,7 @@ const EXERCISES = [
     "horden",
     "sprint"
   ],
-  "doel": "vanuit deep range explosief springen",
+  "doel": "Vanuit deep range explosief springen",
   "materiaal": [],
   "variaties": [],
   "coaching": [],
@@ -2557,7 +2558,7 @@ const EXERCISES = [
 },
   {
   "id": "seated-jump",
-  "naam": "seated jump",
+  "naam": "Seated jump",
   "categorie": "explosiviteit",
   "onderdelen": [
     "algemeen",
@@ -2566,11 +2567,11 @@ const EXERCISES = [
     "horden",
     "sprint"
   ],
-  "doel": "explosiviteit in accleratie houdingen, quad & hamstring kracht vergroten",
+  "doel": "Explosiviteit in accleratie houdingen, quad & hamstring kracht vergroten",
   "materiaal": [],
   "variaties": [],
   "coaching": [
-    "rechte rug, kort op de grond",
+    "Rechte rug, kort op de grond",
     "Kan ook met extra jump of maak er een wedstrijd van"
   ],
   "niveau": "Alle niveaus",
@@ -2578,7 +2579,7 @@ const EXERCISES = [
 },
   {
   "id": "squat-sprongen",
-  "naam": "squat sprongen",
+  "naam": "Squat sprongen",
   "categorie": "explosiviteit",
   "onderdelen": [
     "algemeen",
@@ -2587,11 +2588,11 @@ const EXERCISES = [
     "horden",
     "sprint"
   ],
-  "doel": "explosiviteit in accleratie houdingen, quad & hamstring kracht vergroten",
+  "doel": "Explosiviteit in accleratie houdingen, quad & hamstring kracht vergroten",
   "materiaal": [],
   "variaties": [],
   "coaching": [
-    "hoe dieper zakken hoe meer accleratie en concentric nadruk"
+    "Hoe dieper zakken hoe meer accleratie en concentric nadruk"
   ],
   "niveau": "Alle niveaus",
   "resources": []
@@ -2633,11 +2634,11 @@ const EXERCISES = [
     "horden",
     "sprint"
   ],
-  "doel": "explosiviteit in accleratie houdingen, quad & hamstring kracht vergroten",
+  "doel": "Explosiviteit in accleratie houdingen, quad & hamstring kracht vergroten",
   "materiaal": [],
   "variaties": [],
   "coaching": [
-    "behoud altijd een diepe uitvals pas houding voor meer accleratie focus"
+    "Behoud altijd een diepe uitvals pas houding voor meer accleratie focus"
   ],
   "niveau": "Alle niveaus",
   "resources": []
@@ -2662,7 +2663,7 @@ const EXERCISES = [
 },
   {
   "id": "uitvals-pas-sprong-met-heen-en-weer",
-  "naam": "uitvals pas sprong met heen en weer",
+  "naam": "Uitvals pas sprong met heen en weer",
   "categorie": "explosiviteit",
   "onderdelen": [
     "algemeen",
@@ -2671,11 +2672,11 @@ const EXERCISES = [
     "horden",
     "sprint"
   ],
-  "doel": "explosiviteit in accleratie houdingen, quad & hamstring kracht vergroten",
+  "doel": "Explosiviteit in accleratie houdingen, quad & hamstring kracht vergroten",
   "materiaal": [],
   "variaties": [],
   "coaching": [
-    "bovenlichaam recht op. rug blijft recht. schaarbeweging wordt explosfiek uitgevoerd.",
+    "Bovenlichaam recht op. rug blijft recht. schaarbeweging wordt explosfiek uitgevoerd.",
     "Knie wordt tot 90* opgebracht."
   ],
   "niveau": "Alle niveaus",
@@ -2683,7 +2684,7 @@ const EXERCISES = [
 },
   {
   "id": "seated-jump-for-height",
-  "naam": "seated jump for height",
+  "naam": "Seated jump for height",
   "categorie": "explosiviteit",
   "onderdelen": [
     "algemeen",
@@ -2692,11 +2693,11 @@ const EXERCISES = [
     "horden",
     "sprint"
   ],
-  "doel": "vanaf verhoging omhoog springen",
+  "doel": "Vanaf verhoging omhoog springen",
   "materiaal": [],
   "variaties": [],
   "coaching": [
-    "rechte rug, kort op de grond"
+    "Rechte rug, kort op de grond"
   ],
   "niveau": "Alle niveaus",
   "resources": []
@@ -2712,11 +2713,11 @@ const EXERCISES = [
     "horden",
     "sprint"
   ],
-  "doel": "explosiviteit in accleratie houding",
+  "doel": "Explosiviteit in accleratie houding",
   "materiaal": [],
   "variaties": [],
   "coaching": [
-    "knieen naar buiten over de tenen.",
+    "Knieen naar buiten over de tenen.",
     "Platte voeten al afrollend bij de landing"
   ],
   "niveau": "Alle niveaus",
@@ -2733,11 +2734,11 @@ const EXERCISES = [
     "horden",
     "sprint"
   ],
-  "doel": "explosiviteit in accleratie houding & essentric nadruk bij landing",
+  "doel": "Explosiviteit in accleratie houding & essentric nadruk bij landing",
   "materiaal": [],
   "variaties": [],
   "coaching": [
-    "knieen naar buiten over de tenen.",
+    "Knieen naar buiten over de tenen.",
     "Platte voeten al afrollend bij de landing.",
     "Zak niet te diep bij landing"
   ],
@@ -2746,7 +2747,7 @@ const EXERCISES = [
 },
   {
   "id": "deep-range-horde-sprong-w-medbal-over-hekje-w",
-  "naam": "deep range horde sprong \\w medbal over hekje \\w",
+  "naam": "Deep range horde sprong \\w medbal over hekje \\w",
   "categorie": "explosiviteit",
   "onderdelen": [
     "algemeen",
@@ -2755,7 +2756,7 @@ const EXERCISES = [
     "horden",
     "sprint"
   ],
-  "doel": "meer kracht focus vanuit deep ranges.",
+  "doel": "Meer kracht focus vanuit deep ranges.",
   "materiaal": [],
   "variaties": [],
   "coaching": [],
@@ -2773,7 +2774,7 @@ const EXERCISES = [
     "horden",
     "sprint"
   ],
-  "doel": "coordinatie door combo, explosiviteit & ritme",
+  "doel": "Coordinatie door combo, explosiviteit & ritme",
   "materiaal": [],
   "variaties": [],
   "coaching": [],
@@ -2782,7 +2783,7 @@ const EXERCISES = [
 },
   {
   "id": "stand-sprong",
-  "naam": "stand sprong",
+  "naam": "Stand sprong",
   "categorie": "explosiviteit",
   "onderdelen": [
     "algemeen",
@@ -2791,11 +2792,11 @@ const EXERCISES = [
     "horden",
     "sprint"
   ],
-  "doel": "explosieviteit in accleratie houdingen",
+  "doel": "Explosieviteit in accleratie houdingen",
   "materiaal": [],
   "variaties": [],
   "coaching": [
-    "knieen naar buiten over de tenen.",
+    "Knieen naar buiten over de tenen.",
     "Platte voeten al afrollend bij de landing"
   ],
   "niveau": "Alle niveaus",
@@ -2803,7 +2804,7 @@ const EXERCISES = [
 },
   {
   "id": "standsprong-vanuit-uitvalspas",
-  "naam": "standsprong vanuit uitvalspas",
+  "naam": "Standsprong vanuit uitvalspas",
   "categorie": "explosiviteit",
   "onderdelen": [
     "algemeen",
@@ -2812,7 +2813,7 @@ const EXERCISES = [
     "horden",
     "sprint"
   ],
-  "doel": "concentric & explosieviteit in accleratie houdingen",
+  "doel": "Concentric & explosieviteit in accleratie houdingen",
   "materiaal": [],
   "variaties": [],
   "coaching": [],
@@ -2821,7 +2822,7 @@ const EXERCISES = [
 },
   {
   "id": "stand-sprong-over-hekjes",
-  "naam": "stand sprong over hekjes",
+  "naam": "Stand sprong over hekjes",
   "categorie": "explosiviteit",
   "onderdelen": [
     "algemeen",
@@ -2830,7 +2831,7 @@ const EXERCISES = [
     "horden",
     "sprint"
   ],
-  "doel": "explosieviteit in accleratie houdingen in a fun way",
+  "doel": "Explosieviteit in accleratie houdingen in a fun way",
   "materiaal": [],
   "variaties": [],
   "coaching": [],
@@ -2848,7 +2849,7 @@ const EXERCISES = [
     "horden",
     "sprint"
   ],
-  "doel": "explosieviteit in accleratie houdingen in a fun way",
+  "doel": "Explosieviteit in accleratie houdingen in a fun way",
   "materiaal": [],
   "variaties": [],
   "coaching": [],
@@ -2857,7 +2858,7 @@ const EXERCISES = [
 },
   {
   "id": "stand-sprong-sl",
-  "naam": "stand sprong SL",
+  "naam": "Stand sprong SL",
   "categorie": "explosiviteit",
   "onderdelen": [
     "algemeen",
@@ -2866,7 +2867,7 @@ const EXERCISES = [
     "horden",
     "sprint"
   ],
-  "doel": "explosieviteit in accleratie houdingen",
+  "doel": "Explosieviteit in accleratie houdingen",
   "materiaal": [],
   "variaties": [],
   "coaching": [],
@@ -2875,7 +2876,7 @@ const EXERCISES = [
 },
   {
   "id": "seated-standsprong",
-  "naam": "seated standsprong",
+  "naam": "Seated standsprong",
   "categorie": "explosiviteit",
   "onderdelen": [
     "algemeen",
@@ -2884,7 +2885,7 @@ const EXERCISES = [
     "horden",
     "sprint"
   ],
-  "doel": "concentric & explosiviteit in accleratie",
+  "doel": "Concentric & explosiviteit in accleratie",
   "materiaal": [],
   "variaties": [],
   "coaching": [],
@@ -2902,11 +2903,11 @@ const EXERCISES = [
     "horden",
     "sprint"
   ],
-  "doel": "explosieviteit in accleratie houdingen",
+  "doel": "Explosieviteit in accleratie houdingen",
   "materiaal": [],
   "variaties": [],
   "coaching": [
-    "knieen naar buiten over de tenen.",
+    "Knieen naar buiten over de tenen.",
     "Platte voeten"
   ],
   "niveau": "Alle niveaus",
@@ -2923,7 +2924,7 @@ const EXERCISES = [
     "horden",
     "sprint"
   ],
-  "doel": "explosieviteit in accleratie houdingen",
+  "doel": "Explosieviteit in accleratie houdingen",
   "materiaal": [],
   "variaties": [],
   "coaching": [
@@ -2945,7 +2946,7 @@ const EXERCISES = [
     "horden",
     "sprint"
   ],
-  "doel": "concentric & explosiviteit in accleratie",
+  "doel": "Concentric & explosiviteit in accleratie",
   "materiaal": [],
   "variaties": [],
   "coaching": [],
@@ -2954,7 +2955,7 @@ const EXERCISES = [
 },
   {
   "id": "starthouding-into-hink",
-  "naam": "starthouding into hink",
+  "naam": "Starthouding into hink",
   "categorie": "explosiviteit",
   "onderdelen": [
     "algemeen",
@@ -2963,7 +2964,7 @@ const EXERCISES = [
     "horden",
     "sprint"
   ],
-  "doel": "explosieviteit in accleratie houding",
+  "doel": "Explosieviteit in accleratie houding",
   "materiaal": [],
   "variaties": [],
   "coaching": [],
@@ -2981,7 +2982,7 @@ const EXERCISES = [
     "horden",
     "sprint"
   ],
-  "doel": "explosieviteit in accleratie houding",
+  "doel": "Explosieviteit in accleratie houding",
   "materiaal": [],
   "variaties": [],
   "coaching": [],
@@ -2999,18 +3000,18 @@ const EXERCISES = [
     "horden",
     "sprint"
   ],
-  "doel": "reactiviteit voor meer top-end speed. Dus meer plyometrisch.",
+  "doel": "Reactiviteit voor meer top-end speed. Dus meer plyometrisch.",
   "materiaal": [],
   "variaties": [],
   "coaching": [
-    "echt springen door contact los te laten & knie en voet voor"
+    "Echt springen door contact los te laten & knie en voet voor"
   ],
   "niveau": "Alle niveaus",
   "resources": []
 },
   {
   "id": "uitvals-pas-knie-drive",
-  "naam": "uitvals-pas -> knie drive",
+  "naam": "Uitvals-pas -> knie drive",
   "categorie": "explosiviteit",
   "onderdelen": [
     "algemeen",
@@ -3040,11 +3041,11 @@ const EXERCISES = [
     "horden",
     "sprint"
   ],
-  "doel": "explosiviteit in korte afzet",
+  "doel": "Explosiviteit in korte afzet",
   "materiaal": [],
   "variaties": [],
   "coaching": [
-    "zak niet te diep"
+    "Zak niet te diep"
   ],
   "niveau": "Alle niveaus",
   "resources": []
@@ -3060,11 +3061,11 @@ const EXERCISES = [
     "horden",
     "sprint"
   ],
-  "doel": "explosiviteit in diepere range, voor accleratie",
+  "doel": "Explosiviteit in diepere range, voor accleratie",
   "materiaal": [],
   "variaties": [],
   "coaching": [
-    "dieper inzakken voor meer focus op accleratie"
+    "Dieper inzakken voor meer focus op accleratie"
   ],
   "niveau": "Alle niveaus",
   "resources": []
@@ -3080,7 +3081,7 @@ const EXERCISES = [
     "horden",
     "sprint"
   ],
-  "doel": "explosiviteit in korte afzet & balans",
+  "doel": "Explosiviteit in korte afzet & balans",
   "materiaal": [],
   "variaties": [],
   "coaching": [],
@@ -3098,7 +3099,7 @@ const EXERCISES = [
     "horden",
     "sprint"
   ],
-  "doel": "lower leg power, kracht in enkel en kuiten",
+  "doel": "Lower leg power, kracht in enkel en kuiten",
   "materiaal": [],
   "variaties": [],
   "coaching": [],
@@ -3134,7 +3135,7 @@ const EXERCISES = [
     "horden",
     "sprint"
   ],
-  "doel": "deep squat houding, dus quats en gluetes. Sprong explosiviteit.",
+  "doel": "Deep squat houding, dus quats en gluetes. Sprong explosiviteit.",
   "materiaal": [],
   "variaties": [],
   "coaching": [
@@ -3248,7 +3249,7 @@ const EXERCISES = [
 },
   {
   "id": "4-gele-hekjes",
-  "naam": "4 gele hekjes",
+  "naam": "4 Gele hekjes",
   "categorie": "plyometrics",
   "onderdelen": [
     "algemeen",
@@ -3690,7 +3691,7 @@ const EXERCISES = [
 },
   {
   "id": "rug-lig-medbal-push",
-  "naam": "rug lig medbal push",
+  "naam": "Rug lig medbal push",
   "categorie": "explosiviteit",
   "onderdelen": [
     "kogel",
@@ -3698,7 +3699,7 @@ const EXERCISES = [
     "speer",
     "algemeen"
   ],
-  "doel": "plyo voor armen/ explosiviteit",
+  "doel": "Plyo voor armen/ explosiviteit",
   "materiaal": [],
   "variaties": [],
   "coaching": [],
@@ -3707,7 +3708,7 @@ const EXERCISES = [
 },
   {
   "id": "wall-falls-w-fast-pushup",
-  "naam": "wall falls \\w fast pushup",
+  "naam": "Wall falls \\w fast pushup",
   "categorie": "explosiviteit",
   "onderdelen": [
     "kogel",
@@ -3715,18 +3716,18 @@ const EXERCISES = [
     "speer",
     "algemeen"
   ],
-  "doel": "plyo voor armen/ explosiviteit",
+  "doel": "Plyo voor armen/ explosiviteit",
   "materiaal": [],
   "variaties": [],
   "coaching": [
-    "rechte rug houden, houd triple extention van voet, knie heup, bovenlichaam"
+    "Rechte rug houden, houd triple extention van voet, knie heup, bovenlichaam"
   ],
   "niveau": "Alle niveaus",
   "resources": []
 },
   {
   "id": "medbal-hoepel-stuiter",
-  "naam": "medbal hoepel stuiter",
+  "naam": "Medbal hoepel stuiter",
   "categorie": "explosiviteit",
   "onderdelen": [
     "kogel",
@@ -3743,7 +3744,7 @@ const EXERCISES = [
 },
   {
   "id": "kneeling-falls-w-fast-pushup",
-  "naam": "kneeling falls \\w fast pushup",
+  "naam": "Kneeling falls \\w fast pushup",
   "categorie": "explosiviteit",
   "onderdelen": [
     "kogel",
@@ -3751,18 +3752,18 @@ const EXERCISES = [
     "speer",
     "algemeen"
   ],
-  "doel": "plyo voor armen/ explosiviteit",
+  "doel": "Plyo voor armen/ explosiviteit",
   "materiaal": [],
   "variaties": [],
   "coaching": [
-    "rechte rug houden, houd triple extention van voet, knie heup, bovenlichaam"
+    "Rechte rug houden, houd triple extention van voet, knie heup, bovenlichaam"
   ],
   "niveau": "Alle niveaus",
   "resources": []
 },
   {
   "id": "achteruit-broadjump-w-kogel-medbal",
-  "naam": "achteruit broadjump \\w kogel/medbal",
+  "naam": "Achteruit broadjump \\w kogel/medbal",
   "categorie": "explosiviteit",
   "onderdelen": [
     "kogel",
@@ -3779,7 +3780,7 @@ const EXERCISES = [
 },
   {
   "id": "deep-squat-hold-overhead-throw",
-  "naam": "deep squat hold + overhead throw",
+  "naam": "Deep squat hold + overhead throw",
   "categorie": "explosiviteit",
   "onderdelen": [
     "kogel",
@@ -3787,18 +3788,18 @@ const EXERCISES = [
     "speer",
     "algemeen"
   ],
-  "doel": "explosiviteit van armen en benen",
+  "doel": "Explosiviteit van armen en benen",
   "materiaal": [],
   "variaties": [],
   "coaching": [
-    "houd rug recht."
+    "Houd rug recht."
   ],
   "niveau": "Alle niveaus",
   "resources": []
 },
   {
   "id": "vertical-jump-press",
-  "naam": "vertical jump press",
+  "naam": "Vertical jump press",
   "categorie": "explosiviteit",
   "onderdelen": [
     "kogel",
@@ -3806,7 +3807,7 @@ const EXERCISES = [
     "speer",
     "algemeen"
   ],
-  "doel": "push in verticale richting + sprong explosiviteit",
+  "doel": "Push in verticale richting + sprong explosiviteit",
   "materiaal": [],
   "variaties": [],
   "coaching": [],
@@ -3815,7 +3816,7 @@ const EXERCISES = [
 },
   {
   "id": "borst-stoot-broadjump-sl",
-  "naam": "borst stoot + broadjump(SL)",
+  "naam": "Borst stoot + broadjump(SL)",
   "categorie": "explosiviteit",
   "onderdelen": [
     "kogel",
@@ -3832,7 +3833,7 @@ const EXERCISES = [
 },
   {
   "id": "onderhands-broadjump",
-  "naam": "onderhands + broadjump",
+  "naam": "Onderhands + broadjump",
   "categorie": "explosiviteit",
   "onderdelen": [
     "kogel",
@@ -3849,7 +3850,7 @@ const EXERCISES = [
 },
   {
   "id": "achteruit-overhead-throw",
-  "naam": "achteruit overhead throw",
+  "naam": "Achteruit overhead throw",
   "categorie": "explosiviteit",
   "onderdelen": [
     "kogel",
@@ -3857,18 +3858,18 @@ const EXERCISES = [
     "speer",
     "algemeen"
   ],
-  "doel": "explosiviteit en power , leren gebruik benen",
+  "doel": "Explosiviteit en power , leren gebruik benen",
   "materiaal": [],
   "variaties": [],
   "coaching": [
-    "gebruik benen, jump wanneer je gooi"
+    "Gebruik benen, jump wanneer je gooi"
   ],
   "niveau": "Alle niveaus",
   "resources": []
 },
   {
   "id": "grond-smijten",
-  "naam": "grond smijten",
+  "naam": "Grond smijten",
   "categorie": "explosiviteit",
   "onderdelen": [
     "kogel",
@@ -3876,7 +3877,7 @@ const EXERCISES = [
     "speer",
     "algemeen"
   ],
-  "doel": "explosiviteit voor triceps",
+  "doel": "Explosiviteit voor triceps",
   "materiaal": [],
   "variaties": [],
   "coaching": [],
@@ -3885,7 +3886,7 @@ const EXERCISES = [
 },
   {
   "id": "grond-push",
-  "naam": "grond push",
+  "naam": "Grond push",
   "categorie": "explosiviteit",
   "onderdelen": [
     "kogel",
@@ -3893,7 +3894,7 @@ const EXERCISES = [
     "speer",
     "algemeen"
   ],
-  "doel": "duw medbal snel achter elkaar in de grond",
+  "doel": "Duw medbal snel achter elkaar in de grond",
   "materiaal": [],
   "variaties": [],
   "coaching": [],
@@ -3902,7 +3903,7 @@ const EXERCISES = [
 },
   {
   "id": "snel-tegen-de-muur-stoten",
-  "naam": "snel tegen de muur stoten",
+  "naam": "Snel tegen de muur stoten",
   "categorie": "explosiviteit",
   "onderdelen": [
     "kogel",
@@ -3910,7 +3911,7 @@ const EXERCISES = [
     "speer",
     "algemeen"
   ],
-  "doel": "duw medbal snel achter elkaar tegen een muur",
+  "doel": "Duw medbal snel achter elkaar tegen een muur",
   "materiaal": [],
   "variaties": [],
   "coaching": [],
@@ -3919,7 +3920,7 @@ const EXERCISES = [
 },
   {
   "id": "vanuit-nek-omhoog-stoten",
-  "naam": "vanuit nek omhoog stoten",
+  "naam": "Vanuit nek omhoog stoten",
   "categorie": "explosiviteit",
   "onderdelen": [
     "kogel",
@@ -3936,7 +3937,7 @@ const EXERCISES = [
 },
   {
   "id": "vanaf-onder-achtuit-door-de-benen-naar-achter",
-  "naam": "vanaf onder, achtuit door de benen naar achter",
+  "naam": "Vanaf onder, achtuit door de benen naar achter",
   "categorie": "explosiviteit",
   "onderdelen": [
     "kogel",
@@ -3953,7 +3954,7 @@ const EXERCISES = [
 },
   {
   "id": "1-hand-medbal-stoot",
-  "naam": "1 hand medbal stoot",
+  "naam": "1 Hand medbal stoot",
   "categorie": "explosiviteit",
   "onderdelen": [
     "kogel",
@@ -3961,18 +3962,18 @@ const EXERCISES = [
     "speer",
     "algemeen"
   ],
-  "doel": "explosiviteit en power , leren duwen voor kogel",
+  "doel": "Explosiviteit en power , leren duwen voor kogel",
   "materiaal": [],
   "variaties": [],
   "coaching": [
-    "gestrekte armen bij release, borst naar voor"
+    "Gestrekte armen bij release, borst naar voor"
   ],
   "niveau": "Alle niveaus",
   "resources": []
 },
   {
   "id": "2-handen-medbal-stoot",
-  "naam": "2 handen medbal stoot",
+  "naam": "2 Handen medbal stoot",
   "categorie": "explosiviteit",
   "onderdelen": [
     "kogel",
@@ -3980,18 +3981,18 @@ const EXERCISES = [
     "speer",
     "algemeen"
   ],
-  "doel": "explosiviteit en power , leren duwen voor kogel",
+  "doel": "Explosiviteit en power , leren duwen voor kogel",
   "materiaal": [],
   "variaties": [],
   "coaching": [
-    "gestrekte armen bij release, borst naar voor"
+    "Gestrekte armen bij release, borst naar voor"
   ],
   "niveau": "Alle niveaus",
   "resources": []
 },
   {
   "id": "zijwaarts-medbal-throw",
-  "naam": "zijwaarts medbal throw",
+  "naam": "Zijwaarts medbal throw",
   "categorie": "explosiviteit",
   "onderdelen": [
     "kogel",
@@ -3999,7 +4000,7 @@ const EXERCISES = [
     "speer",
     "algemeen"
   ],
-  "doel": "spine rotation versterken",
+  "doel": "Spine rotation versterken",
   "materiaal": [],
   "variaties": [],
   "coaching": [],
@@ -4008,7 +4009,7 @@ const EXERCISES = [
 },
   {
   "id": "buik-lig-stoot",
-  "naam": "buik lig stoot",
+  "naam": "Buik lig stoot",
   "categorie": "explosiviteit",
   "onderdelen": [
     "kogel",
@@ -4016,7 +4017,7 @@ const EXERCISES = [
     "speer",
     "algemeen"
   ],
-  "doel": "op de buik liggen, rug omhoog en naar voren stoten",
+  "doel": "Op de buik liggen, rug omhoog en naar voren stoten",
   "materiaal": [],
   "variaties": [],
   "coaching": [],
@@ -4025,7 +4026,7 @@ const EXERCISES = [
 },
   {
   "id": "rug-hol-into-overhead-throw",
-  "naam": "rug hol into overhead throw",
+  "naam": "Rug hol into overhead throw",
   "categorie": "explosiviteit",
   "onderdelen": [
     "kogel",
@@ -4033,7 +4034,7 @@ const EXERCISES = [
     "speer",
     "algemeen"
   ],
-  "doel": "explosiviteit in speer specifieke houding",
+  "doel": "Explosiviteit in speer specifieke houding",
   "materiaal": [],
   "variaties": [],
   "coaching": [],
@@ -4059,7 +4060,7 @@ const EXERCISES = [
 },
   {
   "id": "standing-lunge-footbal-throw",
-  "naam": "standing/lunge footbal throw",
+  "naam": "Standing/lunge footbal throw",
   "categorie": "explosiviteit",
   "onderdelen": [
     "kogel",
@@ -4067,18 +4068,18 @@ const EXERCISES = [
     "speer",
     "algemeen"
   ],
-  "doel": "explosiviteit en power",
+  "doel": "Explosiviteit en power",
   "materiaal": [],
   "variaties": [],
   "coaching": [
-    "borst voor, armen ver achter, hoog voor los laten"
+    "Borst voor, armen ver achter, hoog voor los laten"
   ],
   "niveau": "Alle niveaus",
   "resources": []
 },
   {
   "id": "overhead-throw-1been-voor",
-  "naam": "overhead throw, 1been voor",
+  "naam": "Overhead throw, 1been voor",
   "categorie": "explosiviteit",
   "onderdelen": [
     "kogel",
@@ -4095,7 +4096,7 @@ const EXERCISES = [
 },
   {
   "id": "seated-overhead-throws",
-  "naam": "seated overhead throws",
+  "naam": "Seated overhead throws",
   "categorie": "explosiviteit",
   "onderdelen": [
     "kogel",
@@ -4103,18 +4104,18 @@ const EXERCISES = [
     "speer",
     "algemeen"
   ],
-  "doel": "explosiviteit en power , leren gebruik torso",
+  "doel": "Explosiviteit en power , leren gebruik torso",
   "materiaal": [],
   "variaties": [],
   "coaching": [
-    "borst voor, armen ver achter, hoog voor los laten"
+    "Borst voor, armen ver achter, hoog voor los laten"
   ],
   "niveau": "Alle niveaus",
   "resources": []
 },
   {
   "id": "speer-blok-houding-w-horde",
-  "naam": "speer blok houding \\w horde",
+  "naam": "Speer blok houding \\w horde",
   "categorie": "explosiviteit",
   "onderdelen": [
     "kogel",
@@ -4122,11 +4123,11 @@ const EXERCISES = [
     "speer",
     "algemeen"
   ],
-  "doel": "lean naar achter, spine rotatie",
+  "doel": "Lean naar achter, spine rotatie",
   "materiaal": [],
   "variaties": [],
   "coaching": [
-    "blok been gestrekt, gecontroleerde beweging. gestrekte armen"
+    "Blok been gestrekt, gecontroleerde beweging. gestrekte armen"
   ],
   "niveau": "Alle niveaus",
   "resources": []
@@ -4150,7 +4151,7 @@ const EXERCISES = [
 },
   {
   "id": "achteruit-schuin-over-de-schouder",
-  "naam": "achteruit schuin over de schouder",
+  "naam": "Achteruit schuin over de schouder",
   "categorie": "explosiviteit",
   "onderdelen": [
     "kogel",
@@ -4167,7 +4168,7 @@ const EXERCISES = [
 },
   {
   "id": "sit-up-oh-throw",
-  "naam": "sit-up OH throw",
+  "naam": "Sit-up OH throw",
   "categorie": "explosiviteit",
   "onderdelen": [
     "kogel",
@@ -4175,7 +4176,7 @@ const EXERCISES = [
     "speer",
     "algemeen"
   ],
-  "doel": "in sit-up houding, boven hoofd afwerpen",
+  "doel": "In sit-up houding, boven hoofd afwerpen",
   "materiaal": [],
   "variaties": [],
   "coaching": [],
@@ -4192,7 +4193,7 @@ const EXERCISES = [
     "speer",
     "algemeen"
   ],
-  "doel": "in sit-up houding, borst stoot over stoten",
+  "doel": "In sit-up houding, borst stoot over stoten",
   "materiaal": [],
   "variaties": [],
   "coaching": [],
@@ -4243,7 +4244,7 @@ const EXERCISES = [
     "speer",
     "algemeen"
   ],
-  "doel": "stoten en rotational strength.",
+  "doel": "Stoten en rotational strength.",
   "materiaal": [],
   "variaties": [],
   "coaching": [
@@ -4260,7 +4261,7 @@ const EXERCISES = [
 },
   {
   "id": "2v2-medbal-volleybal-over-koort-tussen-hj-palen-of-over-hordes",
-  "naam": "2v2 medbal volleybal over koort tussen hj palen of over hordes",
+  "naam": "2V2 medbal volleybal over koort tussen hj palen of over hordes",
   "categorie": "explosiviteit",
   "onderdelen": [
     "kogel",
@@ -4277,7 +4278,7 @@ const EXERCISES = [
 },
   {
   "id": "medbal-van-uit-sit-met-gestrekte-benen-over-hoofd-werpen",
-  "naam": "medbal van uit sit met gestrekte benen over hoofd werpen",
+  "naam": "Medbal van uit sit met gestrekte benen over hoofd werpen",
   "categorie": "explosiviteit",
   "onderdelen": [
     "kogel",
@@ -4285,7 +4286,7 @@ const EXERCISES = [
     "speer",
     "algemeen"
   ],
-  "doel": "kan ook zijwaarts",
+  "doel": "Kan ook zijwaarts",
   "materiaal": [],
   "variaties": [],
   "coaching": [],
@@ -4311,7 +4312,7 @@ const EXERCISES = [
 },
   {
   "id": "vanaf-de-knieen-met-rechte-rug",
-  "naam": "vanaf de knieen met rechte rug.",
+  "naam": "Vanaf de knieen met rechte rug.",
   "categorie": "explosiviteit",
   "onderdelen": [
     "kogel",
@@ -4328,7 +4329,7 @@ const EXERCISES = [
 },
   {
   "id": "vanuit-splitsprong-houden",
-  "naam": "vanuit splitsprong houden",
+  "naam": "Vanuit splitsprong houden",
   "categorie": "explosiviteit",
   "onderdelen": [
     "kogel",
@@ -4371,11 +4372,11 @@ const EXERCISES = [
     "horden",
     "sprint"
   ],
-  "doel": "platte voet afzet en knie inzet. Op snelheid dus spec. vb",
+  "doel": "Platte voet afzet en knie inzet. Op snelheid dus spec. vb",
   "materiaal": [],
   "variaties": [],
   "coaching": [
-    "voet voor houden , actief onder COM in de grond plaatsen"
+    "Voet voor houden , actief onder COM in de grond plaatsen"
   ],
   "niveau": "Alle niveaus",
   "resources": []
@@ -4391,11 +4392,11 @@ const EXERCISES = [
     "horden",
     "sprint"
   ],
-  "doel": "lage box = reactiviteit.",
+  "doel": "Lage box = reactiviteit.",
   "materiaal": [],
   "variaties": [],
   "coaching": [
-    "explosief omhoog springen met volledige strekking"
+    "Explosief omhoog springen met volledige strekking"
   ],
   "niveau": "Alle niveaus",
   "resources": []
@@ -4415,7 +4416,7 @@ const EXERCISES = [
   "materiaal": [],
   "variaties": [],
   "coaching": [
-    "arm gebruik zoals bij hoog/ver en knie inzet. platte voet afzetten.",
+    "Arm gebruik zoals bij hoog/ver en knie inzet. platte voet afzetten.",
     "Penultemet step in de voorlaatste pas"
   ],
   "niveau": "Alle niveaus",
@@ -4432,11 +4433,11 @@ const EXERCISES = [
     "horden",
     "sprint"
   ],
-  "doel": "reactiviteit & afzet verbeteren op hogere snelheid, dus spec. vb.",
+  "doel": "Reactiviteit & afzet verbeteren op hogere snelheid, dus spec. vb.",
   "materiaal": [],
   "variaties": [],
   "coaching": [
-    "arm gebruik en knie inzet. platte voet afzetten"
+    "Arm gebruik en knie inzet. platte voet afzetten"
   ],
   "niveau": "Alle niveaus",
   "resources": []
@@ -4452,18 +4453,18 @@ const EXERCISES = [
     "horden",
     "sprint"
   ],
-  "doel": "reactiviteit & afzet verbeteren. En afzet techniek van de spring onderdelen/ op hogere snelheid, dus spec. vb.",
+  "doel": "Reactiviteit & afzet verbeteren. En afzet techniek van de spring onderdelen/ op hogere snelheid, dus spec. vb.",
   "materiaal": [],
   "variaties": [],
   "coaching": [
-    "arm gebruik zoals bij hoog/ver en knie inzet. platte voet afzetten"
+    "Arm gebruik zoals bij hoog/ver en knie inzet. platte voet afzetten"
   ],
   "niveau": "Alle niveaus",
   "resources": []
 },
   {
   "id": "bouncy-sl-alternating",
-  "naam": "bouncy SL alternating",
+  "naam": "Bouncy SL alternating",
   "categorie": "plyometrics",
   "onderdelen": [
     "algemeen",
@@ -4472,12 +4473,12 @@ const EXERCISES = [
     "horden",
     "sprint"
   ],
-  "doel": "reactiviteit en enkel/voet versterken. Reactief en op snelheid, dus spec vb.",
+  "doel": "Reactiviteit en enkel/voet versterken. Reactief en op snelheid, dus spec vb.",
   "materiaal": [],
   "variaties": [],
   "coaching": [
-    "korte grond contacten met gestrekte benen",
-    "kan ook met hekjes of pionnen of normaal"
+    "Korte grond contacten met gestrekte benen",
+    "Kan ook met hekjes of pionnen of normaal"
   ],
   "niveau": "Alle niveaus",
   "resources": []
@@ -4493,11 +4494,11 @@ const EXERCISES = [
     "horden",
     "sprint"
   ],
-  "doel": "snellere grond contacten door snelheid dus meer specifiek",
+  "doel": "Snellere grond contacten door snelheid dus meer specifiek",
   "materiaal": [],
   "variaties": [],
   "coaching": [
-    "korte grond contacten met gestrekte benen"
+    "Korte grond contacten met gestrekte benen"
   ],
   "niveau": "Alle niveaus",
   "resources": []
@@ -4513,11 +4514,11 @@ const EXERCISES = [
     "horden",
     "sprint"
   ],
-  "doel": "reactiviteit en enkel/voet versterken op hoge snelheid, dus spec. vb",
+  "doel": "Reactiviteit en enkel/voet versterken op hoge snelheid, dus spec. vb",
   "materiaal": [],
   "variaties": [],
   "coaching": [
-    "onder COM landen met grijpende afzet.",
+    "Onder COM landen met grijpende afzet.",
     "Meer op ritme dan afstand voor jeugd"
   ],
   "niveau": "Alle niveaus",
@@ -4525,7 +4526,7 @@ const EXERCISES = [
 },
   {
   "id": "lage-horde-sprongen",
-  "naam": "lage horde sprongen",
+  "naam": "Lage horde sprongen",
   "categorie": "plyometrics",
   "onderdelen": [
     "algemeen",
@@ -4534,11 +4535,11 @@ const EXERCISES = [
     "horden",
     "sprint"
   ],
-  "doel": "reactiviteit en enkel/voet versterken, met coordinatie",
+  "doel": "Reactiviteit en enkel/voet versterken, met coordinatie",
   "materiaal": [],
   "variaties": [],
   "coaching": [
-    "focus op korte grondcontacted vanaf de bal van de voet."
+    "Focus op korte grondcontacted vanaf de bal van de voet."
   ],
   "niveau": "Alle niveaus",
   "resources": []
@@ -4554,12 +4555,12 @@ const EXERCISES = [
     "horden",
     "sprint"
   ],
-  "doel": "reactiviteit en enkel/voet versterken, met coordinatie",
+  "doel": "Reactiviteit en enkel/voet versterken, met coordinatie",
   "materiaal": [],
   "variaties": [],
   "coaching": [
-    "korte opverende bewegingen, benen blijven gestrekt bij landing.",
-    "50cm & 40cm voor oa Benthe"
+    "Korte opverende bewegingen, benen blijven gestrekt bij landing.",
+    "50Cm & 40cm voor oa Benthe"
   ],
   "niveau": "Alle niveaus",
   "resources": []
@@ -4575,11 +4576,11 @@ const EXERCISES = [
     "horden",
     "sprint"
   ],
-  "doel": "extra essentric capaciteit. reactivitiet en enkel/voet versterken met coordinatie",
+  "doel": "Extra essentric capaciteit. reactivitiet en enkel/voet versterken met coordinatie",
   "materiaal": [],
   "variaties": [],
   "coaching": [
-    "korte opverende bewegingen, benen blijven gestrekt bij landing."
+    "Korte opverende bewegingen, benen blijven gestrekt bij landing."
   ],
   "niveau": "Alle niveaus",
   "resources": []
@@ -4595,11 +4596,11 @@ const EXERCISES = [
     "horden",
     "sprint"
   ],
-  "doel": "reactiviteit van enkels en voeten",
+  "doel": "Reactiviteit van enkels en voeten",
   "materiaal": [],
   "variaties": [],
   "coaching": [
-    "slightly voet contact op de voorvoet. weinig kniee bend. snelle GCT"
+    "Slightly voet contact op de voorvoet. weinig kniee bend. snelle GCT"
   ],
   "niveau": "Alle niveaus",
   "resources": []
@@ -4615,18 +4616,18 @@ const EXERCISES = [
     "horden",
     "sprint"
   ],
-  "doel": "reactiviteit van enkels en voeten",
+  "doel": "Reactiviteit van enkels en voeten",
   "materiaal": [],
   "variaties": [],
   "coaching": [
-    "slightly voet contact op de voorvoet. weinig kniee bend. snelle GCT"
+    "Slightly voet contact op de voorvoet. weinig kniee bend. snelle GCT"
   ],
   "niveau": "Alle niveaus",
   "resources": []
 },
   {
   "id": "stand-sprong-to-3-loopsprongen",
-  "naam": "stand sprong to 3 loopsprongen",
+  "naam": "Stand sprong to 3 loopsprongen",
   "categorie": "plyometrics",
   "onderdelen": [
     "algemeen",
@@ -4635,18 +4636,18 @@ const EXERCISES = [
     "horden",
     "sprint"
   ],
-  "doel": "explosiviteit omzetten in reactiviteit",
+  "doel": "Explosiviteit omzetten in reactiviteit",
   "materiaal": [],
   "variaties": [],
   "coaching": [
-    "actief onder COM voet plaatsen. meer bouncy/ruimte voor minder impact, beter voor jeugd"
+    "Actief onder COM voet plaatsen. meer bouncy/ruimte voor minder impact, beter voor jeugd"
   ],
   "niveau": "Alle niveaus",
   "resources": []
 },
   {
   "id": "free-leg-take-off",
-  "naam": "free leg take-off",
+  "naam": "Free leg take-off",
   "categorie": "plyometrics",
   "onderdelen": [
     "algemeen",
@@ -4655,11 +4656,11 @@ const EXERCISES = [
     "horden",
     "sprint"
   ],
-  "doel": "verspring penultemet step verbeteren. \nop hogere snelheid en event spec, dus spec. vb",
+  "doel": "Verspring penultemet step verbeteren. \nop hogere snelheid en event spec, dus spec. vb",
   "materiaal": [],
   "variaties": [],
   "coaching": [
-    "snel in de afzet stappen met snelle knie inzet.",
+    "Snel in de afzet stappen met snelle knie inzet.",
     "Houd de voeten plat"
   ],
   "niveau": "Alle niveaus",
@@ -4676,11 +4677,11 @@ const EXERCISES = [
     "horden",
     "sprint"
   ],
-  "doel": "bot dichtheid vergroten",
+  "doel": "Bot dichtheid vergroten",
   "materiaal": [],
   "variaties": [],
   "coaching": [
-    "knieen naar buiten over de tenen. landen op gestrekte benen, zo min mogelijk doorzakken"
+    "Knieen naar buiten over de tenen. landen op gestrekte benen, zo min mogelijk doorzakken"
   ],
   "niveau": "Alle niveaus",
   "resources": []
@@ -4696,7 +4697,7 @@ const EXERCISES = [
     "horden",
     "sprint"
   ],
-  "doel": "bot dichtheid vergroten, balans. reactiviteit en enkel/voet versterken",
+  "doel": "Bot dichtheid vergroten, balans. reactiviteit en enkel/voet versterken",
   "materiaal": [],
   "variaties": [],
   "coaching": [],
@@ -4705,7 +4706,7 @@ const EXERCISES = [
 },
   {
   "id": "hops-w-stil-voor-afstand",
-  "naam": "hops \\w stil voor afstand",
+  "naam": "Hops \\w stil voor afstand",
   "categorie": "plyometrics",
   "onderdelen": [
     "algemeen",
@@ -4714,18 +4715,18 @@ const EXERCISES = [
     "horden",
     "sprint"
   ],
-  "doel": "force- application & absorption. stabiliteit. eccentric cap.",
+  "doel": "Force- application & absorption. stabiliteit. eccentric cap.",
   "materiaal": [],
   "variaties": [],
   "coaching": [
-    "volledige strekking en goede knie inzet bij afzet. land niet te ver voor COM(beetje mag). redelijk snel stil bij landing"
+    "Volledige strekking en goede knie inzet bij afzet. land niet te ver voor COM(beetje mag). redelijk snel stil bij landing"
   ],
   "niveau": "Alle niveaus",
   "resources": []
 },
   {
   "id": "hops-w-stil-en-knie-hoog-voor",
-  "naam": "hops \\w stil en knie hoog voor",
+  "naam": "Hops \\w stil en knie hoog voor",
   "categorie": "plyometrics",
   "onderdelen": [
     "algemeen",
@@ -4734,11 +4735,11 @@ const EXERCISES = [
     "horden",
     "sprint"
   ],
-  "doel": "essentric capaciteit verhogen. Force absorpsion. Explosiviteit van benen",
+  "doel": "Essentric capaciteit verhogen. Force absorpsion. Explosiviteit van benen",
   "materiaal": [],
   "variaties": [],
   "coaching": [
-    "stil bij landing.",
+    "Stil bij landing.",
     "Evt Versprong houding toevoegen"
   ],
   "niveau": "Alle niveaus",
@@ -4755,7 +4756,7 @@ const EXERCISES = [
     "horden",
     "sprint"
   ],
-  "doel": "eccentric capaciteit vergroten. bot dichtheid vergroten, balans. reactiviteit en enkel/voet versterken",
+  "doel": "Eccentric capaciteit vergroten. bot dichtheid vergroten, balans. reactiviteit en enkel/voet versterken",
   "materiaal": [],
   "variaties": [],
   "coaching": [],
@@ -4782,7 +4783,7 @@ const EXERCISES = [
 },
   {
   "id": "dept-jump-stick",
-  "naam": "dept jump & stick",
+  "naam": "Dept jump & stick",
   "categorie": "plyometrics",
   "onderdelen": [
     "algemeen",
@@ -4791,18 +4792,18 @@ const EXERCISES = [
     "horden",
     "sprint"
   ],
-  "doel": "bot dichtheid vergroten en eccentric capaciteit vergroten.",
+  "doel": "Bot dichtheid vergroten en eccentric capaciteit vergroten.",
   "materiaal": [],
   "variaties": [],
   "coaching": [
-    "knieen naar buiten over de tenen. landen op gestrekte benen, zo min mogelijk doorzakken"
+    "Knieen naar buiten over de tenen. landen op gestrekte benen, zo min mogelijk doorzakken"
   ],
   "niveau": "Alle niveaus",
   "resources": []
 },
   {
   "id": "zijwaarts-hinken",
-  "naam": "zijwaarts hinken",
+  "naam": "Zijwaarts hinken",
   "categorie": "plyometrics",
   "onderdelen": [
     "algemeen",
@@ -4811,12 +4812,12 @@ const EXERCISES = [
     "horden",
     "sprint"
   ],
-  "doel": "reactiviteit en enkel/voet versterken, met coordinatie",
+  "doel": "Reactiviteit en enkel/voet versterken, met coordinatie",
   "materiaal": [],
   "variaties": [],
   "coaching": [
-    "altijd beide benen elke kant op(dus 4x)",
-    "korte grond contacten met gestrekte benen"
+    "Altijd beide benen elke kant op(dus 4x)",
+    "Korte grond contacten met gestrekte benen"
   ],
   "niveau": "Alle niveaus",
   "resources": []
@@ -4832,11 +4833,11 @@ const EXERCISES = [
     "horden",
     "sprint"
   ],
-  "doel": "boxe box = accleratie based. Power & kracht ontwikkelen",
+  "doel": "Boxe box = accleratie based. Power & kracht ontwikkelen",
   "materiaal": [],
   "variaties": [],
   "coaching": [
-    "explosief omhoog springen met volledige strekking"
+    "Explosief omhoog springen met volledige strekking"
   ],
   "niveau": "Alle niveaus",
   "resources": []
@@ -4852,11 +4853,11 @@ const EXERCISES = [
     "horden",
     "sprint"
   ],
-  "doel": "essentric capaciteit verhogen en reactiviteit en enkels/voet versterken",
+  "doel": "Essentric capaciteit verhogen en reactiviteit en enkels/voet versterken",
   "materiaal": [],
   "variaties": [],
   "coaching": [
-    "korte grond contacten met gestrekte benen"
+    "Korte grond contacten met gestrekte benen"
   ],
   "niveau": "Alle niveaus",
   "resources": []
@@ -4872,11 +4873,11 @@ const EXERCISES = [
     "horden",
     "sprint"
   ],
-  "doel": "reactiviteit en enkel/voet versterken, met coordinatie. houd snelheid laag voor capaciteit opbouw",
+  "doel": "Reactiviteit en enkel/voet versterken, met coordinatie. houd snelheid laag voor capaciteit opbouw",
   "materiaal": [],
   "variaties": [],
   "coaching": [
-    "korte grond contacten met gestrekte benen"
+    "Korte grond contacten met gestrekte benen"
   ],
   "niveau": "Alle niveaus",
   "resources": []
@@ -4892,7 +4893,7 @@ const EXERCISES = [
     "horden",
     "sprint"
   ],
-  "doel": "essentric capaciteit verhogen en reactiviteit en enkels/voet versterken",
+  "doel": "Essentric capaciteit verhogen en reactiviteit en enkels/voet versterken",
   "materiaal": [],
   "variaties": [],
   "coaching": [],
@@ -4901,7 +4902,7 @@ const EXERCISES = [
 },
   {
   "id": "platte-voet-hops",
-  "naam": "platte voet hops",
+  "naam": "Platte voet hops",
   "categorie": "plyometrics",
   "onderdelen": [
     "algemeen",
@@ -4914,7 +4915,7 @@ const EXERCISES = [
   "materiaal": [],
   "variaties": [],
   "coaching": [
-    "kort op de grond, land op platte voet onder COM.",
+    "Kort op de grond, land op platte voet onder COM.",
     "Gehele strekken van been na afzet"
   ],
   "niveau": "Alle niveaus",
@@ -4922,7 +4923,7 @@ const EXERCISES = [
 },
   {
   "id": "hinkele-met-obstacle",
-  "naam": "hinkele met obstacle",
+  "naam": "Hinkele met obstacle",
   "categorie": "plyometrics",
   "onderdelen": [
     "algemeen",
@@ -4931,12 +4932,12 @@ const EXERCISES = [
     "horden",
     "sprint"
   ],
-  "doel": "reactiviteit en enkel/voet versterken, met coordinatie",
+  "doel": "Reactiviteit en enkel/voet versterken, met coordinatie",
   "materiaal": [],
   "variaties": [],
   "coaching": [
-    "korte grond contacten met gestrekte benen",
-    "cycle beweging van springbeen. lcihte knie buiging bij landing"
+    "Korte grond contacten met gestrekte benen",
+    "Cycle beweging van springbeen. lcihte knie buiging bij landing"
   ],
   "niveau": "Alle niveaus",
   "resources": []
@@ -4952,12 +4953,12 @@ const EXERCISES = [
     "horden",
     "sprint"
   ],
-  "doel": "reactiviteit en enkel/voet versterken. Voeg medbal toe voor power&kracht in voorbereiding",
+  "doel": "Reactiviteit en enkel/voet versterken. Voeg medbal toe voor power&kracht in voorbereiding",
   "materiaal": [],
   "variaties": [],
   "coaching": [
-    "kort op de grond en balans houden",
-    "kan ook over pion/hekje of op commando naar kleur pion"
+    "Kort op de grond en balans houden",
+    "Kan ook over pion/hekje of op commando naar kleur pion"
   ],
   "niveau": "Alle niveaus",
   "resources": []
@@ -4973,18 +4974,18 @@ const EXERCISES = [
     "horden",
     "sprint"
   ],
-  "doel": "reactiviteit en enkel/voet versterken",
+  "doel": "Reactiviteit en enkel/voet versterken",
   "materiaal": [],
   "variaties": [],
   "coaching": [
-    "gestrekte benen en alles uit de enkels halen. korte grond contact"
+    "Gestrekte benen en alles uit de enkels halen. korte grond contact"
   ],
   "niveau": "Alle niveaus",
   "resources": []
 },
   {
   "id": "hinkelen-voet-voor",
-  "naam": "hinkelen voet voor",
+  "naam": "Hinkelen voet voor",
   "categorie": "plyometrics",
   "onderdelen": [
     "algemeen",
@@ -4993,18 +4994,18 @@ const EXERCISES = [
     "horden",
     "sprint"
   ],
-  "doel": "actieve voet plaatsing bij afzet",
+  "doel": "Actieve voet plaatsing bij afzet",
   "materiaal": [],
   "variaties": [],
   "coaching": [
-    "voet voor houden en actief de grond in"
+    "Voet voor houden en actief de grond in"
   ],
   "niveau": "Alle niveaus",
   "resources": []
 },
   {
   "id": "hinkelen-met-knie-hoog",
-  "naam": "hinkelen met knie hoog",
+  "naam": "Hinkelen met knie hoog",
   "categorie": "plyometrics",
   "onderdelen": [
     "algemeen",
@@ -5017,14 +5018,14 @@ const EXERCISES = [
   "materiaal": [],
   "variaties": [],
   "coaching": [
-    "houd hak v.d grond, hoge knie & triple extension"
+    "Houd hak v.d grond, hoge knie & triple extension"
   ],
   "niveau": "Alle niveaus",
   "resources": []
 },
   {
   "id": "hinkelen",
-  "naam": "hinkelen",
+  "naam": "Hinkelen",
   "categorie": "plyometrics",
   "onderdelen": [
     "algemeen",
@@ -5033,12 +5034,12 @@ const EXERCISES = [
     "horden",
     "sprint"
   ],
-  "doel": "reactiviteit en enkel/voet versterken, met coordinatie",
+  "doel": "Reactiviteit en enkel/voet versterken, met coordinatie",
   "materiaal": [],
   "variaties": [],
   "coaching": [
-    "korte grond contacten met gestrekte benen",
-    "opzij hinken, is zowel voorste als achterste voet"
+    "Korte grond contacten met gestrekte benen",
+    "Opzij hinken, is zowel voorste als achterste voet"
   ],
   "niveau": "Alle niveaus",
   "resources": []
@@ -5054,18 +5055,18 @@ const EXERCISES = [
     "horden",
     "sprint"
   ],
-  "doel": "reactiviteit en enkel/voet versterken",
+  "doel": "Reactiviteit en enkel/voet versterken",
   "materiaal": [],
   "variaties": [],
   "coaching": [
-    "gestrekte benen en alles uit de enkels halen. korte grond contacten"
+    "Gestrekte benen en alles uit de enkels halen. korte grond contacten"
   ],
   "niveau": "Alle niveaus",
   "resources": []
 },
   {
   "id": "lage-drop-jump",
-  "naam": "lage drop jump",
+  "naam": "Lage drop jump",
   "categorie": "plyometrics",
   "onderdelen": [
     "algemeen",
@@ -5074,19 +5075,19 @@ const EXERCISES = [
     "horden",
     "sprint"
   ],
-  "doel": "reactiviteit en enkel/voet versterken. coordinatie",
+  "doel": "Reactiviteit en enkel/voet versterken. coordinatie",
   "materiaal": [],
   "variaties": [],
   "coaching": [
-    "gestrekte benen en dus triple-extension en alles uit de enkels halen. korte grond contacten. hoogte maakt niet uit",
-    "gebruik met dropjumps geen extra gewicht"
+    "Gestrekte benen en dus triple-extension en alles uit de enkels halen. korte grond contacten. hoogte maakt niet uit",
+    "Gebruik met dropjumps geen extra gewicht"
   ],
   "niveau": "Alle niveaus",
   "resources": []
 },
   {
   "id": "drop-jumps-lowering",
-  "naam": "drop jumps lowering",
+  "naam": "Drop jumps lowering",
   "categorie": "plyometrics",
   "onderdelen": [
     "algemeen",
@@ -5095,11 +5096,11 @@ const EXERCISES = [
     "horden",
     "sprint"
   ],
-  "doel": "reactiviteit van enkels en voeten",
+  "doel": "Reactiviteit van enkels en voeten",
   "materiaal": [],
   "variaties": [],
   "coaching": [
-    "voeten naast elkaar houden. triple extension. minimal knee bend, alles uit de enkels en voet halen, slightly forefoot landing"
+    "Voeten naast elkaar houden. triple extension. minimal knee bend, alles uit de enkels en voet halen, slightly forefoot landing"
   ],
   "niveau": "Alle niveaus",
   "resources": []
@@ -5115,11 +5116,11 @@ const EXERCISES = [
     "horden",
     "sprint"
   ],
-  "doel": "reactiviteit en enkel/voet versterken, met coordinatie",
+  "doel": "Reactiviteit en enkel/voet versterken, met coordinatie",
   "materiaal": [],
   "variaties": [],
   "coaching": [
-    "korte grond contacten met gestrekte benen"
+    "Korte grond contacten met gestrekte benen"
   ],
   "niveau": "Alle niveaus",
   "resources": []
@@ -5135,7 +5136,7 @@ const EXERCISES = [
     "horden",
     "sprint"
   ],
-  "doel": "reactiviteit en enkel/voet versterken",
+  "doel": "Reactiviteit en enkel/voet versterken",
   "materiaal": [],
   "variaties": [],
   "coaching": [
@@ -5156,11 +5157,11 @@ const EXERCISES = [
     "horden",
     "sprint"
   ],
-  "doel": "reactiviteit combineren met sprint",
+  "doel": "Reactiviteit combineren met sprint",
   "materiaal": [],
   "variaties": [],
   "coaching": [
-    "korte grond contacten met gestrekte benen"
+    "Korte grond contacten met gestrekte benen"
   ],
   "niveau": "Alle niveaus",
   "resources": []
@@ -5176,18 +5177,18 @@ const EXERCISES = [
     "horden",
     "sprint"
   ],
-  "doel": "essentric capaciteit verhogen en reactiviteit en enkels/voet versterken",
+  "doel": "Essentric capaciteit verhogen en reactiviteit en enkels/voet versterken",
   "materiaal": [],
   "variaties": [],
   "coaching": [
-    "korte grond contacten met gestrekte benen"
+    "Korte grond contacten met gestrekte benen"
   ],
   "niveau": "Alle niveaus",
   "resources": []
 },
   {
   "id": "bunny-hup-maar-steeds-lager",
-  "naam": "bunny hup maar steeds lager",
+  "naam": "Bunny hup maar steeds lager",
   "categorie": "plyometrics",
   "onderdelen": [
     "algemeen",
@@ -5196,11 +5197,11 @@ const EXERCISES = [
     "horden",
     "sprint"
   ],
-  "doel": "reactiveit met essenctric capaciteit vergroten",
+  "doel": "Reactiveit met essenctric capaciteit vergroten",
   "materiaal": [],
   "variaties": [],
   "coaching": [
-    "korte grond contacten met gestrekte benen"
+    "Korte grond contacten met gestrekte benen"
   ],
   "niveau": "Alle niveaus",
   "resources": []
@@ -5216,11 +5217,11 @@ const EXERCISES = [
     "horden",
     "sprint"
   ],
-  "doel": "power & kracht ontwikkelen, met trage reactieve sprongen. voor alg. vb.",
+  "doel": "Power & kracht ontwikkelen, met trage reactieve sprongen. voor alg. vb.",
   "materiaal": [],
   "variaties": [],
   "coaching": [
-    "ondanks extern gewicht, wel kortere grondcontacten en altijd triple extend"
+    "Ondanks extern gewicht, wel kortere grondcontacten en altijd triple extend"
   ],
   "niveau": "Alle niveaus",
   "resources": []
@@ -5254,18 +5255,18 @@ const EXERCISES = [
     "horden",
     "sprint"
   ],
-  "doel": "essentric capaciteit verhogen en reactiviteit en enkels/voet versterken",
+  "doel": "Essentric capaciteit verhogen en reactiviteit en enkels/voet versterken",
   "materiaal": [],
   "variaties": [],
   "coaching": [
-    "snel van van de grond komen in de landing van de kikkersprong"
+    "Snel van van de grond komen in de landing van de kikkersprong"
   ],
   "niveau": "Alle niveaus",
   "resources": []
 },
   {
   "id": "hoge-drop-jump",
-  "naam": "hoge drop jump",
+  "naam": "Hoge drop jump",
   "categorie": "plyometrics",
   "onderdelen": [
     "algemeen",
@@ -5274,11 +5275,11 @@ const EXERCISES = [
     "horden",
     "sprint"
   ],
-  "doel": "kracht verbeteren van quads, hamstring, enkels.",
+  "doel": "Kracht verbeteren van quads, hamstring, enkels.",
   "materiaal": [],
   "variaties": [],
   "coaching": [
-    "gebruik met dropjumps geen extra gewicht"
+    "Gebruik met dropjumps geen extra gewicht"
   ],
   "niveau": "Alle niveaus",
   "resources": []
@@ -5294,7 +5295,7 @@ const EXERCISES = [
     "horden",
     "sprint"
   ],
-  "doel": "reactiviteit en enkel/voet versterken, met coordinatie",
+  "doel": "Reactiviteit en enkel/voet versterken, met coordinatie",
   "materiaal": [],
   "variaties": [],
   "coaching": [],
@@ -5312,11 +5313,11 @@ const EXERCISES = [
     "horden",
     "sprint"
   ],
-  "doel": "over een lijn schuin heen en weer bunny huppen",
+  "doel": "Over een lijn schuin heen en weer bunny huppen",
   "materiaal": [],
   "variaties": [],
   "coaching": [
-    "korte grond contacten met gestrekte benen"
+    "Korte grond contacten met gestrekte benen"
   ],
   "niveau": "Alle niveaus",
   "resources": []
@@ -5332,12 +5333,12 @@ const EXERCISES = [
     "horden",
     "sprint"
   ],
-  "doel": "ecccentric capaciteit verhogen en reactiviteit en enkels/voet versterken",
+  "doel": "Ecccentric capaciteit verhogen en reactiviteit en enkels/voet versterken",
   "materiaal": [],
   "variaties": [],
   "coaching": [
-    "korte grond contacten met gestrekte benen",
-    "heel goed te combineren met hops en hinks met hoepes en hekjes"
+    "Korte grond contacten met gestrekte benen",
+    "Heel goed te combineren met hops en hinks met hoepes en hekjes"
   ],
   "niveau": "Alle niveaus",
   "resources": []
@@ -5353,11 +5354,11 @@ const EXERCISES = [
     "horden",
     "sprint"
   ],
-  "doel": "reactiviteit en enkel/voet versterken, met coordinatie",
+  "doel": "Reactiviteit en enkel/voet versterken, met coordinatie",
   "materiaal": [],
   "variaties": [],
   "coaching": [
-    "korte grond contacten met gestrekte benen"
+    "Korte grond contacten met gestrekte benen"
   ],
   "niveau": "Alle niveaus",
   "resources": []
@@ -5373,18 +5374,18 @@ const EXERCISES = [
     "horden",
     "sprint"
   ],
-  "doel": "ecccentric capaciteit verhogen en reactiviteit en enkels/voet versterken",
+  "doel": "Ecccentric capaciteit verhogen en reactiviteit en enkels/voet versterken",
   "materiaal": [],
   "variaties": [],
   "coaching": [
-    "korte grond contacten met gestrekte benen"
+    "Korte grond contacten met gestrekte benen"
   ],
   "niveau": "Alle niveaus",
   "resources": []
 },
   {
   "id": "bunny-hup-w-uitvalspas",
-  "naam": "bunny hup \\w uitvalspas",
+  "naam": "Bunny hup \\w uitvalspas",
   "categorie": "plyometrics",
   "onderdelen": [
     "algemeen",
@@ -5393,11 +5394,11 @@ const EXERCISES = [
     "horden",
     "sprint"
   ],
-  "doel": "isometrics, reactiviteit en enkels /voeten versterken, coördinatie",
+  "doel": "Isometrics, reactiviteit en enkels /voeten versterken, coördinatie",
   "materiaal": [],
   "variaties": [],
   "coaching": [
-    "korte grond contacten met gestrekte benen"
+    "Korte grond contacten met gestrekte benen"
   ],
   "niveau": "Alle niveaus",
   "resources": []
@@ -5413,11 +5414,11 @@ const EXERCISES = [
     "horden",
     "sprint"
   ],
-  "doel": "reactiviteit en enkel/voet versterken, met coordinatie",
+  "doel": "Reactiviteit en enkel/voet versterken, met coordinatie",
   "materiaal": [],
   "variaties": [],
   "coaching": [
-    "korte grond contacten met gestrekte benen"
+    "Korte grond contacten met gestrekte benen"
   ],
   "niveau": "Alle niveaus",
   "resources": []
@@ -5451,18 +5452,18 @@ const EXERCISES = [
     "horden",
     "sprint"
   ],
-  "doel": "balans, concentric, enkels en voeten versterken. Landen en dus ook bot dichtheid vergroten",
+  "doel": "Balans, concentric, enkels en voeten versterken. Landen en dus ook bot dichtheid vergroten",
   "materiaal": [],
   "variaties": [],
   "coaching": [
-    "heel goed te combineren met hops en hinks met hoepes en hekjes"
+    "Heel goed te combineren met hops en hinks met hoepes en hekjes"
   ],
   "niveau": "Alle niveaus",
   "resources": []
 },
   {
   "id": "lage-drop-jump-sprong-voor",
-  "naam": "lage drop jump + sprong voor",
+  "naam": "Lage drop jump + sprong voor",
   "categorie": "plyometrics",
   "onderdelen": [
     "algemeen",
@@ -5471,7 +5472,7 @@ const EXERCISES = [
     "horden",
     "sprint"
   ],
-  "doel": "accleratie based power en reactiveit. .",
+  "doel": "Accleratie based power en reactiveit. .",
   "materiaal": [],
   "variaties": [],
   "coaching": [],
@@ -5480,7 +5481,7 @@ const EXERCISES = [
 },
   {
   "id": "kneeling-to-broadjump",
-  "naam": "kneeling to broadjump",
+  "naam": "Kneeling to broadjump",
   "categorie": "plyometrics",
   "onderdelen": [
     "algemeen",
@@ -5489,18 +5490,18 @@ const EXERCISES = [
     "horden",
     "sprint"
   ],
-  "doel": "concentric. Explosief in acclecatie houdingen",
+  "doel": "Concentric. Explosief in acclecatie houdingen",
   "materiaal": [],
   "variaties": [],
   "coaching": [
-    "snel de broadjump inzetten"
+    "Snel de broadjump inzetten"
   ],
   "niveau": "Alle niveaus",
   "resources": []
 },
   {
   "id": "borst-springen",
-  "naam": "borst springen",
+  "naam": "Borst springen",
   "categorie": "plyometrics",
   "onderdelen": [
     "algemeen",
@@ -5509,18 +5510,18 @@ const EXERCISES = [
     "horden",
     "sprint"
   ],
-  "doel": "reactiviteit, enkels en voeten versterken",
+  "doel": "Reactiviteit, enkels en voeten versterken",
   "materiaal": [],
   "variaties": [],
   "coaching": [
-    "korte grond contacten, blijf recht, benen nagenoeg gestrekt bij landing"
+    "Korte grond contacten, blijf recht, benen nagenoeg gestrekt bij landing"
   ],
   "niveau": "Alle niveaus",
   "resources": []
 },
   {
   "id": "multi-kikkersprongen-voor-afstand",
-  "naam": "multi kikkersprongen voor afstand",
+  "naam": "Multi kikkersprongen voor afstand",
   "categorie": "plyometrics",
   "onderdelen": [
     "algemeen",
@@ -5529,18 +5530,18 @@ const EXERCISES = [
     "horden",
     "sprint"
   ],
-  "doel": "reactiviteit in acceleratie houding",
+  "doel": "Reactiviteit in acceleratie houding",
   "materiaal": [],
   "variaties": [],
   "coaching": [
-    "voeten afwikkelen, in een keer door. armen voor achter mee nemen. knieën naar buiten duwen"
+    "Voeten afwikkelen, in een keer door. armen voor achter mee nemen. knieën naar buiten duwen"
   ],
   "niveau": "Alle niveaus",
   "resources": []
 },
   {
   "id": "hoge-horde-sprongen",
-  "naam": "hoge horde sprongen",
+  "naam": "Hoge horde sprongen",
   "categorie": "plyometrics",
   "onderdelen": [
     "algemeen",
@@ -5549,11 +5550,11 @@ const EXERCISES = [
     "horden",
     "sprint"
   ],
-  "doel": "kracht&power ontwikkelen. concentric capaciteit verhogen en reactiviteit met langere grond contacten dus meer accleratie based",
+  "doel": "Kracht&power ontwikkelen. concentric capaciteit verhogen en reactiviteit met langere grond contacten dus meer accleratie based",
   "materiaal": [],
   "variaties": [],
   "coaching": [
-    "relatief langere grond contacted meer"
+    "Relatief langere grond contacted meer"
   ],
   "niveau": "Alle niveaus",
   "resources": []
@@ -5569,7 +5570,7 @@ const EXERCISES = [
     "horden",
     "sprint"
   ],
-  "doel": "eccentric capaciteit vergroten. reactiviteit en enkels/voet versterken",
+  "doel": "Eccentric capaciteit vergroten. reactiviteit en enkels/voet versterken",
   "materiaal": [],
   "variaties": [],
   "coaching": [],
@@ -5587,11 +5588,11 @@ const EXERCISES = [
     "horden",
     "sprint"
   ],
-  "doel": "reactiviteit en afwisselings coordinatie",
+  "doel": "Reactiviteit en afwisselings coordinatie",
   "materiaal": [],
   "variaties": [],
   "coaching": [
-    "actieve voeten, tenen op"
+    "Actieve voeten, tenen op"
   ],
   "niveau": "Alle niveaus",
   "resources": []
@@ -5625,7 +5626,7 @@ const EXERCISES = [
     "horden",
     "sprint"
   ],
-  "doel": "reactivtiteti",
+  "doel": "Reactivtiteti",
   "materiaal": [],
   "variaties": [],
   "coaching": [],
@@ -5677,8 +5678,8 @@ const EXERCISES = [
   "coaching": [
     "Arm gebruik is belangrijk.",
     "Grootblijven hoog in de heupen en op de voorvoet = enkel stiffness!",
-    "voeg medbal toe voor essentric capacity.",
-    "voeg stok toe voor externe focus op groot blijven.",
+    "Voeg medbal toe voor essentric capacity.",
+    "Voeg stok toe voor externe focus op groot blijven.",
     "Langzaam en moment van vasthouden in jezus stijl bv, zorgt voor stabiliteit"
   ],
   "niveau": "Alle niveaus",
@@ -5697,8 +5698,8 @@ const EXERCISES = [
   "coaching": [
     "Arm gebruik is belangrijk.",
     "Grootblijven hoog in de heupen en op de voorvoet = enkel stiffness!",
-    "voeg medbal toe voor essentric capacity.",
-    "voeg stok toe voor externe focus op groot blijven.",
+    "Voeg medbal toe voor essentric capacity.",
+    "Voeg stok toe voor externe focus op groot blijven.",
     "Langzaam en moment van vasthouden in jezus stijl bv, zorgt voor stabiliteit"
   ],
   "niveau": "Alle niveaus",
@@ -5717,8 +5718,8 @@ const EXERCISES = [
   "coaching": [
     "Arm gebruik is belangrijk.",
     "Grootblijven hoog in de heupen en op de voorvoet = enkel stiffness!",
-    "voeg medbal toe voor essentric capacity.",
-    "voeg stok toe voor externe focus op groot blijven.",
+    "Voeg medbal toe voor essentric capacity.",
+    "Voeg stok toe voor externe focus op groot blijven.",
     "Langzaam en moment van vasthouden in jezus stijl bv, zorgt voor stabiliteit"
   ],
   "niveau": "Alle niveaus",
@@ -5737,8 +5738,8 @@ const EXERCISES = [
   "coaching": [
     "Arm gebruik is belangrijk.",
     "Grootblijven hoog in de heupen en op de voorvoet = enkel stiffness!",
-    "voeg medbal toe voor essentric capacity.",
-    "voeg stok toe voor externe focus op groot blijven.",
+    "Voeg medbal toe voor essentric capacity.",
+    "Voeg stok toe voor externe focus op groot blijven.",
     "Langzaam en moment van vasthouden in jezus stijl bv, zorgt voor stabiliteit"
   ],
   "niveau": "Alle niveaus",
@@ -5774,8 +5775,8 @@ const EXERCISES = [
   "coaching": [
     "Arm gebruik is belangrijk.",
     "Grootblijven hoog in de heupen en op de voorvoet = enkel stiffness!",
-    "voeg medbal toe voor essentric capacity.",
-    "voeg stok toe voor externe focus op groot blijven.",
+    "Voeg medbal toe voor essentric capacity.",
+    "Voeg stok toe voor externe focus op groot blijven.",
     "Langzaam en moment van vasthouden in jezus stijl bv, zorgt voor stabiliteit"
   ],
   "niveau": "Alle niveaus",
@@ -5809,7 +5810,7 @@ const EXERCISES = [
   "materiaal": [],
   "variaties": [],
   "coaching": [
-    "add medballen of stok voor balans & core en sterke heupen .",
+    "Add medballen of stok voor balans & core en sterke heupen .",
     "Voorvoet",
     "Gebruik ook eens geen handen voor meer hip mobiliteit"
   ],
@@ -5827,7 +5828,7 @@ const EXERCISES = [
   "materiaal": [],
   "variaties": [],
   "coaching": [
-    "add medballen voor balans & core.",
+    "Add medballen voor balans & core.",
     "Voorvoet",
     "Armen gebruiken voor naar voren stuwen."
   ],
@@ -5864,16 +5865,16 @@ const EXERCISES = [
 },
   {
   "id": "wall-drive",
-  "naam": "wall drive",
+  "naam": "Wall drive",
   "categorie": "techniek",
   "onderdelen": [
     "horden"
   ],
-  "doel": "lead leg",
+  "doel": "Lead leg",
   "materiaal": [],
   "variaties": [],
   "coaching": [
-    "met de knie als eerst naar voor de muur aanvallen. hak vanaf de bil naar voor. laatste pas onder de COM plaatsen"
+    "Met de knie als eerst naar voor de muur aanvallen. hak vanaf de bil naar voor. laatste pas onder de COM plaatsen"
   ],
   "niveau": "Alle niveaus",
   "resources": []
@@ -5885,27 +5886,27 @@ const EXERCISES = [
   "onderdelen": [
     "horden"
   ],
-  "doel": "lead leg",
+  "doel": "Lead leg",
   "materiaal": [],
   "variaties": [],
   "coaching": [
-    "lean in horde, hak vanaf de bil naar voor. laatste pas onder de COM plaatsen"
+    "Lean in horde, hak vanaf de bil naar voor. laatste pas onder de COM plaatsen"
   ],
   "niveau": "Alle niveaus",
   "resources": []
 },
   {
   "id": "stepping-3-step-lead-leg-only",
-  "naam": "stepping 3 step lead leg only",
+  "naam": "Stepping 3 step lead leg only",
   "categorie": "techniek",
   "onderdelen": [
     "horden"
   ],
-  "doel": "lead leg",
+  "doel": "Lead leg",
   "materiaal": [],
   "variaties": [],
   "coaching": [
-    "lean in horde, knie eerst vanaf de bil en snel na de horde op de grond.",
+    "Lean in horde, knie eerst vanaf de bil en snel na de horde op de grond.",
     "Aanvals arm naar voor"
   ],
   "niveau": "Alle niveaus",
@@ -5918,11 +5919,11 @@ const EXERCISES = [
   "onderdelen": [
     "horden"
   ],
-  "doel": "lead leg",
+  "doel": "Lead leg",
   "materiaal": [],
   "variaties": [],
   "coaching": [
-    "lean in horde, knie eerst vanaf de bil en snel na de horde op de grond.",
+    "Lean in horde, knie eerst vanaf de bil en snel na de horde op de grond.",
     "Aanvals arm naar voor"
   ],
   "niveau": "Alle niveaus",
@@ -5935,11 +5936,11 @@ const EXERCISES = [
   "onderdelen": [
     "horden"
   ],
-  "doel": "lead leg",
+  "doel": "Lead leg",
   "materiaal": [],
   "variaties": [],
   "coaching": [
-    "lean in horde, knie eerst vanaf de bil en snel na de horde op de grond.",
+    "Lean in horde, knie eerst vanaf de bil en snel na de horde op de grond.",
     "Aanvals arm naar voor"
   ],
   "niveau": "Alle niveaus",
@@ -5952,11 +5953,11 @@ const EXERCISES = [
   "onderdelen": [
     "horden"
   ],
-  "doel": "lead leg",
+  "doel": "Lead leg",
   "materiaal": [],
   "variaties": [],
   "coaching": [
-    "lean in horde, knie eerst vanaf de bil en snel na de horde op de grond.",
+    "Lean in horde, knie eerst vanaf de bil en snel na de horde op de grond.",
     "Aanvals arm naar voor"
   ],
   "niveau": "Alle niveaus",
@@ -5969,11 +5970,11 @@ const EXERCISES = [
   "onderdelen": [
     "horden"
   ],
-  "doel": "trail leg",
+  "doel": "Trail leg",
   "materiaal": [],
   "variaties": [],
   "coaching": [
-    "knie hoog naar de borst toe trekken. bijtrek been dicht bij je houden, actief onder je plaatsen bij landing"
+    "Knie hoog naar de borst toe trekken. bijtrek been dicht bij je houden, actief onder je plaatsen bij landing"
   ],
   "niveau": "Alle niveaus",
   "resources": []
@@ -5985,7 +5986,7 @@ const EXERCISES = [
   "onderdelen": [
     "horden"
   ],
-  "doel": "trail leg",
+  "doel": "Trail leg",
   "materiaal": [],
   "variaties": [],
   "coaching": [
@@ -5997,16 +5998,16 @@ const EXERCISES = [
 },
   {
   "id": "trail-leg-muur-hek-drill",
-  "naam": "trail leg muur/hek drill",
+  "naam": "Trail leg muur/hek drill",
   "categorie": "techniek",
   "onderdelen": [
     "horden"
   ],
-  "doel": "trail leg",
+  "doel": "Trail leg",
   "materiaal": [],
   "variaties": [],
   "coaching": [
-    "knie hoog naar de borst toe trekken. bijtrek been dicht bij je houden, actief onder je plaatsen bij landing"
+    "Knie hoog naar de borst toe trekken. bijtrek been dicht bij je houden, actief onder je plaatsen bij landing"
   ],
   "niveau": "Alle niveaus",
   "resources": []
@@ -6018,7 +6019,7 @@ const EXERCISES = [
   "onderdelen": [
     "horden"
   ],
-  "doel": "trail leg",
+  "doel": "Trail leg",
   "materiaal": [],
   "variaties": [],
   "coaching": [
@@ -6034,7 +6035,7 @@ const EXERCISES = [
   "onderdelen": [
     "horden"
   ],
-  "doel": "trail leg",
+  "doel": "Trail leg",
   "materiaal": [],
   "variaties": [],
   "coaching": [
@@ -6045,12 +6046,12 @@ const EXERCISES = [
 },
   {
   "id": "horde-stap-met-arm-op-horde",
-  "naam": "horde stap met arm op horde",
+  "naam": "Horde stap met arm op horde",
   "categorie": "techniek",
   "onderdelen": [
     "horden"
   ],
-  "doel": "trail leg & heup mobiliteit",
+  "doel": "Trail leg & heup mobiliteit",
   "materiaal": [],
   "variaties": [],
   "coaching": [],
@@ -6059,65 +6060,65 @@ const EXERCISES = [
 },
   {
   "id": "horde-stappen-w-hup",
-  "naam": "horde stappen \\w hup",
+  "naam": "Horde stappen \\w hup",
   "categorie": "techniek",
   "onderdelen": [
     "horden"
   ],
-  "doel": "trail leg & lead leg",
+  "doel": "Trail leg & lead leg",
   "materiaal": [],
   "variaties": [],
   "coaching": [
-    "recht aanvals been en bijtrek been high en tight bij de bilen"
+    "Recht aanvals been en bijtrek been high en tight bij de bilen"
   ],
   "niveau": "Alle niveaus",
   "resources": []
 },
   {
   "id": "horde-switch",
-  "naam": "horde switch",
+  "naam": "Horde switch",
   "categorie": "techniek",
   "onderdelen": [
     "horden"
   ],
-  "doel": "trail leg & lead leg",
+  "doel": "Trail leg & lead leg",
   "materiaal": [],
   "variaties": [],
   "coaching": [
-    "hordes dusdanig kort voor goede knie inzet!"
+    "Hordes dusdanig kort voor goede knie inzet!"
   ],
   "niveau": "Alle niveaus",
   "resources": []
 },
   {
   "id": "horde-stappen-voor-achter",
-  "naam": "horde stappen voor/achter",
+  "naam": "Horde stappen voor/achter",
   "categorie": "techniek",
   "onderdelen": [
     "horden"
   ],
-  "doel": "trail leg & lead leg & heup mobiliteit",
+  "doel": "Trail leg & lead leg & heup mobiliteit",
   "materiaal": [],
   "variaties": [],
   "coaching": [
-    "recht aanvals been met knie eerst en bijtrek been high en tight bij de bilen",
-    "arm op borst voor meer heup focus"
+    "Recht aanvals been met knie eerst en bijtrek been high en tight bij de bilen",
+    "Arm op borst voor meer heup focus"
   ],
   "niveau": "Alle niveaus",
   "resources": []
 },
   {
   "id": "horde-stappen-met-trail-leg-stok",
-  "naam": "horde stappen met trail leg stok",
+  "naam": "Horde stappen met trail leg stok",
   "categorie": "techniek",
   "onderdelen": [
     "horden"
   ],
-  "doel": "trail leg hoog richting de borst",
+  "doel": "Trail leg hoog richting de borst",
   "materiaal": [],
   "variaties": [],
   "coaching": [
-    "behoud van aanvals been mechanics. trail leg hak gaat langs de billen.",
+    "Behoud van aanvals been mechanics. trail leg hak gaat langs de billen.",
     "https://www.instagram.com/reel/DEc1JKpJd1i/?igsh=bTgyNzRlb285c204"
   ],
   "niveau": "Alle niveaus",
@@ -6131,7 +6132,7 @@ const EXERCISES = [
 },
   {
   "id": "2x-horde-stappen-daarna-2x-horde-dans-opzij-2x-horde-stappen",
-  "naam": "2x Horde stappen daarna 2x horde dans opzij, 2x horde stappen",
+  "naam": "2X Horde stappen daarna 2x horde dans opzij, 2x horde stappen",
   "categorie": "techniek",
   "onderdelen": [
     "horden"
@@ -6153,16 +6154,16 @@ const EXERCISES = [
 },
   {
   "id": "bijtrek-been-zit-op-horde",
-  "naam": "bijtrek been zit op horde",
+  "naam": "Bijtrek been zit op horde",
   "categorie": "techniek",
   "onderdelen": [
     "horden"
   ],
-  "doel": "trial leg",
+  "doel": "Trial leg",
   "materiaal": [],
   "variaties": [],
   "coaching": [
-    "hoge knie richting de borst",
+    "Hoge knie richting de borst",
     "https://www.instagram.com/reel/DVrUa-hiPQo/?igsh=Mmhva253YWgxNGx1"
   ],
   "niveau": "Alle niveaus",
@@ -6176,7 +6177,7 @@ const EXERCISES = [
 },
   {
   "id": "dead-bug",
-  "naam": "dead bug",
+  "naam": "Dead bug",
   "categorie": "kracht",
   "onderdelen": [
     "algemeen",
@@ -6209,7 +6210,7 @@ const EXERCISES = [
     "discus",
     "speer"
   ],
-  "doel": "core, pull",
+  "doel": "Core, pull",
   "materiaal": [],
   "variaties": [],
   "coaching": [],
@@ -6239,7 +6240,7 @@ const EXERCISES = [
 },
   {
   "id": "handstand-walk-tegen-muur",
-  "naam": "handstand walk tegen muur",
+  "naam": "Handstand walk tegen muur",
   "categorie": "kracht",
   "onderdelen": [
     "algemeen",
@@ -6251,7 +6252,7 @@ const EXERCISES = [
     "discus",
     "speer"
   ],
-  "doel": "core, armen en schouders versterken",
+  "doel": "Core, armen en schouders versterken",
   "materiaal": [],
   "variaties": [],
   "coaching": [
@@ -6268,7 +6269,7 @@ const EXERCISES = [
 },
   {
   "id": "hip-medbal-push",
-  "naam": "hip medbal push",
+  "naam": "Hip medbal push",
   "categorie": "kracht",
   "onderdelen": [
     "algemeen",
@@ -6280,7 +6281,7 @@ const EXERCISES = [
     "discus",
     "speer"
   ],
-  "doel": "medicine bal weg duwen met de knie vanuit een hup, geïnitieerd vanuit de heupen",
+  "doel": "Medicine bal weg duwen met de knie vanuit een hup, geïnitieerd vanuit de heupen",
   "materiaal": [],
   "variaties": [],
   "coaching": [],
@@ -6301,7 +6302,7 @@ const EXERCISES = [
     "discus",
     "speer"
   ],
-  "doel": "hinge and bend, versterken van gluetes and hamstring",
+  "doel": "Hinge and bend, versterken van gluetes and hamstring",
   "materiaal": [],
   "variaties": [],
   "coaching": [],
@@ -6331,7 +6332,7 @@ const EXERCISES = [
 },
   {
   "id": "seated-box-jump",
-  "naam": "seated box jump",
+  "naam": "Seated box jump",
   "categorie": "kracht",
   "onderdelen": [
     "algemeen",
@@ -6343,7 +6344,7 @@ const EXERCISES = [
     "discus",
     "speer"
   ],
-  "doel": "explosiveit en concentrisch versterken van quads",
+  "doel": "Explosiveit en concentrisch versterken van quads",
   "materiaal": [],
   "variaties": [],
   "coaching": [],
@@ -6364,11 +6365,11 @@ const EXERCISES = [
     "discus",
     "speer"
   ],
-  "doel": "essentric heupen versterken",
+  "doel": "Essentric heupen versterken",
   "materiaal": [],
   "variaties": [],
   "coaching": [
-    "rechte rug, aanspannen core"
+    "Rechte rug, aanspannen core"
   ],
   "niveau": "Alle niveaus",
   "resources": []
@@ -6387,7 +6388,7 @@ const EXERCISES = [
     "discus",
     "speer"
   ],
-  "doel": "kuiten versterken",
+  "doel": "Kuiten versterken",
   "materiaal": [],
   "variaties": [],
   "coaching": [],
@@ -6408,18 +6409,18 @@ const EXERCISES = [
     "discus",
     "speer"
   ],
-  "doel": "isometrics de kuiten, enkes en voeten versterken",
+  "doel": "Isometrics de kuiten, enkes en voeten versterken",
   "materiaal": [],
   "variaties": [],
   "coaching": [
-    "spanning in de kuiten voelen"
+    "Spanning in de kuiten voelen"
   ],
   "niveau": "Alle niveaus",
   "resources": []
 },
   {
   "id": "calf-up-holds",
-  "naam": "calf up holds",
+  "naam": "Calf up holds",
   "categorie": "kracht",
   "onderdelen": [
     "algemeen",
@@ -6431,18 +6432,18 @@ const EXERCISES = [
     "discus",
     "speer"
   ],
-  "doel": "isometrische versterken van voet, enkel en kuiten",
+  "doel": "Isometrische versterken van voet, enkel en kuiten",
   "materiaal": [],
   "variaties": [],
   "coaching": [
-    "houd de voet zo hoog mogelijk, helemaal recht."
+    "Houd de voet zo hoog mogelijk, helemaal recht."
   ],
   "niveau": "Alle niveaus",
   "resources": []
 },
   {
   "id": "mockey-kicks",
-  "naam": "mockey kicks",
+  "naam": "Mockey kicks",
   "categorie": "kracht",
   "onderdelen": [
     "algemeen",
@@ -6454,7 +6455,7 @@ const EXERCISES = [
     "discus",
     "speer"
   ],
-  "doel": "knieen en handen zitten met rechte rug, met elastiek tussen benen, een been omhoog duwen",
+  "doel": "Knieen en handen zitten met rechte rug, met elastiek tussen benen, een been omhoog duwen",
   "materiaal": [],
   "variaties": [],
   "coaching": [],
@@ -6475,11 +6476,11 @@ const EXERCISES = [
     "discus",
     "speer"
   ],
-  "doel": "quads, gluetes, stabiliseren",
+  "doel": "Quads, gluetes, stabiliseren",
   "materiaal": [],
   "variaties": [],
   "coaching": [
-    "triple extention op de weg omhoog."
+    "Triple extention op de weg omhoog."
   ],
   "niveau": "Alle niveaus",
   "resources": []
@@ -6519,7 +6520,7 @@ const EXERCISES = [
     "discus",
     "speer"
   ],
-  "doel": "hamstrings en heupen versterken",
+  "doel": "Hamstrings en heupen versterken",
   "materiaal": [],
   "variaties": [],
   "coaching": [],
@@ -6540,12 +6541,12 @@ const EXERCISES = [
     "discus",
     "speer"
   ],
-  "doel": "isometrisch hamstrings en heupen versterken",
+  "doel": "Isometrisch hamstrings en heupen versterken",
   "materiaal": [],
   "variaties": [],
   "coaching": [
-    "heupen hoog houden",
-    "kan met bal of pion onder billen.",
+    "Heupen hoog houden",
+    "Kan met bal of pion onder billen.",
     "Tussen boxen en/of met stok op heupen(rechthouden)"
   ],
   "niveau": "Alle niveaus",
@@ -6565,11 +6566,11 @@ const EXERCISES = [
     "discus",
     "speer"
   ],
-  "doel": "eccentric capaciteit vergroten. glutes, hamstrings",
+  "doel": "Eccentric capaciteit vergroten. glutes, hamstrings",
   "materiaal": [],
   "variaties": [],
   "coaching": [
-    "gecontroleerd omlaag bewegen, heel erg langzaam"
+    "Gecontroleerd omlaag bewegen, heel erg langzaam"
   ],
   "niveau": "Alle niveaus",
   "resources": []
@@ -6588,7 +6589,7 @@ const EXERCISES = [
     "discus",
     "speer"
   ],
-  "doel": "hamstring versterken",
+  "doel": "Hamstring versterken",
   "materiaal": [],
   "variaties": [],
   "coaching": [],
@@ -6609,7 +6610,7 @@ const EXERCISES = [
     "discus",
     "speer"
   ],
-  "doel": "hamstring, gluets versterken. Pushen in verticale richting",
+  "doel": "Hamstring, gluets versterken. Pushen in verticale richting",
   "materiaal": [],
   "variaties": [],
   "coaching": [],
@@ -6630,7 +6631,7 @@ const EXERCISES = [
     "discus",
     "speer"
   ],
-  "doel": "hamstrings en heupen versterken",
+  "doel": "Hamstrings en heupen versterken",
   "materiaal": [],
   "variaties": [],
   "coaching": [],
@@ -6672,7 +6673,7 @@ const EXERCISES = [
     "discus",
     "speer"
   ],
-  "doel": "core en schouders stabiliteit verbeterne",
+  "doel": "Core en schouders stabiliteit verbeterne",
   "materiaal": [],
   "variaties": [],
   "coaching": [],
@@ -6693,18 +6694,18 @@ const EXERCISES = [
     "discus",
     "speer"
   ],
-  "doel": "core, schouders stabiliteit",
+  "doel": "Core, schouders stabiliteit",
   "materiaal": [],
   "variaties": [],
   "coaching": [
-    "maak interesenat met pion op rug of doel raken etc"
+    "Maak interesenat met pion op rug of doel raken etc"
   ],
   "niveau": "Alle niveaus",
   "resources": []
 },
   {
   "id": "scorpioen",
-  "naam": "scorpioen",
+  "naam": "Scorpioen",
   "categorie": "kracht",
   "onderdelen": [
     "algemeen",
@@ -6716,18 +6717,18 @@ const EXERCISES = [
     "discus",
     "speer"
   ],
-  "doel": "core, schouders stabiliteit, balans",
+  "doel": "Core, schouders stabiliteit, balans",
   "materiaal": [],
   "variaties": [],
   "coaching": [
-    "heupen hoog houden"
+    "Heupen hoog houden"
   ],
   "niveau": "Alle niveaus",
   "resources": []
 },
   {
   "id": "kruiwagen",
-  "naam": "kruiwagen",
+  "naam": "Kruiwagen",
   "categorie": "kracht",
   "onderdelen": [
     "algemeen",
@@ -6739,7 +6740,7 @@ const EXERCISES = [
     "discus",
     "speer"
   ],
-  "doel": "zijwaarts, achteruit, omhoog op een bank, tennisbal overgooien van hand naar hand",
+  "doel": "Zijwaarts, achteruit, omhoog op een bank, tennisbal overgooien van hand naar hand",
   "materiaal": [],
   "variaties": [],
   "coaching": [],
@@ -6748,7 +6749,7 @@ const EXERCISES = [
 },
   {
   "id": "kruiwage-om-gedraaid-buik-omhoog",
-  "naam": "kruiwage om gedraaid(buik omhoog",
+  "naam": "Kruiwage om gedraaid(buik omhoog",
   "categorie": "kracht",
   "onderdelen": [
     "algemeen",
@@ -6769,7 +6770,7 @@ const EXERCISES = [
 },
   {
   "id": "kruigwagen-race",
-  "naam": "kruigwagen race",
+  "naam": "Kruigwagen race",
   "categorie": "kracht",
   "onderdelen": [
     "algemeen",
@@ -6781,7 +6782,7 @@ const EXERCISES = [
     "discus",
     "speer"
   ],
-  "doel": "fun",
+  "doel": "Fun",
   "materiaal": [],
   "variaties": [],
   "coaching": [],
@@ -6802,11 +6803,11 @@ const EXERCISES = [
     "discus",
     "speer"
   ],
-  "doel": "mobiliseren, core en schouder stabiliteit",
+  "doel": "Mobiliseren, core en schouder stabiliteit",
   "materiaal": [],
   "variaties": [],
   "coaching": [
-    "rug blijft recht. romp beweegt zo min mogelijk van links naar rechts",
+    "Rug blijft recht. romp beweegt zo min mogelijk van links naar rechts",
     "https://www.youtube.com/watch?v=llktj6JoTsA"
   ],
   "niveau": "Alle niveaus",
@@ -6820,7 +6821,7 @@ const EXERCISES = [
 },
   {
   "id": "kreeft-walk",
-  "naam": "kreeft walk",
+  "naam": "Kreeft walk",
   "categorie": "kracht",
   "onderdelen": [
     "algemeen",
@@ -6832,18 +6833,18 @@ const EXERCISES = [
     "discus",
     "speer"
   ],
-  "doel": "heup kracht en schouder stabiliteit",
+  "doel": "Heup kracht en schouder stabiliteit",
   "materiaal": [],
   "variaties": [],
   "coaching": [
-    "heupen zo hoog mogelijk houden"
+    "Heupen zo hoog mogelijk houden"
   ],
   "niveau": "Alle niveaus",
   "resources": []
 },
   {
   "id": "monkey-walk-zijwaarts",
-  "naam": "monkey walk(zijwaarts)",
+  "naam": "Monkey walk(zijwaarts)",
   "categorie": "kracht",
   "onderdelen": [
     "algemeen",
@@ -6855,11 +6856,11 @@ const EXERCISES = [
     "discus",
     "speer"
   ],
-  "doel": "mobiliseren & schouder stabilieit",
+  "doel": "Mobiliseren & schouder stabilieit",
   "materiaal": [],
   "variaties": [],
   "coaching": [
-    "armen en benen bewegen ritmisch achter elkaar. er wordt soepel vanuit de heupen en schouders bewogen.",
+    "Armen en benen bewegen ritmisch achter elkaar. er wordt soepel vanuit de heupen en schouders bewogen.",
     "https://www.youtube.com/watch?v=XqRZNMUQDIA",
     "https://www.youtube.com/watch?v=M6ccPdcJN2I"
   ],
@@ -6879,7 +6880,7 @@ const EXERCISES = [
 },
   {
   "id": "holbewoner-walk",
-  "naam": "holbewoner walk",
+  "naam": "Holbewoner walk",
   "categorie": "kracht",
   "onderdelen": [
     "algemeen",
@@ -6891,7 +6892,7 @@ const EXERCISES = [
     "discus",
     "speer"
   ],
-  "doel": "in plank vooruit lopen met voeten bijelkaar houden en met de voeten van links naar rechts springen",
+  "doel": "In plank vooruit lopen met voeten bijelkaar houden en met de voeten van links naar rechts springen",
   "materiaal": [],
   "variaties": [],
   "coaching": [],
@@ -6900,7 +6901,7 @@ const EXERCISES = [
 },
   {
   "id": "kreeft-w-tennisbal",
-  "naam": "kreeft \\w tennisbal",
+  "naam": "Kreeft \\w tennisbal",
   "categorie": "kracht",
   "onderdelen": [
     "algemeen",
@@ -6912,7 +6913,7 @@ const EXERCISES = [
     "discus",
     "speer"
   ],
-  "doel": "in kreefthouding tennisbal van de ene hand naar de andere hand gooien",
+  "doel": "In kreefthouding tennisbal van de ene hand naar de andere hand gooien",
   "materiaal": [],
   "variaties": [],
   "coaching": [],
@@ -6942,7 +6943,7 @@ const EXERCISES = [
 },
   {
   "id": "spiderman-crawl-w-pushup",
-  "naam": "spiderman crawl \\w pushup",
+  "naam": "Spiderman crawl \\w pushup",
   "categorie": "kracht",
   "onderdelen": [
     "algemeen",
@@ -6954,11 +6955,11 @@ const EXERCISES = [
     "discus",
     "speer"
   ],
-  "doel": "mobiliseren, core en schouder stabiliteit",
+  "doel": "Mobiliseren, core en schouder stabiliteit",
   "materiaal": [],
   "variaties": [],
   "coaching": [
-    "rug blijft recht.",
+    "Rug blijft recht.",
     "De romp mag meebewegen van links naar recht."
   ],
   "niveau": "Alle niveaus",
@@ -6966,7 +6967,7 @@ const EXERCISES = [
 },
   {
   "id": "aap-op-1-hand",
-  "naam": "aap (op 1 hand)",
+  "naam": "Aap (op 1 hand)",
   "categorie": "kracht",
   "onderdelen": [
     "algemeen",
@@ -6987,7 +6988,7 @@ const EXERCISES = [
 },
   {
   "id": "bear-crawl-in-tweetal-met-stok",
-  "naam": "bear crawl in tweetal met stok",
+  "naam": "Bear crawl in tweetal met stok",
   "categorie": "kracht",
   "onderdelen": [
     "algemeen",
@@ -6999,7 +7000,7 @@ const EXERCISES = [
     "discus",
     "speer"
   ],
-  "doel": "leg stok op rug en loop in rugby plank / bear vooruit laat de stok liggen = rug recht houden",
+  "doel": "Leg stok op rug en loop in rugby plank / bear vooruit laat de stok liggen = rug recht houden",
   "materiaal": [],
   "variaties": [],
   "coaching": [],
@@ -7020,11 +7021,11 @@ const EXERCISES = [
     "discus",
     "speer"
   ],
-  "doel": "hamstrings, rug, balans",
+  "doel": "Hamstrings, rug, balans",
   "materiaal": [],
   "variaties": [],
   "coaching": [
-    "houd rechte rug en de balans."
+    "Houd rechte rug en de balans."
   ],
   "niveau": "Alle niveaus",
   "resources": []
@@ -7064,7 +7065,7 @@ const EXERCISES = [
     "discus",
     "speer"
   ],
-  "doel": "hamstrings en gluetes versterken",
+  "doel": "Hamstrings en gluetes versterken",
   "materiaal": [],
   "variaties": [],
   "coaching": [
@@ -7087,7 +7088,7 @@ const EXERCISES = [
     "discus",
     "speer"
   ],
-  "doel": "aligty coordinatie, blessure preventie door anders te bewegen, leg strength",
+  "doel": "Aligty coordinatie, blessure preventie door anders te bewegen, leg strength",
   "materiaal": [],
   "variaties": [],
   "coaching": [],
@@ -7108,18 +7109,18 @@ const EXERCISES = [
     "discus",
     "speer"
   ],
-  "doel": "tot 90* diep zakken",
+  "doel": "Tot 90* diep zakken",
   "materiaal": [],
   "variaties": [],
   "coaching": [
-    "knie acheter de billen houden(hip extension)"
+    "Knie acheter de billen houden(hip extension)"
   ],
   "niveau": "Alle niveaus",
   "resources": []
 },
   {
   "id": "uitvals-pas-w-been-achterlangs",
-  "naam": "uitvals pas \\w been achterlangs",
+  "naam": "Uitvals pas \\w been achterlangs",
   "categorie": "kracht",
   "onderdelen": [
     "algemeen",
@@ -7135,14 +7136,14 @@ const EXERCISES = [
   "materiaal": [],
   "variaties": [],
   "coaching": [
-    "knie acheter de billen houden(hip extension)"
+    "Knie acheter de billen houden(hip extension)"
   ],
   "niveau": "Alle niveaus",
   "resources": []
 },
   {
   "id": "uitvals-pas-hold-w-switch",
-  "naam": "uitvals pas hold \\w switch",
+  "naam": "Uitvals pas hold \\w switch",
   "categorie": "kracht",
   "onderdelen": [
     "algemeen",
@@ -7154,18 +7155,18 @@ const EXERCISES = [
     "discus",
     "speer"
   ],
-  "doel": "explosiviteit, en iosmetrisch",
+  "doel": "Explosiviteit, en iosmetrisch",
   "materiaal": [],
   "variaties": [],
   "coaching": [
-    "houd de benen in 90 graden, bovenlichaam redelijk recht"
+    "Houd de benen in 90 graden, bovenlichaam redelijk recht"
   ],
   "niveau": "Alle niveaus",
   "resources": []
 },
   {
   "id": "uitvals-pas-hold-w-elastiek",
-  "naam": "uitvals pas hold \\w elastiek",
+  "naam": "Uitvals pas hold \\w elastiek",
   "categorie": "kracht",
   "onderdelen": [
     "algemeen",
@@ -7177,7 +7178,7 @@ const EXERCISES = [
     "discus",
     "speer"
   ],
-  "doel": "core en benen isometrisch",
+  "doel": "Core en benen isometrisch",
   "materiaal": [],
   "variaties": [],
   "coaching": [],
@@ -7186,7 +7187,7 @@ const EXERCISES = [
 },
   {
   "id": "uitvalspas-walking",
-  "naam": "uitvalspas walking",
+  "naam": "Uitvalspas walking",
   "categorie": "kracht",
   "onderdelen": [
     "algemeen",
@@ -7198,7 +7199,7 @@ const EXERCISES = [
     "discus",
     "speer"
   ],
-  "doel": "core en hamstrings,quads",
+  "doel": "Core en hamstrings,quads",
   "materiaal": [],
   "variaties": [],
   "coaching": [],
@@ -7207,7 +7208,7 @@ const EXERCISES = [
 },
   {
   "id": "uitvalspas-walking-w-twist",
-  "naam": "uitvalspas walking \\w twist",
+  "naam": "Uitvalspas walking \\w twist",
   "categorie": "kracht",
   "onderdelen": [
     "algemeen",
@@ -7219,18 +7220,18 @@ const EXERCISES = [
     "discus",
     "speer"
   ],
-  "doel": "quats, gluetes, calfes, iso, conce & eccentrisch versterken",
+  "doel": "Quats, gluetes, calfes, iso, conce & eccentrisch versterken",
   "materiaal": [],
   "variaties": [],
   "coaching": [
-    "knie boven enkel, hip extensie in achterste been"
+    "Knie boven enkel, hip extensie in achterste been"
   ],
   "niveau": "Alle niveaus",
   "resources": []
 },
   {
   "id": "uitvalspas-walking-w-opendraai",
-  "naam": "uitvalspas walking \\w opendraai",
+  "naam": "Uitvalspas walking \\w opendraai",
   "categorie": "kracht",
   "onderdelen": [
     "algemeen",
@@ -7242,11 +7243,11 @@ const EXERCISES = [
     "discus",
     "speer"
   ],
-  "doel": "stabiliseren van enkel en algemeen lichaams. Gluets, quats en calfes iso, concen & eccentrisch versterken",
+  "doel": "Stabiliseren van enkel en algemeen lichaams. Gluets, quats en calfes iso, concen & eccentrisch versterken",
   "materiaal": [],
   "variaties": [],
   "coaching": [
-    "knie boven enkel, hip extensie in achterste been.",
+    "Knie boven enkel, hip extensie in achterste been.",
     "Houd de balans, rustig uitvoeren"
   ],
   "niveau": "Alle niveaus",
@@ -7254,7 +7255,7 @@ const EXERCISES = [
 },
   {
   "id": "uitvalspas-walking-w-zij-achter-hangen",
-  "naam": "uitvalspas walking \\w zij/achter hangen",
+  "naam": "Uitvalspas walking \\w zij/achter hangen",
   "categorie": "kracht",
   "onderdelen": [
     "algemeen",
@@ -7266,11 +7267,11 @@ const EXERCISES = [
     "discus",
     "speer"
   ],
-  "doel": "mobiliseren rug, stabiliseren van enkel en algemeen lichaams. Gluets, quats en calfes iso, concen & eccentrisch versterken",
+  "doel": "Mobiliseren rug, stabiliseren van enkel en algemeen lichaams. Gluets, quats en calfes iso, concen & eccentrisch versterken",
   "materiaal": [],
   "variaties": [],
   "coaching": [
-    "knie boven enkel, hip extensie in achterste been.",
+    "Knie boven enkel, hip extensie in achterste been.",
     "Houd de balans, rustig uitvoeren"
   ],
   "niveau": "Alle niveaus",
@@ -7278,7 +7279,7 @@ const EXERCISES = [
 },
   {
   "id": "uitvalspas-walking-low",
-  "naam": "uitvalspas walking low",
+  "naam": "Uitvalspas walking low",
   "categorie": "kracht",
   "onderdelen": [
     "algemeen",
@@ -7290,7 +7291,7 @@ const EXERCISES = [
     "discus",
     "speer"
   ],
-  "doel": "hamstring, gluets, quads isometrisch versterken",
+  "doel": "Hamstring, gluets, quads isometrisch versterken",
   "materiaal": [],
   "variaties": [],
   "coaching": [],
@@ -7299,7 +7300,7 @@ const EXERCISES = [
 },
   {
   "id": "uitvals-pas-achteruit-naar-voren-hangen",
-  "naam": "uitvals pas achteruit/naar voren hangen",
+  "naam": "Uitvals pas achteruit/naar voren hangen",
   "categorie": "kracht",
   "onderdelen": [
     "algemeen",
@@ -7311,7 +7312,7 @@ const EXERCISES = [
     "discus",
     "speer"
   ],
-  "doel": "gluetes, calfes, quats versterken",
+  "doel": "Gluetes, calfes, quats versterken",
   "materiaal": [],
   "variaties": [],
   "coaching": [],
@@ -7320,7 +7321,7 @@ const EXERCISES = [
 },
   {
   "id": "uitvals-pas-van-box",
-  "naam": "uitvals pas van box",
+  "naam": "Uitvals pas van box",
   "categorie": "kracht",
   "onderdelen": [
     "algemeen",
@@ -7332,18 +7333,18 @@ const EXERCISES = [
     "discus",
     "speer"
   ],
-  "doel": "eccentric versterken van hamstring, gluets en quads",
+  "doel": "Eccentric versterken van hamstring, gluets en quads",
   "materiaal": [],
   "variaties": [],
   "coaching": [
-    "knie mag niet naar binnen klappen"
+    "Knie mag niet naar binnen klappen"
   ],
   "niveau": "Alle niveaus",
   "resources": []
 },
   {
   "id": "forward-eccentric-uitvalspas",
-  "naam": "forward eccentric uitvalspas.",
+  "naam": "Forward eccentric uitvalspas.",
   "categorie": "kracht",
   "onderdelen": [
     "algemeen",
@@ -7355,7 +7356,7 @@ const EXERCISES = [
     "discus",
     "speer"
   ],
-  "doel": "eccentric capaciteit vergroten. quads versterken",
+  "doel": "Eccentric capaciteit vergroten. quads versterken",
   "materiaal": [],
   "variaties": [],
   "coaching": [
@@ -7382,7 +7383,7 @@ const EXERCISES = [
     "discus",
     "speer"
   ],
-  "doel": "quads, gluetes, stabiliseren & versterken",
+  "doel": "Quads, gluetes, stabiliseren & versterken",
   "materiaal": [],
   "variaties": [],
   "coaching": [],
@@ -7403,7 +7404,7 @@ const EXERCISES = [
     "discus",
     "speer"
   ],
-  "doel": "quads, gluetes, stabiliseren & versterken",
+  "doel": "Quads, gluetes, stabiliseren & versterken",
   "materiaal": [],
   "variaties": [],
   "coaching": [],
@@ -7424,7 +7425,7 @@ const EXERCISES = [
     "discus",
     "speer"
   ],
-  "doel": "quads, gluetes, stabiliseren & versterken",
+  "doel": "Quads, gluetes, stabiliseren & versterken",
   "materiaal": [],
   "variaties": [],
   "coaching": [],
@@ -7445,7 +7446,7 @@ const EXERCISES = [
     "discus",
     "speer"
   ],
-  "doel": "quads, gluetes, stabiliseren & versterken",
+  "doel": "Quads, gluetes, stabiliseren & versterken",
   "materiaal": [],
   "variaties": [],
   "coaching": [],
@@ -7466,7 +7467,7 @@ const EXERCISES = [
     "discus",
     "speer"
   ],
-  "doel": "quads, gluetes, stabiliseren & versterken",
+  "doel": "Quads, gluetes, stabiliseren & versterken",
   "materiaal": [],
   "variaties": [],
   "coaching": [],
@@ -7487,7 +7488,7 @@ const EXERCISES = [
     "discus",
     "speer"
   ],
-  "doel": "quads, gluetes, stabiliseren & versterken",
+  "doel": "Quads, gluetes, stabiliseren & versterken",
   "materiaal": [],
   "variaties": [],
   "coaching": [
@@ -7602,7 +7603,7 @@ const EXERCISES = [
     "discus",
     "speer"
   ],
-  "doel": "met pion op de rug over hekjes stappen in zijwaarts ligsteun wandel",
+  "doel": "Met pion op de rug over hekjes stappen in zijwaarts ligsteun wandel",
   "materiaal": [],
   "variaties": [],
   "coaching": [],
@@ -7632,7 +7633,7 @@ const EXERCISES = [
 },
   {
   "id": "ligsteun-abductor-slides",
-  "naam": "ligsteun abductor slides",
+  "naam": "Ligsteun abductor slides",
   "categorie": "kracht",
   "onderdelen": [
     "algemeen",
@@ -7644,7 +7645,7 @@ const EXERCISES = [
     "discus",
     "speer"
   ],
-  "doel": "hip en core",
+  "doel": "Hip en core",
   "materiaal": [],
   "variaties": [],
   "coaching": [],
@@ -7686,7 +7687,7 @@ const EXERCISES = [
     "discus",
     "speer"
   ],
-  "doel": "iedereen in ligsteun, 1 doet horde sprongen over de liggende personnen",
+  "doel": "Iedereen in ligsteun, 1 doet horde sprongen over de liggende personnen",
   "materiaal": [],
   "variaties": [],
   "coaching": [],
@@ -7770,7 +7771,7 @@ const EXERCISES = [
     "discus",
     "speer"
   ],
-  "doel": "vanuit ligsteun pionnen op oranje pion gooien",
+  "doel": "Vanuit ligsteun pionnen op oranje pion gooien",
   "materiaal": [],
   "variaties": [],
   "coaching": [],
@@ -7791,7 +7792,7 @@ const EXERCISES = [
     "discus",
     "speer"
   ],
-  "doel": "in ligsteun de knie schuin naar de elleboog duwen",
+  "doel": "In ligsteun de knie schuin naar de elleboog duwen",
   "materiaal": [],
   "variaties": [],
   "coaching": [],
@@ -7812,7 +7813,7 @@ const EXERCISES = [
     "discus",
     "speer"
   ],
-  "doel": "op commando kwartslag draaien inc pushup",
+  "doel": "Op commando kwartslag draaien inc pushup",
   "materiaal": [],
   "variaties": [],
   "coaching": [],
@@ -7833,7 +7834,7 @@ const EXERCISES = [
     "discus",
     "speer"
   ],
-  "doel": "partner laat telkekens been vallen",
+  "doel": "Partner laat telkekens been vallen",
   "materiaal": [],
   "variaties": [],
   "coaching": [],
@@ -7854,7 +7855,7 @@ const EXERCISES = [
     "discus",
     "speer"
   ],
-  "doel": "met ellbogen op een bal, voor achter bewegen",
+  "doel": "Met ellbogen op een bal, voor achter bewegen",
   "materiaal": [],
   "variaties": [],
   "coaching": [],
@@ -7917,7 +7918,7 @@ const EXERCISES = [
     "discus",
     "speer"
   ],
-  "doel": "plaats gewicht op rug met je ene hand, haal er vanaf met je andere hand",
+  "doel": "Plaats gewicht op rug met je ene hand, haal er vanaf met je andere hand",
   "materiaal": [],
   "variaties": [],
   "coaching": [],
@@ -8022,11 +8023,11 @@ const EXERCISES = [
     "discus",
     "speer"
   ],
-  "doel": "met de buikomhoog planken",
+  "doel": "Met de buikomhoog planken",
   "materiaal": [],
   "variaties": [],
   "coaching": [
-    "kan ook met knieen naar je toe trekken voor onderste buikspieren"
+    "Kan ook met knieen naar je toe trekken voor onderste buikspieren"
   ],
   "niveau": "Alle niveaus",
   "resources": []
@@ -8045,7 +8046,7 @@ const EXERCISES = [
     "discus",
     "speer"
   ],
-  "doel": "pion flippen en laten staan vanuit ligsteun",
+  "doel": "Pion flippen en laten staan vanuit ligsteun",
   "materiaal": [],
   "variaties": [],
   "coaching": [],
@@ -8098,7 +8099,7 @@ const EXERCISES = [
 },
   {
   "id": "tweetal-plank-bal-rol-w-knie",
-  "naam": "tweetal plank + bal rol \\w knie",
+  "naam": "Tweetal plank + bal rol \\w knie",
   "categorie": "kracht",
   "onderdelen": [
     "algemeen",
@@ -8110,7 +8111,7 @@ const EXERCISES = [
     "discus",
     "speer"
   ],
-  "doel": "duw bal met de knie als een mountaiclimber naar voor. stop de bal door push up te doen en de bal recht onder de borst te stoppen",
+  "doel": "Duw bal met de knie als een mountaiclimber naar voor. stop de bal door push up te doen en de bal recht onder de borst te stoppen",
   "materiaal": [],
   "variaties": [],
   "coaching": [],
@@ -8119,7 +8120,7 @@ const EXERCISES = [
 },
   {
   "id": "rek-wall-plank-holds",
-  "naam": "rek/wall plank holds",
+  "naam": "Rek/wall plank holds",
   "categorie": "kracht",
   "onderdelen": [
     "algemeen",
@@ -8131,18 +8132,18 @@ const EXERCISES = [
     "discus",
     "speer"
   ],
-  "doel": "met armen tegen muur\\ stang vast pakken, knieen in 90 graden, en dan 1 arm los halen",
+  "doel": "Met armen tegen muur\\ stang vast pakken, knieen in 90 graden, en dan 1 arm los halen",
   "materiaal": [],
   "variaties": [],
   "coaching": [
-    "rug & heupen recht, core aanspannen"
+    "Rug & heupen recht, core aanspannen"
   ],
   "niveau": "Alle niveaus",
   "resources": []
 },
   {
   "id": "schoulder-taps",
-  "naam": "schoulder taps",
+  "naam": "Schoulder taps",
   "categorie": "kracht",
   "onderdelen": [
     "algemeen",
@@ -8154,7 +8155,7 @@ const EXERCISES = [
     "discus",
     "speer"
   ],
-  "doel": "core,schouders stabiliteit",
+  "doel": "Core,schouders stabiliteit",
   "materiaal": [],
   "variaties": [],
   "coaching": [],
@@ -8163,7 +8164,7 @@ const EXERCISES = [
 },
   {
   "id": "plank-turn-overs",
-  "naam": "plank turn-overs",
+  "naam": "Plank turn-overs",
   "categorie": "kracht",
   "onderdelen": [
     "algemeen",
@@ -8175,7 +8176,7 @@ const EXERCISES = [
     "discus",
     "speer"
   ],
-  "doel": "core, schouders stabiliteit",
+  "doel": "Core, schouders stabiliteit",
   "materiaal": [],
   "variaties": [],
   "coaching": [],
@@ -8184,7 +8185,7 @@ const EXERCISES = [
 },
   {
   "id": "tentje",
-  "naam": "tentje",
+  "naam": "Tentje",
   "categorie": "kracht",
   "onderdelen": [
     "algemeen",
@@ -8205,7 +8206,7 @@ const EXERCISES = [
 },
   {
   "id": "mountain-climbers",
-  "naam": "mountain climbers",
+  "naam": "Mountain climbers",
   "categorie": "kracht",
   "onderdelen": [
     "algemeen",
@@ -8217,18 +8218,18 @@ const EXERCISES = [
     "discus",
     "speer"
   ],
-  "doel": "core, schouder stabiliteit",
+  "doel": "Core, schouder stabiliteit",
   "materiaal": [],
   "variaties": [],
   "coaching": [
-    "core stilhouden, knie ver naar voren."
+    "Core stilhouden, knie ver naar voren."
   ],
   "niveau": "Alle niveaus",
   "resources": []
 },
   {
   "id": "ligsteun-met-handen-op-gymbal",
-  "naam": "ligsteun met handen op gymbal",
+  "naam": "Ligsteun met handen op gymbal",
   "categorie": "kracht",
   "onderdelen": [
     "algemeen",
@@ -8240,7 +8241,7 @@ const EXERCISES = [
     "discus",
     "speer"
   ],
-  "doel": "ander kan eventueel met zn handne op de bal slaan voor disbalans creeren",
+  "doel": "Ander kan eventueel met zn handne op de bal slaan voor disbalans creeren",
   "materiaal": [],
   "variaties": [],
   "coaching": [
@@ -8257,7 +8258,7 @@ const EXERCISES = [
 },
   {
   "id": "optrekken",
-  "naam": "optrekken",
+  "naam": "Optrekken",
   "categorie": "kracht",
   "onderdelen": [
     "algemeen",
@@ -8269,7 +8270,7 @@ const EXERCISES = [
     "discus",
     "speer"
   ],
-  "doel": "pulling voor versterken van rug, shouders, borst armen",
+  "doel": "Pulling voor versterken van rug, shouders, borst armen",
   "materiaal": [],
   "variaties": [],
   "coaching": [],
@@ -8278,7 +8279,7 @@ const EXERCISES = [
 },
   {
   "id": "pull-push",
-  "naam": "pull + push",
+  "naam": "Pull + push",
   "categorie": "kracht",
   "onderdelen": [
     "algemeen",
@@ -8290,7 +8291,7 @@ const EXERCISES = [
     "discus",
     "speer"
   ],
-  "doel": "armen",
+  "doel": "Armen",
   "materiaal": [],
   "variaties": [],
   "coaching": [],
@@ -8299,7 +8300,7 @@ const EXERCISES = [
 },
   {
   "id": "incline-pushup",
-  "naam": "incline pushup",
+  "naam": "Incline pushup",
   "categorie": "kracht",
   "onderdelen": [
     "algemeen",
@@ -8320,7 +8321,7 @@ const EXERCISES = [
 },
   {
   "id": "decline-pushup",
-  "naam": "decline pushup",
+  "naam": "Decline pushup",
   "categorie": "kracht",
   "onderdelen": [
     "algemeen",
@@ -8332,18 +8333,18 @@ const EXERCISES = [
     "discus",
     "speer"
   ],
-  "doel": "makkerlijkere variant voor borst en armspieren",
+  "doel": "Makkerlijkere variant voor borst en armspieren",
   "materiaal": [],
   "variaties": [],
   "coaching": [
-    "ellebogen langs het lichaam"
+    "Ellebogen langs het lichaam"
   ],
   "niveau": "Alle niveaus",
   "resources": []
 },
   {
   "id": "hindoein-pushup",
-  "naam": "hindoein pushup",
+  "naam": "Hindoein pushup",
   "categorie": "kracht",
   "onderdelen": [
     "algemeen",
@@ -8355,11 +8356,11 @@ const EXERCISES = [
     "discus",
     "speer"
   ],
-  "doel": "kracht in biceps & tricep, mobiliseren rug",
+  "doel": "Kracht in biceps & tricep, mobiliseren rug",
   "materiaal": [],
   "variaties": [],
   "coaching": [
-    "ellebogen langs het lichaam.",
+    "Ellebogen langs het lichaam.",
     "Benen gestrekt,",
     "https://www.youtube.com/watch?v=74-qvEvuZ8Q"
   ],
@@ -8386,7 +8387,7 @@ const EXERCISES = [
     "discus",
     "speer"
   ],
-  "doel": "zie stabiliseren",
+  "doel": "Zie stabiliseren",
   "materiaal": [],
   "variaties": [],
   "coaching": [],
@@ -8395,7 +8396,7 @@ const EXERCISES = [
 },
   {
   "id": "bring-selly-up-spel",
-  "naam": "bring selly up spel",
+  "naam": "Bring selly up spel",
   "categorie": "kracht",
   "onderdelen": [
     "algemeen",
@@ -8407,7 +8408,7 @@ const EXERCISES = [
     "discus",
     "speer"
   ],
-  "doel": "isometrisch arm & borst",
+  "doel": "Isometrisch arm & borst",
   "materiaal": [],
   "variaties": [],
   "coaching": [],
@@ -8416,7 +8417,7 @@ const EXERCISES = [
 },
   {
   "id": "tricep-dips",
-  "naam": "tricep dips",
+  "naam": "Tricep dips",
   "categorie": "kracht",
   "onderdelen": [
     "algemeen",
@@ -8428,7 +8429,7 @@ const EXERCISES = [
     "discus",
     "speer"
   ],
-  "doel": "triceps versterken",
+  "doel": "Triceps versterken",
   "materiaal": [],
   "variaties": [],
   "coaching": [],
@@ -8437,7 +8438,7 @@ const EXERCISES = [
 },
   {
   "id": "schoulder-press",
-  "naam": "schoulder press",
+  "naam": "Schoulder press",
   "categorie": "kracht",
   "onderdelen": [
     "algemeen",
@@ -8449,7 +8450,7 @@ const EXERCISES = [
     "discus",
     "speer"
   ],
-  "doel": "schouders versterken",
+  "doel": "Schouders versterken",
   "materiaal": [],
   "variaties": [],
   "coaching": [],
@@ -8458,7 +8459,7 @@ const EXERCISES = [
 },
   {
   "id": "push-bench",
-  "naam": "push/bench",
+  "naam": "Push/bench",
   "categorie": "kracht",
   "onderdelen": [
     "algemeen",
@@ -8470,7 +8471,7 @@ const EXERCISES = [
     "discus",
     "speer"
   ],
-  "doel": "armen, schouders en core. coördinatie",
+  "doel": "Armen, schouders en core. coördinatie",
   "materiaal": [],
   "variaties": [],
   "coaching": [],
@@ -8500,7 +8501,7 @@ const EXERCISES = [
 },
   {
   "id": "uitvals-pas-hold-zijwaarts-medbal-gooien",
-  "naam": "uitvals pas hold, zijwaarts medbal gooien",
+  "naam": "Uitvals pas hold, zijwaarts medbal gooien",
   "categorie": "kracht",
   "onderdelen": [
     "algemeen",
@@ -8521,7 +8522,7 @@ const EXERCISES = [
 },
   {
   "id": "uitvals-pas-met-twist",
-  "naam": "uitvals pas met twist",
+  "naam": "Uitvals pas met twist",
   "categorie": "kracht",
   "onderdelen": [
     "algemeen",
@@ -8554,7 +8555,7 @@ const EXERCISES = [
     "discus",
     "speer"
   ],
-  "doel": "mobiliseren van de heup i.c.m essentric de gluetes,hamstrings&quads versterken.",
+  "doel": "Mobiliseren van de heup i.c.m essentric de gluetes,hamstrings&quads versterken.",
   "materiaal": [],
   "variaties": [],
   "coaching": [],
@@ -8575,13 +8576,13 @@ const EXERCISES = [
     "discus",
     "speer"
   ],
-  "doel": "essentric de gluetes,hamstrings&quads versterken, stabiliseren van enkel, voet, knie & heup",
+  "doel": "Essentric de gluetes,hamstrings&quads versterken, stabiliseren van enkel, voet, knie & heup",
   "materiaal": [],
   "variaties": [],
   "coaching": [
-    "knie naar buiten houden.",
+    "Knie naar buiten houden.",
     "Balans",
-    "kan met medbal overgooien of tegen de muur"
+    "Kan met medbal overgooien of tegen de muur"
   ],
   "niveau": "Alle niveaus",
   "resources": []
@@ -8600,11 +8601,11 @@ const EXERCISES = [
     "discus",
     "speer"
   ],
-  "doel": "eccentric capaciteit vergroten. hamstrings, quads en gluets versterken. balans",
+  "doel": "Eccentric capaciteit vergroten. hamstrings, quads en gluets versterken. balans",
   "materiaal": [],
   "variaties": [],
   "coaching": [
-    "gecontroleerd langzaam omlaag. knie rechtuit zonder collaps"
+    "Gecontroleerd langzaam omlaag. knie rechtuit zonder collaps"
   ],
   "niveau": "Alle niveaus",
   "resources": []
@@ -8623,7 +8624,7 @@ const EXERCISES = [
     "discus",
     "speer"
   ],
-  "doel": "meer power output on de weg omhoog.",
+  "doel": "Meer power output on de weg omhoog.",
   "materiaal": [],
   "variaties": [],
   "coaching": [],
@@ -8644,7 +8645,7 @@ const EXERCISES = [
     "discus",
     "speer"
   ],
-  "doel": "essenctric hamstrings, gluetes en quads versterken. balans houden. Power door snel op",
+  "doel": "Essenctric hamstrings, gluetes en quads versterken. balans houden. Power door snel op",
   "materiaal": [],
   "variaties": [],
   "coaching": [],
@@ -8665,13 +8666,13 @@ const EXERCISES = [
     "discus",
     "speer"
   ],
-  "doel": "hamstrings & hip extension",
+  "doel": "Hamstrings & hip extension",
   "materiaal": [],
   "variaties": [],
   "coaching": [
-    "knie blijft boven enkel.",
+    "Knie blijft boven enkel.",
     "Achterste knie in achter de billen(hip extension)",
-    "(ander in iso uitvals pas hold) als variatie"
+    "(Ander in iso uitvals pas hold) als variatie"
   ],
   "niveau": "Alle niveaus",
   "resources": []
@@ -8690,11 +8691,11 @@ const EXERCISES = [
     "discus",
     "speer"
   ],
-  "doel": "essentric hamstring, gluetes & quads versterken. stabilieren knie, enkel, heup",
+  "doel": "Essentric hamstring, gluetes & quads versterken. stabilieren knie, enkel, heup",
   "materiaal": [],
   "variaties": [],
   "coaching": [
-    "beetjhe naar voren hangen met bovenlichaam voor gluetes"
+    "Beetjhe naar voren hangen met bovenlichaam voor gluetes"
   ],
   "niveau": "Alle niveaus",
   "resources": []
@@ -8713,11 +8714,11 @@ const EXERCISES = [
     "discus",
     "speer"
   ],
-  "doel": "quads versterken in een explosievie situatie",
+  "doel": "Quads versterken in een explosievie situatie",
   "materiaal": [],
   "variaties": [],
   "coaching": [
-    "pauze tussen door voor betere power output. hoeft niet heel laag"
+    "Pauze tussen door voor betere power output. hoeft niet heel laag"
   ],
   "niveau": "Alle niveaus",
   "resources": []
@@ -8757,11 +8758,11 @@ const EXERCISES = [
     "discus",
     "speer"
   ],
-  "doel": "iosmetrics quads versterken",
+  "doel": "Iosmetrics quads versterken",
   "materiaal": [],
   "variaties": [],
   "coaching": [
-    "benen in 90 graden"
+    "Benen in 90 graden"
   ],
   "niveau": "Alle niveaus",
   "resources": []
@@ -8780,18 +8781,18 @@ const EXERCISES = [
     "discus",
     "speer"
   ],
-  "doel": "iosmetrics quads & gluetes versterken",
+  "doel": "Iosmetrics quads & gluetes versterken",
   "materiaal": [],
   "variaties": [],
   "coaching": [
-    "benen in 90 graden"
+    "Benen in 90 graden"
   ],
   "niveau": "Alle niveaus",
   "resources": []
 },
   {
   "id": "squat-cirkel",
-  "naam": "squat cirkel",
+  "naam": "Squat cirkel",
   "categorie": "kracht",
   "onderdelen": [
     "algemeen",
@@ -8803,7 +8804,7 @@ const EXERCISES = [
     "discus",
     "speer"
   ],
-  "doel": "fun way quads versterken",
+  "doel": "Fun way quads versterken",
   "materiaal": [],
   "variaties": [],
   "coaching": [],
@@ -8812,7 +8813,7 @@ const EXERCISES = [
 },
   {
   "id": "normale-squat-handen-achter-hoofd-bovenhoofd",
-  "naam": "normale squat (handen achter hoofd, bovenhoofd)",
+  "naam": "Normale squat (handen achter hoofd, bovenhoofd)",
   "categorie": "kracht",
   "onderdelen": [
     "algemeen",
@@ -8824,11 +8825,11 @@ const EXERCISES = [
     "discus",
     "speer"
   ],
-  "doel": "mobiliseren van heupen, kracht in gluetes en quats",
+  "doel": "Mobiliseren van heupen, kracht in gluetes en quats",
   "materiaal": [],
   "variaties": [],
   "coaching": [
-    "kijk naar voor. rechte rug.",
+    "Kijk naar voor. rechte rug.",
     "Heupen zijn minimaal parallen aan de knieen.",
     "Enkel, knie en heup blijven in ee lijn"
   ],
@@ -8837,7 +8838,7 @@ const EXERCISES = [
 },
   {
   "id": "squat-met-stok-op-schouders",
-  "naam": "squat met stok op schouders",
+  "naam": "Squat met stok op schouders",
   "categorie": "kracht",
   "onderdelen": [
     "algemeen",
@@ -8849,11 +8850,11 @@ const EXERCISES = [
     "discus",
     "speer"
   ],
-  "doel": "leren front squaten",
+  "doel": "Leren front squaten",
   "materiaal": [],
   "variaties": [],
   "coaching": [
-    "kijk naar voor. rechte rug.",
+    "Kijk naar voor. rechte rug.",
     "Heupen zijn minimaal parallen aan de knieen.",
     "Enkel, knie en heup blijven in ee lijn"
   ],
@@ -8862,7 +8863,7 @@ const EXERCISES = [
 },
   {
   "id": "squat-met-tennis-bal-tussen-twee-vingers",
-  "naam": "squat met tennis bal tussen twee vingers",
+  "naam": "Squat met tennis bal tussen twee vingers",
   "categorie": "kracht",
   "onderdelen": [
     "algemeen",
@@ -8874,18 +8875,18 @@ const EXERCISES = [
     "discus",
     "speer"
   ],
-  "doel": "langzaam gecontroleerd omlaag",
+  "doel": "Langzaam gecontroleerd omlaag",
   "materiaal": [],
   "variaties": [],
   "coaching": [
-    "langzaam gecontroleerd omlaag"
+    "Langzaam gecontroleerd omlaag"
   ],
   "niveau": "Alle niveaus",
   "resources": []
 },
   {
   "id": "squat-met-pion-op-hoofd",
-  "naam": "squat met pion op hoofd",
+  "naam": "Squat met pion op hoofd",
   "categorie": "kracht",
   "onderdelen": [
     "algemeen",
@@ -8897,7 +8898,7 @@ const EXERCISES = [
     "discus",
     "speer"
   ],
-  "doel": "langzaam gecontroleerd omlaag",
+  "doel": "Langzaam gecontroleerd omlaag",
   "materiaal": [],
   "variaties": [],
   "coaching": [],
@@ -8906,7 +8907,7 @@ const EXERCISES = [
 },
   {
   "id": "squat-met-frisbee-en-tennisbal",
-  "naam": "squat met frisbee en tennisbal",
+  "naam": "Squat met frisbee en tennisbal",
   "categorie": "kracht",
   "onderdelen": [
     "algemeen",
@@ -8918,7 +8919,7 @@ const EXERCISES = [
     "discus",
     "speer"
   ],
-  "doel": "langzaam gecontroleerd omlaag",
+  "doel": "Langzaam gecontroleerd omlaag",
   "materiaal": [],
   "variaties": [],
   "coaching": [],
@@ -8939,11 +8940,11 @@ const EXERCISES = [
     "discus",
     "speer"
   ],
-  "doel": "eccentric versterken van gluets, hamstrings and quats",
+  "doel": "Eccentric versterken van gluets, hamstrings and quats",
   "materiaal": [],
   "variaties": [],
   "coaching": [
-    "kijk naar voor. rechte rug.",
+    "Kijk naar voor. rechte rug.",
     "Heupen zijn minimaal parallen aan de knieen.",
     "Enkel, knie en heup blijven in ee lijn"
   ],
@@ -8952,7 +8953,7 @@ const EXERCISES = [
 },
   {
   "id": "squat-op-balans",
-  "naam": "squat op balans",
+  "naam": "Squat op balans",
   "categorie": "kracht",
   "onderdelen": [
     "algemeen",
@@ -8968,7 +8969,7 @@ const EXERCISES = [
   "materiaal": [],
   "variaties": [],
   "coaching": [
-    "kijk naar voor. rechte rug.",
+    "Kijk naar voor. rechte rug.",
     "Heupen zijn minimaal parallen aan de knieen.",
     "Enkel, knie en heup blijven in ee lijn"
   ],
@@ -8977,7 +8978,7 @@ const EXERCISES = [
 },
   {
   "id": "spider-man-squat",
-  "naam": "spider man squat",
+  "naam": "Spider man squat",
   "categorie": "kracht",
   "onderdelen": [
     "algemeen",
@@ -8989,7 +8990,7 @@ const EXERCISES = [
     "discus",
     "speer"
   ],
-  "doel": "adductors",
+  "doel": "Adductors",
   "materiaal": [],
   "variaties": [],
   "coaching": [],
@@ -8998,7 +8999,7 @@ const EXERCISES = [
 },
   {
   "id": "low-squad-walks-zijwaarts",
-  "naam": "low squad walks zijwaarts",
+  "naam": "Low squad walks zijwaarts",
   "categorie": "kracht",
   "onderdelen": [
     "algemeen",
@@ -9010,19 +9011,19 @@ const EXERCISES = [
     "discus",
     "speer"
   ],
-  "doel": "quats iso trainen",
+  "doel": "Quats iso trainen",
   "materiaal": [],
   "variaties": [],
   "coaching": [
-    "houd rug recht",
-    "voet, knie, heup in een lijn."
+    "Houd rug recht",
+    "Voet, knie, heup in een lijn."
   ],
   "niveau": "Alle niveaus",
   "resources": []
 },
   {
   "id": "low-squad-bunny-hups",
-  "naam": "low squad bunny hups",
+  "naam": "Low squad bunny hups",
   "categorie": "kracht",
   "onderdelen": [
     "algemeen",
@@ -9034,7 +9035,7 @@ const EXERCISES = [
     "discus",
     "speer"
   ],
-  "doel": "in het zand. vooruit huppen in squat positie blijf daar ook)",
+  "doel": "In het zand. vooruit huppen in squat positie blijf daar ook)",
   "materiaal": [],
   "variaties": [],
   "coaching": [],
@@ -9043,7 +9044,7 @@ const EXERCISES = [
 },
   {
   "id": "squat-hold-jump",
-  "naam": "squat hold + jump",
+  "naam": "Squat hold + jump",
   "categorie": "kracht",
   "onderdelen": [
     "algemeen",
@@ -9055,7 +9056,7 @@ const EXERCISES = [
     "discus",
     "speer"
   ],
-  "doel": "isometrisch quads versterken + explosiviteit",
+  "doel": "Isometrisch quads versterken + explosiviteit",
   "materiaal": [],
   "variaties": [],
   "coaching": [],
@@ -9064,7 +9065,7 @@ const EXERCISES = [
 },
   {
   "id": "stop-jump-w-half-squat-hold",
-  "naam": "stop jump \\w half squat hold",
+  "naam": "Stop jump \\w half squat hold",
   "categorie": "kracht",
   "onderdelen": [
     "algemeen",
@@ -9076,11 +9077,11 @@ const EXERCISES = [
     "discus",
     "speer"
   ],
-  "doel": "isometrisch en eccenrische quads en hamstring versterken. Balans en force absorbtion",
+  "doel": "Isometrisch en eccenrische quads en hamstring versterken. Balans en force absorbtion",
   "materiaal": [],
   "variaties": [],
   "coaching": [
-    "blijf laag zitten in de hold fase, gebruik armen voor stabiliteit. blok niet op de tenen bij landing"
+    "Blijf laag zitten in de hold fase, gebruik armen voor stabiliteit. blok niet op de tenen bij landing"
   ],
   "niveau": "Alle niveaus",
   "resources": []
@@ -9129,7 +9130,7 @@ const EXERCISES = [
 },
   {
   "id": "voeten",
-  "naam": "voeten",
+  "naam": "Voeten",
   "categorie": "kracht",
   "onderdelen": [
     "algemeen",
@@ -9141,7 +9142,7 @@ const EXERCISES = [
     "discus",
     "speer"
   ],
-  "doel": "op de tenen lopen door het zand en andere zand oefenignen",
+  "doel": "Op de tenen lopen door het zand en andere zand oefenignen",
   "materiaal": [],
   "variaties": [],
   "coaching": [],
@@ -9150,7 +9151,7 @@ const EXERCISES = [
 },
   {
   "id": "zandbak-training",
-  "naam": "zandbak training",
+  "naam": "Zandbak training",
   "categorie": "kracht",
   "onderdelen": [
     "algemeen",
@@ -9162,18 +9163,18 @@ const EXERCISES = [
     "discus",
     "speer"
   ],
-  "doel": "aerobic based, kracht en explosiviteit training",
+  "doel": "Aerobic based, kracht en explosiviteit training",
   "materiaal": [],
   "variaties": [],
   "coaching": [
-    "techniek etc negeren."
+    "Techniek etc negeren."
   ],
   "niveau": "Alle niveaus",
   "resources": []
 },
   {
   "id": "verhoging-met-gat-er-tussen",
-  "naam": "verhoging met gat er tussen",
+  "naam": "Verhoging met gat er tussen",
   "categorie": "kracht",
   "onderdelen": [
     "algemeen",
@@ -9185,14 +9186,14 @@ const EXERCISES = [
     "discus",
     "speer"
   ],
-  "doel": "kracht en reactiveit",
+  "doel": "Kracht en reactiveit",
   "materiaal": [],
   "variaties": [],
   "coaching": [
     "Brede verhoging met gat er tussen",
-    "setup blok of bank bv.",
+    "Setup blok of bank bv.",
     "Daarop",
-    "(bunny, drop jump bunny), splitsprongen tussen bank, SL seated squat, seated Squad, hamstring bridges, bulgarian split Squad.",
+    "(Bunny, drop jump bunny), splitsprongen tussen bank, SL seated squat, seated Squad, hamstring bridges, bulgarian split Squad.",
     "https://youtu.be/WcTsVB8LxVA?si=aYJZ_lOv1Jd0-VnM"
   ],
   "niveau": "Alle niveaus",
@@ -9206,7 +9207,7 @@ const EXERCISES = [
 },
   {
   "id": "armen-in-rondjes-draaien",
-  "naam": "armen in rondjes draaien",
+  "naam": "Armen in rondjes draaien",
   "categorie": "kracht",
   "onderdelen": [
     "algemeen",
@@ -9218,7 +9219,7 @@ const EXERCISES = [
     "discus",
     "speer"
   ],
-  "doel": "schouder stabiliteit",
+  "doel": "Schouder stabiliteit",
   "materiaal": [],
   "variaties": [],
   "coaching": [],
@@ -9227,7 +9228,7 @@ const EXERCISES = [
 },
   {
   "id": "fietsen",
-  "naam": "fietsen",
+  "naam": "Fietsen",
   "categorie": "kracht",
   "onderdelen": [
     "algemeen",
@@ -9239,7 +9240,7 @@ const EXERCISES = [
     "discus",
     "speer"
   ],
-  "doel": "balans & onderste buikspieren",
+  "doel": "Balans & onderste buikspieren",
   "materiaal": [],
   "variaties": [],
   "coaching": [],
@@ -9248,7 +9249,7 @@ const EXERCISES = [
 },
   {
   "id": "leg-raises-scharen-v-up-sit-up-tenen-touch",
-  "naam": "leg raises / scharen / V-up / sit-up, tenen touch",
+  "naam": "Leg raises / scharen / V-up / sit-up, tenen touch",
   "categorie": "kracht",
   "onderdelen": [
     "algemeen",
@@ -9269,7 +9270,7 @@ const EXERCISES = [
 },
   {
   "id": "super-man",
-  "naam": "super man",
+  "naam": "Super man",
   "categorie": "kracht",
   "onderdelen": [
     "algemeen",
@@ -9290,7 +9291,7 @@ const EXERCISES = [
 },
   {
   "id": "ringen-ring-challange",
-  "naam": "ringen, ring challange",
+  "naam": "Ringen, ring challange",
   "categorie": "kracht",
   "onderdelen": [
     "algemeen",
@@ -9302,7 +9303,7 @@ const EXERCISES = [
     "discus",
     "speer"
   ],
-  "doel": "in de ringen hangen, met 1 hand, in die arm hangt een ring, deze moet zonder te vallen naar de andere kant",
+  "doel": "In de ringen hangen, met 1 hand, in die arm hangt een ring, deze moet zonder te vallen naar de andere kant",
   "materiaal": [],
   "variaties": [],
   "coaching": [],
@@ -9311,7 +9312,7 @@ const EXERCISES = [
 },
   {
   "id": "straight-arm-cycles",
-  "naam": "straight arm cycles",
+  "naam": "Straight arm cycles",
   "categorie": "kracht",
   "onderdelen": [
     "algemeen",
@@ -9323,19 +9324,19 @@ const EXERCISES = [
     "discus",
     "speer"
   ],
-  "doel": "schouder uithoudingsvermogen kracht ontwikkelen, stabiliteit, belastbaarheid van de schouders",
+  "doel": "Schouder uithoudingsvermogen kracht ontwikkelen, stabiliteit, belastbaarheid van de schouders",
   "materiaal": [],
   "variaties": [],
   "coaching": [
-    "armen blijven recht.",
-    "kan met gewicht van 1kg??"
+    "Armen blijven recht.",
+    "Kan met gewicht van 1kg??"
   ],
   "niveau": "Alle niveaus",
   "resources": []
 },
   {
   "id": "nordics-in-tweetal",
-  "naam": "nordics in tweetal",
+  "naam": "Nordics in tweetal",
   "categorie": "kracht",
   "onderdelen": [
     "algemeen",
@@ -9347,18 +9348,18 @@ const EXERCISES = [
     "discus",
     "speer"
   ],
-  "doel": "essentric & iosmetric de hamstrings versterken",
+  "doel": "Essentric & iosmetric de hamstrings versterken",
   "materiaal": [],
   "variaties": [],
   "coaching": [
-    "rechte rug, langzaam omlaag zakken. tenen in de grond wijzen"
+    "Rechte rug, langzaam omlaag zakken. tenen in de grond wijzen"
   ],
   "niveau": "Alle niveaus",
   "resources": []
 },
   {
   "id": "push-pull-sleds",
-  "naam": "push&pull sleds",
+  "naam": "Push&pull sleds",
   "categorie": "kracht",
   "onderdelen": [
     "algemeen",
@@ -9370,7 +9371,7 @@ const EXERCISES = [
     "discus",
     "speer"
   ],
-  "doel": "gluets, hamstrings en quads versterken",
+  "doel": "Gluets, hamstrings en quads versterken",
   "materiaal": [],
   "variaties": [],
   "coaching": [],
@@ -9391,7 +9392,7 @@ const EXERCISES = [
     "discus",
     "speer"
   ],
-  "doel": "actieveren van hamstring, gluets & quads. Adductors",
+  "doel": "Actieveren van hamstring, gluets & quads. Adductors",
   "materiaal": [],
   "variaties": [],
   "coaching": [],
@@ -9400,7 +9401,7 @@ const EXERCISES = [
 },
   {
   "id": "eend-walk",
-  "naam": "eend walk",
+  "naam": "Eend walk",
   "categorie": "mobiliteit",
   "onderdelen": [
     "algemeen",
@@ -9409,11 +9410,11 @@ const EXERCISES = [
     "ver",
     "sprint"
   ],
-  "doel": "mobiliseren",
+  "doel": "Mobiliseren",
   "materiaal": [],
   "variaties": [],
   "coaching": [
-    "bovenlichaam blijft rechtop. knieen draaien van binnen naar buiten. er wrodt op de voorvoeten bewogen",
+    "Bovenlichaam blijft rechtop. knieen draaien van binnen naar buiten. er wrodt op de voorvoeten bewogen",
     "https://www.youtube.com/watch?v=IFPEwoF8QyY"
   ],
   "niveau": "Alle niveaus",
@@ -9458,7 +9459,7 @@ const EXERCISES = [
   "materiaal": [],
   "variaties": [],
   "coaching": [
-    "houd 90 graden met bovenbeen"
+    "Houd 90 graden met bovenbeen"
   ],
   "niveau": "Alle niveaus",
   "resources": []
@@ -9492,7 +9493,7 @@ const EXERCISES = [
     "ver",
     "sprint"
   ],
-  "doel": "hamstrings mobiliseren",
+  "doel": "Hamstrings mobiliseren",
   "materiaal": [],
   "variaties": [],
   "coaching": [],
@@ -9510,7 +9511,7 @@ const EXERCISES = [
     "ver",
     "sprint"
   ],
-  "doel": "hip en hamstrings losmaken",
+  "doel": "Hip en hamstrings losmaken",
   "materiaal": [],
   "variaties": [],
   "coaching": [],
@@ -9519,7 +9520,7 @@ const EXERCISES = [
 },
   {
   "id": "uitvalspas-w-nakijken-inc-duif-of-enkel-vastpakken",
-  "naam": "uitvalspas \\w nakijken(inc duif of enkel vastpakken",
+  "naam": "Uitvalspas \\w nakijken(inc duif of enkel vastpakken",
   "categorie": "mobiliteit",
   "onderdelen": [
     "algemeen",
@@ -9528,7 +9529,7 @@ const EXERCISES = [
     "ver",
     "sprint"
   ],
-  "doel": "hip&rug mobiliseren",
+  "doel": "Hip&rug mobiliseren",
   "materiaal": [],
   "variaties": [],
   "coaching": [],
@@ -9537,7 +9538,7 @@ const EXERCISES = [
 },
   {
   "id": "backrol-to-squat",
-  "naam": "backrol to squat",
+  "naam": "Backrol to squat",
   "categorie": "mobiliteit",
   "onderdelen": [
     "algemeen",
@@ -9546,7 +9547,7 @@ const EXERCISES = [
     "ver",
     "sprint"
   ],
-  "doel": "mobiliseren knieen en wervels",
+  "doel": "Mobiliseren knieen en wervels",
   "materiaal": [],
   "variaties": [],
   "coaching": [],
@@ -9555,7 +9556,7 @@ const EXERCISES = [
 },
   {
   "id": "horde-zit-reach",
-  "naam": "horde zit + reach",
+  "naam": "Horde zit + reach",
   "categorie": "mobiliteit",
   "onderdelen": [
     "algemeen",
@@ -9564,18 +9565,18 @@ const EXERCISES = [
     "ver",
     "sprint"
   ],
-  "doel": "hip mobiliseren en hamstring losmaken",
+  "doel": "Hip mobiliseren en hamstring losmaken",
   "materiaal": [],
   "variaties": [],
   "coaching": [
-    "kan ook met medicine bal om je voet heen rollen"
+    "Kan ook met medicine bal om je voet heen rollen"
   ],
   "niveau": "Alle niveaus",
   "resources": []
 },
   {
   "id": "enkel-naar-de-borst",
-  "naam": "enkel naar de borst",
+  "naam": "Enkel naar de borst",
   "categorie": "mobiliteit",
   "onderdelen": [
     "algemeen",
@@ -9584,7 +9585,7 @@ const EXERCISES = [
     "ver",
     "sprint"
   ],
-  "doel": "hip mobiliseren & kuiten rekken",
+  "doel": "Hip mobiliseren & kuiten rekken",
   "materiaal": [],
   "variaties": [],
   "coaching": [],
@@ -9602,7 +9603,7 @@ const EXERCISES = [
     "ver",
     "sprint"
   ],
-  "doel": "hip mobilisren & balans",
+  "doel": "Hip mobilisren & balans",
   "materiaal": [],
   "variaties": [],
   "coaching": [],
@@ -9611,7 +9612,7 @@ const EXERCISES = [
 },
   {
   "id": "deep-squat-w-straight-arms",
-  "naam": "deep squat \\w straight arms",
+  "naam": "Deep squat \\w straight arms",
   "categorie": "mobiliteit",
   "onderdelen": [
     "algemeen",
@@ -9620,7 +9621,7 @@ const EXERCISES = [
     "ver",
     "sprint"
   ],
-  "doel": "hip mobiliseren",
+  "doel": "Hip mobiliseren",
   "materiaal": [],
   "variaties": [],
   "coaching": [],
@@ -9629,7 +9630,7 @@ const EXERCISES = [
 },
   {
   "id": "deep-squat-w-arm-open-draaien",
-  "naam": "deep squat \\w arm open draaien",
+  "naam": "Deep squat \\w arm open draaien",
   "categorie": "mobiliteit",
   "onderdelen": [
     "algemeen",
@@ -9638,11 +9639,11 @@ const EXERCISES = [
     "ver",
     "sprint"
   ],
-  "doel": "hip mobiliseren",
+  "doel": "Hip mobiliseren",
   "materiaal": [],
   "variaties": [],
   "coaching": [
-    "enkel, knie en heup in 1 rechte lijn.",
+    "Enkel, knie en heup in 1 rechte lijn.",
     "Platte voet bij squat"
   ],
   "niveau": "Alle niveaus",
@@ -9650,7 +9651,7 @@ const EXERCISES = [
 },
   {
   "id": "onder-over-horde",
-  "naam": "onder over horde",
+  "naam": "Onder over horde",
   "categorie": "mobiliteit",
   "onderdelen": [
     "algemeen",
@@ -9659,7 +9660,7 @@ const EXERCISES = [
     "ver",
     "sprint"
   ],
-  "doel": "hip mobiliseren",
+  "doel": "Hip mobiliseren",
   "materiaal": [],
   "variaties": [],
   "coaching": [],
@@ -9668,7 +9669,7 @@ const EXERCISES = [
 },
   {
   "id": "horde-horde-stappeni-achteruit",
-  "naam": "horde: horde stappenI(achteruit)",
+  "naam": "Horde: horde stappenI(achteruit)",
   "categorie": "mobiliteit",
   "onderdelen": [
     "algemeen",
@@ -9677,11 +9678,11 @@ const EXERCISES = [
     "ver",
     "sprint"
   ],
-  "doel": "hip mobiliseren",
+  "doel": "Hip mobiliseren",
   "materiaal": [],
   "variaties": [],
   "coaching": [
-    "met armen op de schouders, voor meer heup focus"
+    "Met armen op de schouders, voor meer heup focus"
   ],
   "niveau": "Alle niveaus",
   "resources": []
@@ -9697,7 +9698,7 @@ const EXERCISES = [
     "ver",
     "sprint"
   ],
-  "doel": "hip mobiliseren & balans",
+  "doel": "Hip mobiliseren & balans",
   "materiaal": [],
   "variaties": [],
   "coaching": [],
@@ -9706,7 +9707,7 @@ const EXERCISES = [
 },
   {
   "id": "deep-sqaut-sit-to-piston-squat",
-  "naam": "deep sqaut sit to piston squat",
+  "naam": "Deep sqaut sit to piston squat",
   "categorie": "mobiliteit",
   "onderdelen": [
     "algemeen",
@@ -9715,7 +9716,7 @@ const EXERCISES = [
     "ver",
     "sprint"
   ],
-  "doel": "hip mobiliseren",
+  "doel": "Hip mobiliseren",
   "materiaal": [],
   "variaties": [],
   "coaching": [],
@@ -9724,7 +9725,7 @@ const EXERCISES = [
 },
   {
   "id": "bruggetje-in-ringen-of-voeten-op-verhoging",
-  "naam": "bruggetje(in ringen, of voeten op verhoging)",
+  "naam": "Bruggetje(in ringen, of voeten op verhoging)",
   "categorie": "mobiliteit",
   "onderdelen": [
     "algemeen",
@@ -9733,7 +9734,7 @@ const EXERCISES = [
     "ver",
     "sprint"
   ],
-  "doel": "rug mobiliseren",
+  "doel": "Rug mobiliseren",
   "materiaal": [],
   "variaties": [],
   "coaching": [],
@@ -9751,7 +9752,7 @@ const EXERCISES = [
     "ver",
     "sprint"
   ],
-  "doel": "rug en hammies",
+  "doel": "Rug en hammies",
   "materiaal": [],
   "variaties": [],
   "coaching": [],
@@ -9769,7 +9770,7 @@ const EXERCISES = [
     "ver",
     "sprint"
   ],
-  "doel": "hip mobiliseren",
+  "doel": "Hip mobiliseren",
   "materiaal": [],
   "variaties": [],
   "coaching": [],
@@ -9787,7 +9788,7 @@ const EXERCISES = [
     "ver",
     "sprint"
   ],
-  "doel": "hip mobiliseren",
+  "doel": "Hip mobiliseren",
   "materiaal": [],
   "variaties": [],
   "coaching": [],
@@ -9805,7 +9806,7 @@ const EXERCISES = [
     "ver",
     "sprint"
   ],
-  "doel": "hip mobiliseren",
+  "doel": "Hip mobiliseren",
   "materiaal": [],
   "variaties": [],
   "coaching": [],
@@ -9823,7 +9824,7 @@ const EXERCISES = [
     "ver",
     "sprint"
   ],
-  "doel": "rug mobiliseren",
+  "doel": "Rug mobiliseren",
   "materiaal": [],
   "variaties": [],
   "coaching": [],
@@ -9832,7 +9833,7 @@ const EXERCISES = [
 },
   {
   "id": "limbo-dansen",
-  "naam": "limbo dansen",
+  "naam": "Limbo dansen",
   "categorie": "mobiliteit",
   "onderdelen": [
     "algemeen",
@@ -9841,7 +9842,7 @@ const EXERCISES = [
     "ver",
     "sprint"
   ],
-  "doel": "rug mobiliseren",
+  "doel": "Rug mobiliseren",
   "materiaal": [],
   "variaties": [],
   "coaching": [],
@@ -9850,7 +9851,7 @@ const EXERCISES = [
 },
   {
   "id": "enke-achter-tikken",
-  "naam": "enke achter tikken",
+  "naam": "Enke achter tikken",
   "categorie": "mobiliteit",
   "onderdelen": [
     "algemeen",
@@ -9859,18 +9860,18 @@ const EXERCISES = [
     "ver",
     "sprint"
   ],
-  "doel": "rug mobiliseren",
+  "doel": "Rug mobiliseren",
   "materiaal": [],
   "variaties": [],
   "coaching": [
-    "heupen naar voren duwen"
+    "Heupen naar voren duwen"
   ],
   "niveau": "Alle niveaus",
   "resources": []
 },
   {
   "id": "schommelen",
-  "naam": "schommelen",
+  "naam": "Schommelen",
   "categorie": "mobiliteit",
   "onderdelen": [
     "algemeen",
@@ -9879,7 +9880,7 @@ const EXERCISES = [
     "ver",
     "sprint"
   ],
-  "doel": "rug mobiliseren",
+  "doel": "Rug mobiliseren",
   "materiaal": [],
   "variaties": [],
   "coaching": [],
@@ -9888,7 +9889,7 @@ const EXERCISES = [
 },
   {
   "id": "rups-achteruit",
-  "naam": "rups(achteruit)",
+  "naam": "Rups(achteruit)",
   "categorie": "mobiliteit",
   "onderdelen": [
     "algemeen",
@@ -9897,18 +9898,18 @@ const EXERCISES = [
     "ver",
     "sprint"
   ],
-  "doel": "rug mobiliseren",
+  "doel": "Rug mobiliseren",
   "materiaal": [],
   "variaties": [],
   "coaching": [
-    "benen gestrekt houden tijdens het uit wandelen"
+    "Benen gestrekt houden tijdens het uit wandelen"
   ],
   "niveau": "Alle niveaus",
   "resources": []
 },
   {
   "id": "olifant-walk",
-  "naam": "olifant walk",
+  "naam": "Olifant walk",
   "categorie": "mobiliteit",
   "onderdelen": [
     "algemeen",
@@ -9917,18 +9918,18 @@ const EXERCISES = [
     "ver",
     "sprint"
   ],
-  "doel": "rug & heupen mobiliseren",
+  "doel": "Rug & heupen mobiliseren",
   "materiaal": [],
   "variaties": [],
   "coaching": [
-    "benen bijna gesterkt houden."
+    "Benen bijna gesterkt houden."
   ],
   "niveau": "Alle niveaus",
   "resources": []
 },
   {
   "id": "molenwiek",
-  "naam": "molenwiek",
+  "naam": "Molenwiek",
   "categorie": "mobiliteit",
   "onderdelen": [
     "algemeen",
@@ -9937,7 +9938,7 @@ const EXERCISES = [
     "ver",
     "sprint"
   ],
-  "doel": "rug mobiliseren",
+  "doel": "Rug mobiliseren",
   "materiaal": [],
   "variaties": [],
   "coaching": [],
@@ -9946,7 +9947,7 @@ const EXERCISES = [
 },
   {
   "id": "leizen-draaien-achteruit",
-  "naam": "leizen draaien(achteruit)",
+  "naam": "Leizen draaien(achteruit)",
   "categorie": "mobiliteit",
   "onderdelen": [
     "algemeen",
@@ -9955,11 +9956,11 @@ const EXERCISES = [
     "ver",
     "sprint"
   ],
-  "doel": "heup mobiliseren",
+  "doel": "Heup mobiliseren",
   "materiaal": [],
   "variaties": [],
   "coaching": [
-    "bovenlichaam blijft rechtop.",
+    "Bovenlichaam blijft rechtop.",
     "De knie wordt tot 90* opgebracht.",
     "Maximale rotatie in de heupen.",
     "Er wordt op de voorvoeten gedraaid",
@@ -9976,7 +9977,7 @@ const EXERCISES = [
 },
   {
   "id": "koprol-into-sl-squat-jump",
-  "naam": "koprol(into SL squat \\ jump)",
+  "naam": "Koprol(into SL squat \\ jump)",
   "categorie": "mobiliteit",
   "onderdelen": [
     "algemeen",
@@ -9994,7 +9995,7 @@ const EXERCISES = [
 },
   {
   "id": "kleermakerzit-tot-stand",
-  "naam": "kleermakerzit tot stand",
+  "naam": "Kleermakerzit tot stand",
   "categorie": "mobiliteit",
   "onderdelen": [
     "algemeen",
@@ -10003,7 +10004,7 @@ const EXERCISES = [
     "ver",
     "sprint"
   ],
-  "doel": "heup mobiliseren",
+  "doel": "Heup mobiliseren",
   "materiaal": [],
   "variaties": [],
   "coaching": [
@@ -10024,7 +10025,7 @@ const EXERCISES = [
 },
   {
   "id": "hip-mobility-walk",
-  "naam": "hip mobility walk",
+  "naam": "Hip mobility walk",
   "categorie": "mobiliteit",
   "onderdelen": [
     "algemeen",
@@ -10033,11 +10034,11 @@ const EXERCISES = [
     "ver",
     "sprint"
   ],
-  "doel": "heup/ hamstrings? mobiliseren",
+  "doel": "Heup/ hamstrings? mobiliseren",
   "materiaal": [],
   "variaties": [],
   "coaching": [
-    "bovenlichaam rechtop, rug recht, knie wordt 90* geplaatst.",
+    "Bovenlichaam rechtop, rug recht, knie wordt 90* geplaatst.",
     "Controlle"
   ],
   "niveau": "Alle niveaus",
@@ -10045,7 +10046,7 @@ const EXERCISES = [
 },
   {
   "id": "deep-squat-into-knie-naar-grond",
-  "naam": "deep squat into knie naar grond",
+  "naam": "Deep squat into knie naar grond",
   "categorie": "mobiliteit",
   "onderdelen": [
     "algemeen",
@@ -10054,18 +10055,18 @@ const EXERCISES = [
     "ver",
     "sprint"
   ],
-  "doel": "heup mobiliseren",
+  "doel": "Heup mobiliseren",
   "materiaal": [],
   "variaties": [],
   "coaching": [
-    "bovenlichaam & rug recht, controlle,"
+    "Bovenlichaam & rug recht, controlle,"
   ],
   "niveau": "Alle niveaus",
   "resources": []
 },
   {
   "id": "randslag",
-  "naam": "randslag",
+  "naam": "Randslag",
   "categorie": "mobiliteit",
   "onderdelen": [
     "algemeen",
@@ -10083,7 +10084,7 @@ const EXERCISES = [
 },
   {
   "id": "handstand",
-  "naam": "handstand",
+  "naam": "Handstand",
   "categorie": "mobiliteit",
   "onderdelen": [
     "algemeen",
@@ -10101,7 +10102,7 @@ const EXERCISES = [
 },
   {
   "id": "door-de-eigen-handen-lopen",
-  "naam": "door de eigen handen lopen",
+  "naam": "Door de eigen handen lopen",
   "categorie": "mobiliteit",
   "onderdelen": [
     "algemeen",
@@ -10110,7 +10111,7 @@ const EXERCISES = [
     "ver",
     "sprint"
   ],
-  "doel": "mobiliseren van heupen, rug. ?",
+  "doel": "Mobiliseren van heupen, rug. ?",
   "materiaal": [],
   "variaties": [],
   "coaching": [
@@ -10127,7 +10128,7 @@ const EXERCISES = [
 },
   {
   "id": "schouders-landen",
-  "naam": "schouders landen",
+  "naam": "Schouders landen",
   "categorie": "mobiliteit",
   "onderdelen": [
     "algemeen",
@@ -10136,7 +10137,7 @@ const EXERCISES = [
     "ver",
     "sprint"
   ],
-  "doel": "op de hoogspring mat, op de schouders landen en heupen hoog",
+  "doel": "Op de hoogspring mat, op de schouders landen en heupen hoog",
   "materiaal": [],
   "variaties": [],
   "coaching": [],
@@ -10145,7 +10146,7 @@ const EXERCISES = [
 },
   {
   "id": "rug-handstand",
-  "naam": "rug -> handstand",
+  "naam": "Rug -> handstand",
   "categorie": "mobiliteit",
   "onderdelen": [
     "algemeen",
@@ -10154,7 +10155,7 @@ const EXERCISES = [
     "ver",
     "sprint"
   ],
-  "doel": "op de hoogspring mat, op de schouders landen en vanuit de armen omhoog komen",
+  "doel": "Op de hoogspring mat, op de schouders landen en vanuit de armen omhoog komen",
   "materiaal": [],
   "variaties": [],
   "coaching": [],
@@ -10190,7 +10191,7 @@ const EXERCISES = [
     "ver",
     "sprint"
   ],
-  "doel": "mobiliseren knie & heup",
+  "doel": "Mobiliseren knie & heup",
   "materiaal": [],
   "variaties": [],
   "coaching": [],
@@ -10208,7 +10209,7 @@ const EXERCISES = [
     "ver",
     "sprint"
   ],
-  "doel": "mobiliseren knie, heup en enkel",
+  "doel": "Mobiliseren knie, heup en enkel",
   "materiaal": [],
   "variaties": [],
   "coaching": [],
@@ -10226,7 +10227,7 @@ const EXERCISES = [
     "ver",
     "sprint"
   ],
-  "doel": "mobiliseren wervels",
+  "doel": "Mobiliseren wervels",
   "materiaal": [],
   "variaties": [],
   "coaching": [],
@@ -10235,7 +10236,7 @@ const EXERCISES = [
 },
   {
   "id": "90-90-neus-naar-knie",
-  "naam": "90/90, neus naar knie",
+  "naam": "90/90, Neus naar knie",
   "categorie": "mobiliteit",
   "onderdelen": [
     "algemeen",
@@ -10253,7 +10254,7 @@ const EXERCISES = [
 },
   {
   "id": "ruitenwissers",
-  "naam": "ruitenwissers",
+  "naam": "Ruitenwissers",
   "categorie": "mobiliteit",
   "onderdelen": [
     "algemeen",
@@ -10262,7 +10263,7 @@ const EXERCISES = [
     "ver",
     "sprint"
   ],
-  "doel": "mobiliseren heupen",
+  "doel": "Mobiliseren heupen",
   "materiaal": [],
   "variaties": [],
   "coaching": [],
@@ -10289,7 +10290,7 @@ const EXERCISES = [
 },
   {
   "id": "uitvals-pas-met-elleboog-naar-enkel",
-  "naam": "uitvals pas met elleboog naar enkel",
+  "naam": "Uitvals pas met elleboog naar enkel",
   "categorie": "mobiliteit",
   "onderdelen": [
     "algemeen",
@@ -10298,7 +10299,7 @@ const EXERCISES = [
     "ver",
     "sprint"
   ],
-  "doel": "mobiliseren heupen & leg strength",
+  "doel": "Mobiliseren heupen & leg strength",
   "materiaal": [],
   "variaties": [],
   "coaching": [],
@@ -10307,7 +10308,7 @@ const EXERCISES = [
 },
   {
   "id": "dippen",
-  "naam": "dippen",
+  "naam": "Dippen",
   "categorie": "mobiliteit",
   "onderdelen": [
     "algemeen",
@@ -10316,7 +10317,7 @@ const EXERCISES = [
     "ver",
     "sprint"
   ],
-  "doel": "mobiliseren heuepn & rug",
+  "doel": "Mobiliseren heuepn & rug",
   "materiaal": [],
   "variaties": [],
   "coaching": [],
@@ -10325,7 +10326,7 @@ const EXERCISES = [
 },
   {
   "id": "zijwaarts-uitvals-pas",
-  "naam": "zijwaarts uitvals pas",
+  "naam": "Zijwaarts uitvals pas",
   "categorie": "mobiliteit",
   "onderdelen": [
     "algemeen",
@@ -10334,7 +10335,7 @@ const EXERCISES = [
     "ver",
     "sprint"
   ],
-  "doel": "moblilseren liesen, leg strength",
+  "doel": "Moblilseren liesen, leg strength",
   "materiaal": [],
   "variaties": [],
   "coaching": [],
@@ -10343,7 +10344,7 @@ const EXERCISES = [
 },
   {
   "id": "90-90-met-tennisbal-overgooien-van-hand-naar-haar",
-  "naam": "90/90, met tennisbal overgooien van hand naar haar",
+  "naam": "90/90, Met tennisbal overgooien van hand naar haar",
   "categorie": "mobiliteit",
   "onderdelen": [
     "algemeen",
@@ -10352,7 +10353,7 @@ const EXERCISES = [
     "ver",
     "sprint"
   ],
-  "doel": "mobiliseren heupen",
+  "doel": "Mobiliseren heupen",
   "materiaal": [],
   "variaties": [],
   "coaching": [],
@@ -10361,7 +10362,7 @@ const EXERCISES = [
 },
   {
   "id": "uitvals-pas-met-rotatie-spin",
-  "naam": "uitvals pas met rotatie spin",
+  "naam": "Uitvals pas met rotatie spin",
   "categorie": "mobiliteit",
   "onderdelen": [
     "algemeen",
@@ -10370,7 +10371,7 @@ const EXERCISES = [
     "ver",
     "sprint"
   ],
-  "doel": "spine in alle drie de vlakken los maken",
+  "doel": "Spine in alle drie de vlakken los maken",
   "materiaal": [],
   "variaties": [],
   "coaching": [],
@@ -10379,7 +10380,7 @@ const EXERCISES = [
 },
   {
   "id": "spiderman-squats-zijwaarts-walk",
-  "naam": "spiderman squats zijwaarts walk.",
+  "naam": "Spiderman squats zijwaarts walk.",
   "categorie": "mobiliteit",
   "onderdelen": [
     "algemeen",
@@ -10388,7 +10389,7 @@ const EXERCISES = [
     "ver",
     "sprint"
   ],
-  "doel": "openen van de heupen",
+  "doel": "Openen van de heupen",
   "materiaal": [],
   "variaties": [],
   "coaching": [],
@@ -10424,7 +10425,7 @@ const EXERCISES = [
     "ver",
     "sprint"
   ],
-  "doel": "spine losmakean",
+  "doel": "Spine losmakean",
   "materiaal": [],
   "variaties": [],
   "coaching": [],
@@ -10442,7 +10443,7 @@ const EXERCISES = [
     "ver",
     "sprint"
   ],
-  "doel": "hip openers en calf versterken",
+  "doel": "Hip openers en calf versterken",
   "materiaal": [],
   "variaties": [],
   "coaching": [],
@@ -10469,7 +10470,7 @@ const EXERCISES = [
 },
   {
   "id": "knie-op-hek-tenen-raken",
-  "naam": "knie op hek, tenen raken.",
+  "naam": "Knie op hek, tenen raken.",
   "categorie": "mobiliteit",
   "onderdelen": [
     "algemeen",
@@ -10500,8 +10501,8 @@ const EXERCISES = [
   "materiaal": [],
   "variaties": [],
   "coaching": [
-    "voeten inwaarts om heup rotatie uit te sluiten.",
-    "kan ook met medbal.",
+    "Voeten inwaarts om heup rotatie uit te sluiten.",
+    "Kan ook met medbal.",
     "In lunge, kneeling, etc"
   ],
   "niveau": "Alle niveaus",
@@ -10518,7 +10519,7 @@ const EXERCISES = [
     "ver",
     "sprint"
   ],
-  "doel": "mobiliseren van de rug en spine",
+  "doel": "Mobiliseren van de rug en spine",
   "materiaal": [],
   "variaties": [],
   "coaching": [],
@@ -10536,7 +10537,7 @@ const EXERCISES = [
     "ver",
     "sprint"
   ],
-  "doel": "hip en hamstrings + rug & algemene orientatie",
+  "doel": "Hip en hamstrings + rug & algemene orientatie",
   "materiaal": [],
   "variaties": [],
   "coaching": [],
@@ -10554,11 +10555,11 @@ const EXERCISES = [
     "ver",
     "sprint"
   ],
-  "doel": "hamstrings, heupen quats",
+  "doel": "Hamstrings, heupen quats",
   "materiaal": [],
   "variaties": [],
   "coaching": [
-    "blijf wel laag"
+    "Blijf wel laag"
   ],
   "niveau": "Alle niveaus",
   "resources": []
@@ -10574,7 +10575,7 @@ const EXERCISES = [
     "ver",
     "sprint"
   ],
-  "doel": "met zn 4/5 tegelijkrtijk koprol, opspringen en high five",
+  "doel": "Met zn 4/5 tegelijkrtijk koprol, opspringen en high five",
   "materiaal": [],
   "variaties": [],
   "coaching": [],
@@ -10583,7 +10584,7 @@ const EXERCISES = [
 },
   {
   "id": "walnoot-positie",
-  "naam": "walnoot positie",
+  "naam": "Walnoot positie",
   "categorie": "mobiliteit",
   "onderdelen": [
     "algemeen",
@@ -10592,7 +10593,7 @@ const EXERCISES = [
     "ver",
     "sprint"
   ],
-  "doel": "ga op de hakken zitten en leg hoofd op de grond voor knieen.",
+  "doel": "Ga op de hakken zitten en leg hoofd op de grond voor knieen.",
   "materiaal": [],
   "variaties": [],
   "coaching": [],
@@ -10610,7 +10611,7 @@ const EXERCISES = [
     "ver",
     "sprint"
   ],
-  "doel": "heupen hamstrings",
+  "doel": "Heupen hamstrings",
   "materiaal": [],
   "variaties": [],
   "coaching": [],
@@ -10646,11 +10647,11 @@ const EXERCISES = [
     "ver",
     "sprint"
   ],
-  "doel": "stabiliseren van knie, enkel, heup",
+  "doel": "Stabiliseren van knie, enkel, heup",
   "materiaal": [],
   "variaties": [],
   "coaching": [
-    "knie snel stil houden, mag absoluut niet naar binnen zakken.",
+    "Knie snel stil houden, mag absoluut niet naar binnen zakken.",
     "Bovenlichaam rechtop houden. enkel, knie en heup in een lijn bij landing"
   ],
   "niveau": "Alle niveaus",
@@ -10667,7 +10668,7 @@ const EXERCISES = [
     "ver",
     "sprint"
   ],
-  "doel": "kwartslag of halve draai maken en dan stabiliseren.",
+  "doel": "Kwartslag of halve draai maken en dan stabiliseren.",
   "materiaal": [],
   "variaties": [],
   "coaching": [],
@@ -10694,7 +10695,7 @@ const EXERCISES = [
 },
   {
   "id": "zijwaarts-hink-stil-hop-side-lunge",
-  "naam": "zijwaarts hink stil(hop) + side lunge",
+  "naam": "Zijwaarts hink stil(hop) + side lunge",
   "categorie": "kracht",
   "onderdelen": [
     "algemeen",
@@ -10703,7 +10704,7 @@ const EXERCISES = [
     "ver",
     "sprint"
   ],
-  "doel": "stabiliseren van knie, enkel heup. beetje explosiviteit en kracht in gluets en hamstring en quats",
+  "doel": "Stabiliseren van knie, enkel heup. beetje explosiviteit en kracht in gluets en hamstring en quats",
   "materiaal": [],
   "variaties": [],
   "coaching": [],
@@ -10725,14 +10726,14 @@ const EXERCISES = [
   "materiaal": [],
   "variaties": [],
   "coaching": [
-    "ook met voet op de knie"
+    "Ook met voet op de knie"
   ],
   "niveau": "Alle niveaus",
   "resources": []
 },
   {
   "id": "1-been-zwaaien",
-  "naam": "1 been (zwaaien)",
+  "naam": "1 Been (zwaaien)",
   "categorie": "kracht",
   "onderdelen": [
     "algemeen",
@@ -10741,7 +10742,7 @@ const EXERCISES = [
     "ver",
     "sprint"
   ],
-  "doel": "met ogen dicht",
+  "doel": "Met ogen dicht",
   "materiaal": [],
   "variaties": [],
   "coaching": [],
@@ -10750,7 +10751,7 @@ const EXERCISES = [
 },
   {
   "id": "1-been-zwaaien-en-de-andere-arm-mee-zwaaien",
-  "naam": "1 been zwaaien en de andere arm mee zwaaien",
+  "naam": "1 Been zwaaien en de andere arm mee zwaaien",
   "categorie": "kracht",
   "onderdelen": [
     "algemeen",
@@ -10768,7 +10769,7 @@ const EXERCISES = [
 },
   {
   "id": "rondjes-draaien-stil-in-kniehef",
-  "naam": "rondjes draaien+ stil in kniehef",
+  "naam": "Rondjes draaien+ stil in kniehef",
   "categorie": "kracht",
   "onderdelen": [
     "algemeen",
@@ -10777,7 +10778,7 @@ const EXERCISES = [
     "ver",
     "sprint"
   ],
-  "doel": "coördinatie & balans",
+  "doel": "Coördinatie & balans",
   "materiaal": [],
   "variaties": [],
   "coaching": [],
@@ -10813,7 +10814,7 @@ const EXERCISES = [
     "ver",
     "sprint"
   ],
-  "doel": "stabiliseren van voet, enkel, knie, heup & loop techniek",
+  "doel": "Stabiliseren van voet, enkel, knie, heup & loop techniek",
   "materiaal": [],
   "variaties": [],
   "coaching": [],
@@ -10831,11 +10832,11 @@ const EXERCISES = [
     "ver",
     "sprint"
   ],
-  "doel": "stabiliseren van voet, enkel, knie, heup & loop techniek",
+  "doel": "Stabiliseren van voet, enkel, knie, heup & loop techniek",
   "materiaal": [],
   "variaties": [],
   "coaching": [
-    "snelle switch en snel stil staan"
+    "Snelle switch en snel stil staan"
   ],
   "niveau": "Alle niveaus",
   "resources": []
@@ -10851,11 +10852,11 @@ const EXERCISES = [
     "ver",
     "sprint"
   ],
-  "doel": "stabiliseren van voet, enkel, knie, heup. Coordinatie",
+  "doel": "Stabiliseren van voet, enkel, knie, heup. Coordinatie",
   "materiaal": [],
   "variaties": [],
   "coaching": [
-    "focus op sterke core, werpen maakt niet uit"
+    "Focus op sterke core, werpen maakt niet uit"
   ],
   "niveau": "Alle niveaus",
   "resources": []
@@ -10871,7 +10872,7 @@ const EXERCISES = [
     "ver",
     "sprint"
   ],
-  "doel": "stabilieren van voet, enkel, knie heup",
+  "doel": "Stabilieren van voet, enkel, knie heup",
   "materiaal": [],
   "variaties": [],
   "coaching": [
@@ -10891,11 +10892,11 @@ const EXERCISES = [
     "ver",
     "sprint"
   ],
-  "doel": "stabiliseren van voet, enkel, knie, heup. Coordinatie",
+  "doel": "Stabiliseren van voet, enkel, knie, heup. Coordinatie",
   "materiaal": [],
   "variaties": [],
   "coaching": [
-    "knie altijd hoog houden. triple extension"
+    "Knie altijd hoog houden. triple extension"
   ],
   "niveau": "Alle niveaus",
   "resources": []
@@ -10911,7 +10912,7 @@ const EXERCISES = [
     "ver",
     "sprint"
   ],
-  "doel": "stabiliseren van voet, enkel, knie, heup. Coordinatie",
+  "doel": "Stabiliseren van voet, enkel, knie, heup. Coordinatie",
   "materiaal": [],
   "variaties": [],
   "coaching": [],
@@ -10929,11 +10930,11 @@ const EXERCISES = [
     "ver",
     "sprint"
   ],
-  "doel": "stabiliseren van voet, enkel, knie, heup. Coordinatie",
+  "doel": "Stabiliseren van voet, enkel, knie, heup. Coordinatie",
   "materiaal": [],
   "variaties": [],
   "coaching": [
-    "core aanspannen en been stabiel houden . triple extension"
+    "Core aanspannen en been stabiel houden . triple extension"
   ],
   "niveau": "Alle niveaus",
   "resources": []
@@ -10949,7 +10950,7 @@ const EXERCISES = [
     "ver",
     "sprint"
   ],
-  "doel": "stabilieren van de gehele keten. Vertical push",
+  "doel": "Stabilieren van de gehele keten. Vertical push",
   "materiaal": [],
   "variaties": [],
   "coaching": [],
@@ -10967,11 +10968,11 @@ const EXERCISES = [
     "ver",
     "sprint"
   ],
-  "doel": "stabiliseren van voet, enkel, knie, heup. Coordinatie. Force absorbtion",
+  "doel": "Stabiliseren van voet, enkel, knie, heup. Coordinatie. Force absorbtion",
   "materiaal": [],
   "variaties": [],
   "coaching": [
-    "core aanspannen en been stabiel houden bij de landing. triple extension"
+    "Core aanspannen en been stabiel houden bij de landing. triple extension"
   ],
   "niveau": "Alle niveaus",
   "resources": []
@@ -10987,12 +10988,12 @@ const EXERCISES = [
     "ver",
     "sprint"
   ],
-  "doel": "stabiliseren van knie, heup & enkel",
+  "doel": "Stabiliseren van knie, heup & enkel",
   "materiaal": [],
   "variaties": [],
   "coaching": [
-    "rechte been achter, lichaam als een plank",
-    "kan met gewicht of tijdens hip openers/ appelpluk"
+    "Rechte been achter, lichaam als een plank",
+    "Kan met gewicht of tijdens hip openers/ appelpluk"
   ],
   "niveau": "Alle niveaus",
   "resources": []
@@ -11008,11 +11009,11 @@ const EXERCISES = [
     "ver",
     "sprint"
   ],
-  "doel": "stabiliseren van voet, enkel, knie heup.",
+  "doel": "Stabiliseren van voet, enkel, knie heup.",
   "materiaal": [],
   "variaties": [],
   "coaching": [
-    "knie snel stil houden, mag absoluut niet naar binnen zakken.",
+    "Knie snel stil houden, mag absoluut niet naar binnen zakken.",
     "Bovenlichaam rechtop houden. enkel, knie en heup in een lijn bij landing"
   ],
   "niveau": "Alle niveaus",
@@ -11020,7 +11021,7 @@ const EXERCISES = [
 },
   {
   "id": "koprol-sl-squat-omhoog",
-  "naam": "koprol -> SL squat omhoog",
+  "naam": "Koprol -> SL squat omhoog",
   "categorie": "kracht",
   "onderdelen": [
     "algemeen",
@@ -11029,11 +11030,11 @@ const EXERCISES = [
     "ver",
     "sprint"
   ],
-  "doel": "mobiliteit en stabiliseren van knie, heup&enkel",
+  "doel": "Mobiliteit en stabiliseren van knie, heup&enkel",
   "materiaal": [],
   "variaties": [],
   "coaching": [
-    "snelheid vanuit rol meenemen in squat.",
+    "Snelheid vanuit rol meenemen in squat.",
     "Knie naar buiten duwen & boven de enke/voet houden"
   ],
   "niveau": "Alle niveaus",
@@ -11050,7 +11051,7 @@ const EXERCISES = [
     "ver",
     "sprint"
   ],
-  "doel": "mobiliteit en stabiliseren van knie, heup&enkel",
+  "doel": "Mobiliteit en stabiliseren van knie, heup&enkel",
   "materiaal": [],
   "variaties": [],
   "coaching": [],
@@ -11068,7 +11069,7 @@ const EXERCISES = [
     "ver",
     "sprint"
   ],
-  "doel": "kracht, balans & mobiliteit in de rug",
+  "doel": "Kracht, balans & mobiliteit in de rug",
   "materiaal": [],
   "variaties": [],
   "coaching": [],
@@ -11077,7 +11078,7 @@ const EXERCISES = [
 },
   {
   "id": "omduwen-omtrekken",
-  "naam": "omduwen & omtrekken",
+  "naam": "Omduwen & omtrekken",
   "categorie": "kracht",
   "onderdelen": [
     "algemeen",
@@ -11086,7 +11087,7 @@ const EXERCISES = [
     "ver",
     "sprint"
   ],
-  "doel": "stabilieren van voet, enkel, knie heup",
+  "doel": "Stabilieren van voet, enkel, knie heup",
   "materiaal": [],
   "variaties": [],
   "coaching": [],
@@ -11095,7 +11096,7 @@ const EXERCISES = [
 },
   {
   "id": "met-pitten-zak-op-hoofd-lopen",
-  "naam": "met pitten zak op hoofd lopen",
+  "naam": "Met pitten zak op hoofd lopen",
   "categorie": "kracht",
   "onderdelen": [
     "algemeen",
@@ -11104,18 +11105,18 @@ const EXERCISES = [
     "ver",
     "sprint"
   ],
-  "doel": "controle houden over core/bovenlichaam + front-side mecanics",
+  "doel": "Controle houden over core/bovenlichaam + front-side mecanics",
   "materiaal": [],
   "variaties": [],
   "coaching": [
-    "armen mee als sprint actions"
+    "Armen mee als sprint actions"
   ],
   "niveau": "Alle niveaus",
   "resources": []
 },
   {
   "id": "stil-deep-hink",
-  "naam": "stil deep hink",
+  "naam": "Stil deep hink",
   "categorie": "kracht",
   "onderdelen": [
     "algemeen",
@@ -11133,7 +11134,7 @@ const EXERCISES = [
 },
   {
   "id": "1-been-schuin-rondjes-draaien-en-andere-hand-schuin-boven-rondjes-draaien",
-  "naam": "1 been schuin rondjes draaien en andere hand schuin boven rondjes draaien.",
+  "naam": "1 Been schuin rondjes draaien en andere hand schuin boven rondjes draaien.",
   "categorie": "kracht",
   "onderdelen": [
     "algemeen",
@@ -11178,7 +11179,7 @@ const EXERCISES = [
     "ver",
     "sprint"
   ],
-  "doel": "dynamische hink stil",
+  "doel": "Dynamische hink stil",
   "materiaal": [],
   "variaties": [],
   "coaching": [],
@@ -11187,7 +11188,7 @@ const EXERCISES = [
 },
   {
   "id": "1-benige-push-up-opspringen-vanaf-1-been-en-stil-staan-op-landing",
-  "naam": "1 benige push-up + opspringen vanaf 1 been en stil staan op landing",
+  "naam": "1 Benige push-up + opspringen vanaf 1 been en stil staan op landing",
   "categorie": "kracht",
   "onderdelen": [
     "algemeen",
@@ -11196,7 +11197,7 @@ const EXERCISES = [
     "ver",
     "sprint"
   ],
-  "doel": "dynamische hink stil en arm kracht",
+  "doel": "Dynamische hink stil en arm kracht",
   "materiaal": [],
   "variaties": [],
   "coaching": [
@@ -11222,7 +11223,7 @@ const EXERCISES = [
     "ver",
     "sprint"
   ],
-  "doel": "stapel pionnen op de lijn zetten telkens nieuwe halen vanuit het midden. Ook hinken, plank walk en zijwaarts plank walk ophalen. Kan ook weg halen en terug leggen",
+  "doel": "Stapel pionnen op de lijn zetten telkens nieuwe halen vanuit het midden. Ook hinken, plank walk en zijwaarts plank walk ophalen. Kan ook weg halen en terug leggen",
   "materiaal": [],
   "variaties": [],
   "coaching": [
@@ -11363,7 +11364,7 @@ const EXERCISES = [
 },
   {
   "id": "8-tjes-lopen",
-  "naam": "8'tjes lopen",
+  "naam": "8'Tjes lopen",
   "categorie": "techniek",
   "onderdelen": [
     "hoog"
@@ -11449,7 +11450,7 @@ const EXERCISES = [
   "onderdelen": [
     "hoog"
   ],
-  "doel": "leren in een bocht te lopen, maar dan gevarieert.",
+  "doel": "Leren in een bocht te lopen, maar dan gevarieert.",
   "materiaal": [],
   "variaties": [],
   "coaching": [],
@@ -11539,7 +11540,7 @@ const EXERCISES = [
   "onderdelen": [
     "hoog"
   ],
-  "doel": "cue",
+  "doel": "Cue",
   "materiaal": [],
   "variaties": [],
   "coaching": [],
@@ -11553,7 +11554,7 @@ const EXERCISES = [
   "onderdelen": [
     "hoog"
   ],
-  "doel": "hangen en gelijk de loopscholing meepakken en dus de loophouding, specifiek voor de bocht",
+  "doel": "Hangen en gelijk de loopscholing meepakken en dus de loophouding, specifiek voor de bocht",
   "materiaal": [],
   "variaties": [],
   "coaching": [
@@ -11607,7 +11608,7 @@ const EXERCISES = [
   "materiaal": [],
   "variaties": [],
   "coaching": [
-    "snel in de afzet stappen.",
+    "Snel in de afzet stappen.",
     "Blijven hangen in de penultemetstep"
   ],
   "niveau": "Alle niveaus",
@@ -11648,7 +11649,7 @@ const EXERCISES = [
 },
   {
   "id": "ta-dam",
-  "naam": "ta-dam",
+  "naam": "Ta-dam",
   "categorie": "techniek",
   "onderdelen": [
     "hoog"
@@ -11657,24 +11658,24 @@ const EXERCISES = [
   "materiaal": [],
   "variaties": [],
   "coaching": [
-    "plaats voeten en snel in de afzet stappen",
-    "kan in bocht"
+    "Plaats voeten en snel in de afzet stappen",
+    "Kan in bocht"
   ],
   "niveau": "Alle niveaus",
   "resources": []
 },
   {
   "id": "korte-3-5-pas-aanloop",
-  "naam": "korte 3/5 pas aanloop",
+  "naam": "Korte 3/5 pas aanloop",
   "categorie": "techniek",
   "onderdelen": [
     "hoog"
   ],
-  "doel": "op lage snelheid de basisc leren",
+  "doel": "Op lage snelheid de basisc leren",
   "materiaal": [],
   "variaties": [],
   "coaching": [
-    "schouders weg van de mat, actieve afzet, knie hoog en van de mat gedraaid.",
+    "Schouders weg van de mat, actieve afzet, knie hoog en van de mat gedraaid.",
     "Kan met armen over elkaar voor meer focus op wat de benen moeten doen."
   ],
   "niveau": "Alle niveaus",
@@ -11687,7 +11688,7 @@ const EXERCISES = [
   "onderdelen": [
     "hoog"
   ],
-  "doel": "cue",
+  "doel": "Cue",
   "materiaal": [],
   "variaties": [],
   "coaching": [],
@@ -11696,16 +11697,16 @@ const EXERCISES = [
 },
   {
   "id": "one-step-take-off",
-  "naam": "one-step take-off",
+  "naam": "One-step take-off",
   "categorie": "techniek",
   "onderdelen": [
     "hoog"
   ],
-  "doel": "leren rechtomhoog afzetten dmv knie inzet",
+  "doel": "Leren rechtomhoog afzetten dmv knie inzet",
   "materiaal": [],
   "variaties": [],
   "coaching": [
-    "flat voet afzet. rechtom borst naar voorn. soft landen door door de knieen te gaan."
+    "Flat voet afzet. rechtom borst naar voorn. soft landen door door de knieen te gaan."
   ],
   "niveau": "Alle niveaus",
   "resources": []
@@ -11717,7 +11718,7 @@ const EXERCISES = [
   "onderdelen": [
     "hoog"
   ],
-  "doel": "cue",
+  "doel": "Cue",
   "materiaal": [],
   "variaties": [],
   "coaching": [],
@@ -11771,7 +11772,7 @@ const EXERCISES = [
     "Platte voeten tijdens lopen & afzet.",
     "Velle knie inzet.",
     "Armen worden ondersteundend meegenomen",
-    "pionnen tussen de hekjes voor aanhouden van paslengte en dus aantal passen en de snelheid wordt gereguleerd, wat afzet omhoog bevorderd"
+    "Pionnen tussen de hekjes voor aanhouden van paslengte en dus aantal passen en de snelheid wordt gereguleerd, wat afzet omhoog bevorderd"
   ],
   "niveau": "Alle niveaus",
   "resources": []
@@ -11808,23 +11809,23 @@ const EXERCISES = [
 },
   {
   "id": "empty-mat-take-off-drill",
-  "naam": "empty mat take-off drill",
+  "naam": "Empty mat take-off drill",
   "categorie": "techniek",
   "onderdelen": [
     "hoog"
   ],
-  "doel": "hoge knie van de mat af draaiende. rechtop afzetten",
+  "doel": "Hoge knie van de mat af draaiende. rechtop afzetten",
   "materiaal": [],
   "variaties": [],
   "coaching": [
-    "hoge knie van de mat af, rect omhoog afzetten"
+    "Hoge knie van de mat af, rect omhoog afzetten"
   ],
   "niveau": "Alle niveaus",
   "resources": []
 },
   {
   "id": "3-stap-sl-horde-jumps",
-  "naam": "3 stap SL horde jumps",
+  "naam": "3 Stap SL horde jumps",
   "categorie": "techniek",
   "onderdelen": [
     "hoog"
@@ -11854,7 +11855,7 @@ const EXERCISES = [
 },
   {
   "id": "basket-raken",
-  "naam": "basket raken",
+  "naam": "Basket raken",
   "categorie": "techniek",
   "onderdelen": [
     "hoog"
@@ -11914,11 +11915,11 @@ const EXERCISES = [
   "onderdelen": [
     "hoog"
   ],
-  "doel": "indraaien van de knie na de afzet in de zweeffase",
+  "doel": "Indraaien van de knie na de afzet in de zweeffase",
   "materiaal": [],
   "variaties": [],
   "coaching": [
-    "behoud genoeg afstand tenopzichte van de mat"
+    "Behoud genoeg afstand tenopzichte van de mat"
   ],
   "niveau": "Alle niveaus",
   "resources": []
@@ -11939,7 +11940,7 @@ const EXERCISES = [
 },
   {
   "id": "schouder-landingen",
-  "naam": "schouder landingen",
+  "naam": "Schouder landingen",
   "categorie": "techniek",
   "onderdelen": [
     "hoog"
@@ -12098,7 +12099,7 @@ const EXERCISES = [
   "onderdelen": [
     "hoog"
   ],
-  "doel": "cue",
+  "doel": "Cue",
   "materiaal": [],
   "variaties": [],
   "coaching": [],
@@ -12112,7 +12113,7 @@ const EXERCISES = [
   "onderdelen": [
     "hoog"
   ],
-  "doel": "cue",
+  "doel": "Cue",
   "materiaal": [],
   "variaties": [],
   "coaching": [],
@@ -12188,7 +12189,7 @@ const EXERCISES = [
   "onderdelen": [
     "ver"
   ],
-  "doel": "accleratie",
+  "doel": "Accleratie",
   "materiaal": [],
   "variaties": [],
   "coaching": [],
@@ -12202,7 +12203,7 @@ const EXERCISES = [
   "onderdelen": [
     "ver"
   ],
-  "doel": "veel low impact, om reactief kunnen afzetten en lopen",
+  "doel": "Veel low impact, om reactief kunnen afzetten en lopen",
   "materiaal": [],
   "variaties": [],
   "coaching": [],
@@ -12216,7 +12217,7 @@ const EXERCISES = [
   "onderdelen": [
     "ver"
   ],
-  "doel": "wat meer onderdeel specifiek & meer op snelheid, dus kortere GCT",
+  "doel": "Wat meer onderdeel specifiek & meer op snelheid, dus kortere GCT",
   "materiaal": [],
   "variaties": [],
   "coaching": [],
@@ -12239,12 +12240,12 @@ const EXERCISES = [
 },
   {
   "id": "7-pas",
-  "naam": "7 pas",
+  "naam": "7 Pas",
   "categorie": "techniek",
   "onderdelen": [
     "ver"
   ],
-  "doel": "korte aanloop, meer denk tijd, minder vermoeiend",
+  "doel": "Korte aanloop, meer denk tijd, minder vermoeiend",
   "materiaal": [],
   "variaties": [],
   "coaching": [
@@ -12255,12 +12256,12 @@ const EXERCISES = [
 },
   {
   "id": "9-tot-11-passen",
-  "naam": "9 tot 11 passen",
+  "naam": "9 Tot 11 passen",
   "categorie": "techniek",
   "onderdelen": [
     "ver"
   ],
-  "doel": "meer snelheid, maar geen eigenaanloop",
+  "doel": "Meer snelheid, maar geen eigenaanloop",
   "materiaal": [],
   "variaties": [],
   "coaching": [],
@@ -12269,12 +12270,12 @@ const EXERCISES = [
 },
   {
   "id": "eigen-aanloop",
-  "naam": "eigen aanloop",
+  "naam": "Eigen aanloop",
   "categorie": "techniek",
   "onderdelen": [
     "ver"
   ],
-  "doel": "aanloop leren aanpassen",
+  "doel": "Aanloop leren aanpassen",
   "materiaal": [],
   "variaties": [],
   "coaching": [],
@@ -12288,7 +12289,7 @@ const EXERCISES = [
   "onderdelen": [
     "ver"
   ],
-  "doel": "fun manier, met je volledige aanloop bezig zijn.",
+  "doel": "Fun manier, met je volledige aanloop bezig zijn.",
   "materiaal": [],
   "variaties": [],
   "coaching": [],
@@ -12302,7 +12303,7 @@ const EXERCISES = [
   "onderdelen": [
     "ver"
   ],
-  "doel": "onderdruk presteren",
+  "doel": "Onderdruk presteren",
   "materiaal": [],
   "variaties": [],
   "coaching": [
@@ -12318,7 +12319,7 @@ const EXERCISES = [
   "onderdelen": [
     "ver"
   ],
-  "doel": "leren dat je ook met je slechte been kan springen op wedstrijden.",
+  "doel": "Leren dat je ook met je slechte been kan springen op wedstrijden.",
   "materiaal": [],
   "variaties": [],
   "coaching": [],
@@ -12327,12 +12328,12 @@ const EXERCISES = [
 },
   {
   "id": "kijk-richitng-pion",
-  "naam": "kijk richitng pion",
+  "naam": "Kijk richitng pion",
   "categorie": "techniek",
   "onderdelen": [
     "ver"
   ],
-  "doel": "kijk richting voor de afzet & op gevoel afzetten",
+  "doel": "Kijk richting voor de afzet & op gevoel afzetten",
   "materiaal": [],
   "variaties": [],
   "coaching": [],
@@ -12341,12 +12342,12 @@ const EXERCISES = [
 },
   {
   "id": "afzet-op-gefixeerde-plek",
-  "naam": "afzet op gefixeerde plek",
+  "naam": "Afzet op gefixeerde plek",
   "categorie": "techniek",
   "onderdelen": [
     "ver"
   ],
-  "doel": "varieeren in de afzet plek, met welke pas lengte spring ik het beste?",
+  "doel": "Varieeren in de afzet plek, met welke pas lengte spring ik het beste?",
   "materiaal": [],
   "variaties": [],
   "coaching": [],
@@ -12360,7 +12361,7 @@ const EXERCISES = [
   "onderdelen": [
     "ver"
   ],
-  "doel": "kort op de afzet balk wegen(GCT is laag)",
+  "doel": "Kort op de afzet balk wegen(GCT is laag)",
   "materiaal": [],
   "variaties": [],
   "coaching": [],
@@ -12383,7 +12384,7 @@ const EXERCISES = [
 },
   {
   "id": "van-lage-verhogen-penultemet-step-maken",
-  "naam": "van lage verhogen, penultemet step maken",
+  "naam": "Van lage verhogen, penultemet step maken",
   "categorie": "techniek",
   "onderdelen": [
     "ver"
@@ -12400,12 +12401,12 @@ const EXERCISES = [
 },
   {
   "id": "hippel-met-actieve-voet-strike",
-  "naam": "hippel met actieve voet strike",
+  "naam": "Hippel met actieve voet strike",
   "categorie": "techniek",
   "onderdelen": [
     "ver"
   ],
-  "doel": "snel de voet plat plaatsen. korte grond contacten",
+  "doel": "Snel de voet plat plaatsen. korte grond contacten",
   "materiaal": [],
   "variaties": [],
   "coaching": [],
@@ -12414,50 +12415,50 @@ const EXERCISES = [
 },
   {
   "id": "repeated-one-step-take-offs-gallop-take-offs",
-  "naam": "repeated one step take-offs / gallop take-offs",
+  "naam": "Repeated one step take-offs / gallop take-offs",
   "categorie": "techniek",
   "onderdelen": [
     "ver"
   ],
-  "doel": "pentulemet step verbeteren. snel in de afzet stappen.\nreactiviteit verbeteren",
+  "doel": "Pentulemet step verbeteren. snel in de afzet stappen.\nreactiviteit verbeteren",
   "materiaal": [],
   "variaties": [],
   "coaching": [
-    "platte voeten bij landing, goede knie swing. arm block. ritme is key.",
-    "gallopjes moet met hekjes en stippen voor het aangeven van ritme"
+    "Platte voeten bij landing, goede knie swing. arm block. ritme is key.",
+    "Gallopjes moet met hekjes en stippen voor het aangeven van ritme"
   ],
   "niveau": "Alle niveaus",
   "resources": []
 },
   {
   "id": "repeated-multi-step-take-offs-3-step-ta-ta-dam-afzet",
-  "naam": "repeated multi step take-offs / 3 step ta-ta-dam afzet",
+  "naam": "Repeated multi step take-offs / 3 step ta-ta-dam afzet",
   "categorie": "techniek",
   "onderdelen": [
     "ver"
   ],
-  "doel": "op meer snelheid afzetten\nBlijf focussen op platte voet en recht afzet been op 20* van lichaam. Lichte lean naar achter van bovenlichaam",
+  "doel": "Op meer snelheid afzetten\nBlijf focussen op platte voet en recht afzet been op 20* van lichaam. Lichte lean naar achter van bovenlichaam",
   "materiaal": [],
   "variaties": [],
   "coaching": [
-    "afzet voor hoogte, snel in de afzet stappen. arm block op oog hoogte",
-    "kan over hekjes als externe focus"
+    "Afzet voor hoogte, snel in de afzet stappen. arm block op oog hoogte",
+    "Kan over hekjes als externe focus"
   ],
   "niveau": "Alle niveaus",
   "resources": []
 },
   {
   "id": "huppel-step-take-off-swing",
-  "naam": "huppel-step- take-off swing",
+  "naam": "Huppel-step- take-off swing",
   "categorie": "techniek",
   "onderdelen": [
     "ver"
   ],
-  "doel": "vanuit de heup, knie swingen. pen. step & afzet verbeteren",
+  "doel": "Vanuit de heup, knie swingen. pen. step & afzet verbeteren",
   "materiaal": [],
   "variaties": [],
   "coaching": [
-    "hip drive vooruit. knie hoog doorswignen.",
+    "Hip drive vooruit. knie hoog doorswignen.",
     "Houd de afzet positie vast(take-off drive vasthouden)",
     "https://www.youtube.com/watch?v=XeV1H7N_SEs"
   ],
@@ -12472,16 +12473,16 @@ const EXERCISES = [
 },
   {
   "id": "huppel-swing-alternating",
-  "naam": "huppel swing alternating",
+  "naam": "Huppel swing alternating",
   "categorie": "techniek",
   "onderdelen": [
     "ver"
   ],
-  "doel": "vanuit de heup, knie swingen. afzet drive vasthouden",
+  "doel": "Vanuit de heup, knie swingen. afzet drive vasthouden",
   "materiaal": [],
   "variaties": [],
   "coaching": [
-    "hip drive vooruit. knie hoog doorswignen.",
+    "Hip drive vooruit. knie hoog doorswignen.",
     "Houd de afzet positie vast(take-off drive vasthouden). platte afzet voet",
     "https://www.youtube.com/watch?v=XeV1H7N_SEs"
   ],
@@ -12496,16 +12497,16 @@ const EXERCISES = [
 },
   {
   "id": "box-drop-into-pen",
-  "naam": "box-drop into pen",
+  "naam": "Box-drop into pen",
   "categorie": "techniek",
   "onderdelen": [
     "ver"
   ],
-  "doel": "pen. step & afzet verbeteren",
+  "doel": "Pen. step & afzet verbeteren",
   "materiaal": [],
   "variaties": [],
   "coaching": [
-    "plat voet, minimale knie bend in penultemet step",
+    "Plat voet, minimale knie bend in penultemet step",
     "https://www.youtube.com/watch?v=XeV1H7N_SEs"
   ],
   "niveau": "Alle niveaus",
@@ -12519,16 +12520,16 @@ const EXERCISES = [
 },
   {
   "id": "mat-drills",
-  "naam": "mat drills",
+  "naam": "Mat drills",
   "categorie": "techniek",
   "onderdelen": [
     "ver"
   ],
-  "doel": "forceren van snel plaatsen af zet pas & snel in de afzet stappen. Essentric overload door van een kleine verhoging af te lopen",
+  "doel": "Forceren van snel plaatsen af zet pas & snel in de afzet stappen. Essentric overload door van een kleine verhoging af te lopen",
   "materiaal": [],
   "variaties": [],
   "coaching": [
-    "blif doorlopen over de maten als of ze er niet zijn.",
+    "Blif doorlopen over de maten als of ze er niet zijn.",
     "Platte voeten in de penultemet & afzet pas.",
     "Pendultemet step kan op voorvoet voor snelle springers."
   ],
@@ -12537,12 +12538,12 @@ const EXERCISES = [
 },
   {
   "id": "hink-hink-stap-sprong",
-  "naam": "hink hink stap sprong",
+  "naam": "Hink hink stap sprong",
   "categorie": "techniek",
   "onderdelen": [
     "ver"
   ],
-  "doel": "van uit hink, snelle 1-2(ta-dam) maken en afzetten",
+  "doel": "Van uit hink, snelle 1-2(ta-dam) maken en afzetten",
   "materiaal": [],
   "variaties": [],
   "coaching": [],
@@ -12551,16 +12552,16 @@ const EXERCISES = [
 },
   {
   "id": "pion-op-pen-pas-plek",
-  "naam": "pion op pen. pas plek",
+  "naam": "Pion op pen. pas plek",
   "categorie": "techniek",
   "onderdelen": [
     "ver"
   ],
-  "doel": "geef focus waar je de pen. moet plaatsen",
+  "doel": "Geef focus waar je de pen. moet plaatsen",
   "materiaal": [],
   "variaties": [],
   "coaching": [
-    "zorg wel voor dat de pion niet te ver staat van de balk, anders wordt de afzet pas te lang"
+    "Zorg wel voor dat de pion niet te ver staat van de balk, anders wordt de afzet pas te lang"
   ],
   "niveau": "Alle niveaus",
   "resources": []
@@ -12581,12 +12582,12 @@ const EXERCISES = [
 },
   {
   "id": "snel-naar-de-grond-willen",
-  "naam": "\"snel naar de grond willen\"",
+  "naam": "\"Snel naar de grond willen\"",
   "categorie": "cues",
   "onderdelen": [
     "ver"
   ],
-  "doel": "snelle afzet pas maken",
+  "doel": "Snelle afzet pas maken",
   "materiaal": [],
   "variaties": [],
   "coaching": [],
@@ -12595,12 +12596,12 @@ const EXERCISES = [
 },
   {
   "id": "trap-een-laag-hekje-om-met-je-afzet-voet",
-  "naam": "\"trap een laag hekje om met je afzet voet\"",
+  "naam": "\"Trap een laag hekje om met je afzet voet\"",
   "categorie": "cues",
   "onderdelen": [
     "ver"
   ],
-  "doel": "laag doorhalen van je afzet voet tijdens de penultemet step",
+  "doel": "Laag doorhalen van je afzet voet tijdens de penultemet step",
   "materiaal": [],
   "variaties": [],
   "coaching": [],
@@ -12609,12 +12610,12 @@ const EXERCISES = [
 },
   {
   "id": "hink-stil-met-sprong",
-  "naam": "hink stil met sprong",
+  "naam": "Hink stil met sprong",
   "categorie": "techniek",
   "onderdelen": [
     "ver"
   ],
-  "doel": "op makkelijke manier penultemet leren. Essentric cap. vergroten, balans",
+  "doel": "Op makkelijke manier penultemet leren. Essentric cap. vergroten, balans",
   "materiaal": [],
   "variaties": [],
   "coaching": [
@@ -12625,48 +12626,48 @@ const EXERCISES = [
 },
   {
   "id": "stap-hink-stil-met-sprong",
-  "naam": "stap hink stil met sprong",
+  "naam": "Stap hink stil met sprong",
   "categorie": "techniek",
   "onderdelen": [
     "ver"
   ],
-  "doel": "op makkelijke manier penultemet leren. Essentric cap. vergroten, balans",
+  "doel": "Op makkelijke manier penultemet leren. Essentric cap. vergroten, balans",
   "materiaal": [],
   "variaties": [],
   "coaching": [
-    "platte voeten en snel grijpende afzet"
+    "Platte voeten en snel grijpende afzet"
   ],
   "niveau": "Alle niveaus",
   "resources": []
 },
   {
   "id": "one-step-blok-step",
-  "naam": "one-step blok step",
+  "naam": "One-step blok step",
   "categorie": "techniek",
   "onderdelen": [
     "ver"
   ],
-  "doel": "op makkelijke manier penultemet leren. Essentric cap. vergroten",
+  "doel": "Op makkelijke manier penultemet leren. Essentric cap. vergroten",
   "materiaal": [],
   "variaties": [],
   "coaching": [
-    "platte voeten en snel grijpende afzet"
+    "Platte voeten en snel grijpende afzet"
   ],
   "niveau": "Alle niveaus",
   "resources": []
 },
   {
   "id": "1-step-in-into-tak-off-huppel",
-  "naam": "1 step-in-into-tak-off huppel.",
+  "naam": "1 Step-in-into-tak-off huppel.",
   "categorie": "techniek",
   "onderdelen": [
     "ver"
   ],
-  "doel": "grond wegduwen in de penultemet step",
+  "doel": "Grond wegduwen in de penultemet step",
   "materiaal": [],
   "variaties": [],
   "coaching": [
-    "platte voet in de penultemet, en de grond weg duwen.",
+    "Platte voet in de penultemet, en de grond weg duwen.",
     "Houd het ta-dam ritme goed vast",
     "https://www.youtube.com/watch?v=XeV1H7N_SEs"
   ],
@@ -12681,16 +12682,16 @@ const EXERCISES = [
 },
   {
   "id": "walking-2-step-pentultemet",
-  "naam": "walking 2 step pentultemet",
+  "naam": "Walking 2 step pentultemet",
   "categorie": "techniek",
   "onderdelen": [
     "ver"
   ],
-  "doel": "makkelijker leren van houding in de pentultemet",
+  "doel": "Makkelijker leren van houding in de pentultemet",
   "materiaal": [],
   "variaties": [],
   "coaching": [
-    "platte voet.",
+    "Platte voet.",
     "Torso recht op. beetje doorzakken in pentultemet . grijpende afzet. snel in de afzet stappen. lean back bij take off",
     "https://youtu.be/P_Z6-v-zRf0?si=qcK7DOthS92W28jm"
   ],
@@ -12710,7 +12711,7 @@ const EXERCISES = [
   "onderdelen": [
     "ver"
   ],
-  "doel": "grote pas van penultemet en verkorte pas van afzet pas.",
+  "doel": "Grote pas van penultemet en verkorte pas van afzet pas.",
   "materiaal": [],
   "variaties": [],
   "coaching": [],
@@ -12724,7 +12725,7 @@ const EXERCISES = [
   "onderdelen": [
     "ver"
   ],
-  "doel": "block, swing en actieve afzet",
+  "doel": "Block, swing en actieve afzet",
   "materiaal": [],
   "variaties": [],
   "coaching": [
@@ -12744,16 +12745,16 @@ const EXERCISES = [
 },
   {
   "id": "uitvals-pas-swing-leg-drive",
-  "naam": "uitvals pas swing leg drive",
+  "naam": "Uitvals pas swing leg drive",
   "categorie": "techniek",
   "onderdelen": [
     "ver"
   ],
-  "doel": "arm block ,swing actie",
+  "doel": "Arm block ,swing actie",
   "materiaal": [],
   "variaties": [],
   "coaching": [
-    "swing vanuit de heup.",
+    "Swing vanuit de heup.",
     "Heup beweegt ook mee naar voren.",
     "Arm blok op oog hoogte"
   ],
@@ -12776,16 +12777,16 @@ const EXERCISES = [
 },
   {
   "id": "step-and-takeoff-for-ditance",
-  "naam": "step and takeoff for ditance",
+  "naam": "Step and takeoff for ditance",
   "categorie": "techniek",
   "onderdelen": [
     "ver"
   ],
-  "doel": "actieve voetplaatsing in de afzet. & Zwaaikniee naar voor brengen",
+  "doel": "Actieve voetplaatsing in de afzet. & Zwaaikniee naar voor brengen",
   "materiaal": [],
   "variaties": [],
   "coaching": [
-    "rechtop met bovenlichaam.",
+    "Rechtop met bovenlichaam.",
     "Freeleg goed doorzwaaien.",
     "Arm blockt op oog hoogte"
   ],
@@ -12794,16 +12795,16 @@ const EXERCISES = [
 },
   {
   "id": "afzet-voor-hekje-circiuit",
-  "naam": "afzet voor hekje circiuit",
+  "naam": "Afzet voor hekje circiuit",
   "categorie": "techniek",
   "onderdelen": [
     "ver"
   ],
-  "doel": "conditioneel springen/afzetten met focus op knie inzet",
+  "doel": "Conditioneel springen/afzetten met focus op knie inzet",
   "materiaal": [],
   "variaties": [],
   "coaching": [
-    "knie inzet naar voor en arm block op oog hoogte"
+    "Knie inzet naar voor en arm block op oog hoogte"
   ],
   "niveau": "Alle niveaus",
   "resources": []
@@ -12815,7 +12816,7 @@ const EXERCISES = [
   "onderdelen": [
     "ver"
   ],
-  "doel": "knie inzet fixeren en spronghoogte vergroten",
+  "doel": "Knie inzet fixeren en spronghoogte vergroten",
   "materiaal": [],
   "variaties": [],
   "coaching": [
@@ -12854,7 +12855,7 @@ const EXERCISES = [
 },
   {
   "id": "stok-raken-bij-afzet",
-  "naam": "stok raken bij afzet",
+  "naam": "Stok raken bij afzet",
   "categorie": "techniek",
   "onderdelen": [
     "ver"
@@ -12863,7 +12864,7 @@ const EXERCISES = [
   "materiaal": [],
   "variaties": [],
   "coaching": [
-    "wel blijven afzetten, zo min mogelijk doorlopen"
+    "Wel blijven afzetten, zo min mogelijk doorlopen"
   ],
   "niveau": "Alle niveaus",
   "resources": []
@@ -12879,14 +12880,14 @@ const EXERCISES = [
   "materiaal": [],
   "variaties": [],
   "coaching": [
-    "houd het bovenlichaam ook groot & rechtop"
+    "Houd het bovenlichaam ook groot & rechtop"
   ],
   "niveau": "Alle niveaus",
   "resources": []
 },
   {
   "id": "chair-jump-drill-w-bar-overhead",
-  "naam": "chair jump drill /w bar overhead",
+  "naam": "Chair jump drill /w bar overhead",
   "categorie": "techniek",
   "onderdelen": [
     "ver"
@@ -12895,51 +12896,51 @@ const EXERCISES = [
   "materiaal": [],
   "variaties": [],
   "coaching": [
-    "houd het bovenlichaam ook groot & rechtop, stok langs je oren houden"
+    "Houd het bovenlichaam ook groot & rechtop, stok langs je oren houden"
   ],
   "niveau": "Alle niveaus",
   "resources": []
 },
   {
   "id": "loop-w-stok",
-  "naam": "loop \\w stok",
+  "naam": "Loop \\w stok",
   "categorie": "techniek",
   "onderdelen": [
     "ver"
   ],
-  "doel": "rechtop aanlopen",
+  "doel": "Rechtop aanlopen",
   "materiaal": [],
   "variaties": [],
   "coaching": [
-    "stok boven, en langmaken tijdens het lopen"
+    "Stok boven, en langmaken tijdens het lopen"
   ],
   "niveau": "Alle niveaus",
   "resources": []
 },
   {
   "id": "aanloop-met-hekjes",
-  "naam": "aanloop met hekjes",
+  "naam": "Aanloop met hekjes",
   "categorie": "techniek",
   "onderdelen": [
     "ver"
   ],
-  "doel": "op frequentie en met hoge knieen aanlopen. Ritme",
+  "doel": "Op frequentie en met hoge knieen aanlopen. Ritme",
   "materiaal": [],
   "variaties": [],
   "coaching": [
-    "freq blijft hoog, acteive voetplaatsing en met een liche lean naar voren aan lopen."
+    "Freq blijft hoog, acteive voetplaatsing en met een liche lean naar voren aan lopen."
   ],
   "niveau": "Alle niveaus",
   "resources": []
 },
   {
   "id": "de-vloer-lava",
-  "naam": "\"de vloer lava\"",
+  "naam": "\"De vloer lava\"",
   "categorie": "cues",
   "onderdelen": [
     "ver"
   ],
-  "doel": "korte GCT tijdens de aanloop",
+  "doel": "Korte GCT tijdens de aanloop",
   "materiaal": [],
   "variaties": [],
   "coaching": [],
@@ -12948,16 +12949,16 @@ const EXERCISES = [
 },
   {
   "id": "kniehef-into-afzet",
-  "naam": "kniehef into afzet",
+  "naam": "Kniehef into afzet",
   "categorie": "techniek",
   "onderdelen": [
     "ver"
   ],
-  "doel": "ritmisch aanlopen, coordinatie voor afzet",
+  "doel": "Ritmisch aanlopen, coordinatie voor afzet",
   "materiaal": [],
   "variaties": [],
   "coaching": [
-    "platte afzet voet onder de COM, velle knie inzet naar voor, evt focus op arm"
+    "Platte afzet voet onder de COM, velle knie inzet naar voor, evt focus op arm"
   ],
   "niveau": "Alle niveaus",
   "resources": []
@@ -12969,7 +12970,7 @@ const EXERCISES = [
   "onderdelen": [
     "ver"
   ],
-  "doel": "aanloop consistency aanleren",
+  "doel": "Aanloop consistency aanleren",
   "materiaal": [],
   "variaties": [],
   "coaching": [
@@ -12985,23 +12986,23 @@ const EXERCISES = [
   "onderdelen": [
     "ver"
   ],
-  "doel": "arm action van hitch-kick leren",
+  "doel": "Arm action van hitch-kick leren",
   "materiaal": [],
   "variaties": [],
   "coaching": [
-    "arm en been tegelijkertijd omlaag'"
+    "Arm en been tegelijkertijd omlaag'"
   ],
   "niveau": "Alle niveaus",
   "resources": []
 },
   {
   "id": "hang-jump-op-mat",
-  "naam": "hang jump op mat",
+  "naam": "Hang jump op mat",
   "categorie": "techniek",
   "onderdelen": [
     "ver"
   ],
-  "doel": "hang zweeffase leren",
+  "doel": "Hang zweeffase leren",
   "materiaal": [],
   "variaties": [],
   "coaching": [],
@@ -13010,12 +13011,12 @@ const EXERCISES = [
 },
   {
   "id": "landing-vanuit-de-ringen",
-  "naam": "landing vanuit de ringen",
+  "naam": "Landing vanuit de ringen",
   "categorie": "techniek",
   "onderdelen": [
     "ver"
   ],
-  "doel": "in de ringen hangen en knieën in trekken. evt met zwaai en landen op de mat.",
+  "doel": "In de ringen hangen en knieën in trekken. evt met zwaai en landen op de mat.",
   "materiaal": [],
   "variaties": [],
   "coaching": [],
@@ -13024,7 +13025,7 @@ const EXERCISES = [
 },
   {
   "id": "kijk-waar-je-heen-wil",
-  "naam": "\"kijk waar je heen wil\"",
+  "naam": "\"Kijk waar je heen wil\"",
   "categorie": "cues",
   "onderdelen": [
     "ver"
@@ -13038,7 +13039,7 @@ const EXERCISES = [
 },
   {
   "id": "kijk-naar-de-lantarenpaal",
-  "naam": "\"kijk naar de lantarenpaal",
+  "naam": "\"Kijk naar de lantarenpaal",
   "categorie": "cues",
   "onderdelen": [
     "ver"
@@ -13052,7 +13053,7 @@ const EXERCISES = [
 },
   {
   "id": "maak-je-klein-bolletje-van-je-zelf",
-  "naam": "\"maak je klein bolletje van je zelf\"",
+  "naam": "\"Maak je klein bolletje van je zelf\"",
   "categorie": "cues",
   "onderdelen": [
     "ver"
@@ -13066,7 +13067,7 @@ const EXERCISES = [
 },
   {
   "id": "bange-schild-pad-met-z-n-poten-binnen-in",
-  "naam": "\"bange schild pad met z'n poten binnen in\"",
+  "naam": "\"Bange schild pad met z'n poten binnen in\"",
   "categorie": "cues",
   "onderdelen": [
     "ver"
@@ -13080,12 +13081,12 @@ const EXERCISES = [
 },
   {
   "id": "sprint-w-springtouw",
-  "naam": "sprint \\w springtouw",
+  "naam": "Sprint \\w springtouw",
   "categorie": "techniek",
   "onderdelen": [
     "ver"
   ],
-  "doel": "knieen intrekken en voeten onder je houden",
+  "doel": "Knieen intrekken en voeten onder je houden",
   "materiaal": [],
   "variaties": [],
   "coaching": [],
@@ -13094,7 +13095,7 @@ const EXERCISES = [
 },
   {
   "id": "met-stok-springen",
-  "naam": "met stok springen",
+  "naam": "Met stok springen",
   "categorie": "techniek",
   "onderdelen": [
     "ver"
@@ -13103,14 +13104,14 @@ const EXERCISES = [
   "materiaal": [],
   "variaties": [],
   "coaching": [
-    "zorg er wel voor dacht lichaam en stok in een rechtlijn verticaal zijn"
+    "Zorg er wel voor dacht lichaam en stok in een rechtlijn verticaal zijn"
   ],
   "niveau": "Alle niveaus",
   "resources": []
 },
   {
   "id": "bal-vangen",
-  "naam": "bal vangen",
+  "naam": "Bal vangen",
   "categorie": "techniek",
   "onderdelen": [
     "ver"
@@ -13129,24 +13130,24 @@ const EXERCISES = [
   "onderdelen": [
     "ver"
   ],
-  "doel": "knieen intrekken en voeten onder je houden",
+  "doel": "Knieen intrekken en voeten onder je houden",
   "materiaal": [],
   "variaties": [],
   "coaching": [
     "Daadwerkelijk knieen intrekken en onder je houden",
-    "afzet eventueel vanaf blok"
+    "Afzet eventueel vanaf blok"
   ],
   "niveau": "Alle niveaus",
   "resources": []
 },
   {
   "id": "standsprong-landing",
-  "naam": "standsprong+landing",
+  "naam": "Standsprong+landing",
   "categorie": "techniek",
   "onderdelen": [
     "ver"
   ],
-  "doel": "explosiviteit + landing",
+  "doel": "Explosiviteit + landing",
   "materiaal": [],
   "variaties": [],
   "coaching": [],
@@ -13155,28 +13156,28 @@ const EXERCISES = [
 },
   {
   "id": "3-pas-landen-met-voet-voor",
-  "naam": "3 pas landen met voet voor",
+  "naam": "3 Pas landen met voet voor",
   "categorie": "techniek",
   "onderdelen": [
     "ver"
   ],
-  "doel": "leren de benen vooruit te schoppen",
+  "doel": "Leren de benen vooruit te schoppen",
   "materiaal": [],
   "variaties": [],
   "coaching": [
-    "behoud goede afzet en borst naar voor."
+    "Behoud goede afzet en borst naar voor."
   ],
   "niveau": "Alle niveaus",
   "resources": []
 },
   {
   "id": "van-blok-springen",
-  "naam": "van blok springen",
+  "naam": "Van blok springen",
   "categorie": "techniek",
   "onderdelen": [
     "ver"
   ],
-  "doel": "geeft meer tijd om over landing of zweeffase na te denken",
+  "doel": "Geeft meer tijd om over landing of zweeffase na te denken",
   "materiaal": [],
   "variaties": [],
   "coaching": [],
@@ -13185,12 +13186,12 @@ const EXERCISES = [
 },
   {
   "id": "hoogspringmat-landing",
-  "naam": "hoogspringmat landing",
+  "naam": "Hoogspringmat landing",
   "categorie": "techniek",
   "onderdelen": [
     "ver"
   ],
-  "doel": "explosiviteit + benen gestrekt naar voren brengen",
+  "doel": "Explosiviteit + benen gestrekt naar voren brengen",
   "materiaal": [],
   "variaties": [],
   "coaching": [],
@@ -13199,28 +13200,28 @@ const EXERCISES = [
 },
   {
   "id": "verhoging-into-landing",
-  "naam": "verhoging into landing",
+  "naam": "Verhoging into landing",
   "categorie": "techniek",
   "onderdelen": [
     "ver"
   ],
-  "doel": "landing oefen, zonder sprong impact",
+  "doel": "Landing oefen, zonder sprong impact",
   "materiaal": [],
   "variaties": [],
   "coaching": [
-    "dicht bij je voeten je billen brengen"
+    "Dicht bij je voeten je billen brengen"
   ],
   "niveau": "Alle niveaus",
   "resources": []
 },
   {
   "id": "laat-je-zolen-zien-aan-degene-achter-de-bak",
-  "naam": "\"laat je zolen zien aan degene achter de bak\"",
+  "naam": "\"Laat je zolen zien aan degene achter de bak\"",
   "categorie": "cues",
   "onderdelen": [
     "ver"
   ],
-  "doel": "\"laat je zolen zien aan degene achter de bak\"",
+  "doel": "\"Laat je zolen zien aan degene achter de bak\"",
   "materiaal": [],
   "variaties": [],
   "coaching": [],
@@ -13229,39 +13230,39 @@ const EXERCISES = [
 },
   {
   "id": "doel-springen",
-  "naam": "doel springen",
+  "naam": "Doel springen",
   "categorie": "techniek",
   "onderdelen": [
     "ver"
   ],
-  "doel": "landing zoveel mogelijk voor je",
+  "doel": "Landing zoveel mogelijk voor je",
   "materiaal": [],
   "variaties": [],
   "coaching": [
-    "maak voor ieder niveau een baan"
+    "Maak voor ieder niveau een baan"
   ],
   "niveau": "Alle niveaus",
   "resources": []
 },
   {
   "id": "heuvel-landing",
-  "naam": "heuvel landing",
+  "naam": "Heuvel landing",
   "categorie": "techniek",
   "onderdelen": [
     "ver"
   ],
-  "doel": "voeten naar voor bij de landing",
+  "doel": "Voeten naar voor bij de landing",
   "materiaal": [],
   "variaties": [],
   "coaching": [
-    "intrekken van billen naar de voeten"
+    "Intrekken van billen naar de voeten"
   ],
   "niveau": "Alle niveaus",
   "resources": []
 },
   {
   "id": "ritme-afzet",
-  "naam": "ritme afzet",
+  "naam": "Ritme afzet",
   "categorie": "techniek",
   "onderdelen": [
     "ver"
@@ -13280,7 +13281,7 @@ const EXERCISES = [
   "onderdelen": [
     "ver"
   ],
-  "doel": "kan ook met meerdere hekjes achter elkaar, kniehef er tussen en bij een grotere afstand afzetten",
+  "doel": "Kan ook met meerdere hekjes achter elkaar, kniehef er tussen en bij een grotere afstand afzetten",
   "materiaal": [],
   "variaties": [],
   "coaching": [
@@ -13302,7 +13303,7 @@ const EXERCISES = [
   "onderdelen": [
     "horden"
   ],
-  "doel": "aanvallen met de knie als eerst",
+  "doel": "Aanvallen met de knie als eerst",
   "materiaal": [],
   "variaties": [],
   "coaching": [],
@@ -13316,7 +13317,7 @@ const EXERCISES = [
   "onderdelen": [
     "horden"
   ],
-  "doel": "aanvallen met de knie als eerst",
+  "doel": "Aanvallen met de knie als eerst",
   "materiaal": [],
   "variaties": [],
   "coaching": [],
@@ -13330,7 +13331,7 @@ const EXERCISES = [
   "onderdelen": [
     "horden"
   ],
-  "doel": "aanvallen met de knie als eerst",
+  "doel": "Aanvallen met de knie als eerst",
   "materiaal": [],
   "variaties": [],
   "coaching": [],
@@ -13344,7 +13345,7 @@ const EXERCISES = [
   "onderdelen": [
     "horden"
   ],
-  "doel": "actief weglopen na de horde",
+  "doel": "Actief weglopen na de horde",
   "materiaal": [],
   "variaties": [],
   "coaching": [],
@@ -13353,12 +13354,12 @@ const EXERCISES = [
 },
   {
   "id": "bijtrek-arm-houd-je-in-je-broekzak",
-  "naam": "\"bijtrek arm houd je in je broekzak",
+  "naam": "\"Bijtrek arm houd je in je broekzak",
   "categorie": "cues",
   "onderdelen": [
     "horden"
   ],
-  "doel": "trai leg arm in 90 graden bij je houden",
+  "doel": "Trai leg arm in 90 graden bij je houden",
   "materiaal": [],
   "variaties": [],
   "coaching": [],
@@ -13367,12 +13368,12 @@ const EXERCISES = [
 },
   {
   "id": "pak-de-deurklink-en-trek-hem-dan-dicht",
-  "naam": "\"pak de deurklink en trek hem dan dicht\"",
+  "naam": "\"Pak de deurklink en trek hem dan dicht\"",
   "categorie": "cues",
   "onderdelen": [
     "horden"
   ],
-  "doel": "aanvals arm uitstrekken en terug trekken",
+  "doel": "Aanvals arm uitstrekken en terug trekken",
   "materiaal": [],
   "variaties": [],
   "coaching": [],
@@ -13395,7 +13396,7 @@ const EXERCISES = [
 },
   {
   "id": "laatste-pas-tik-kort-en-snel",
-  "naam": "“laatste pas: tik!” / “kort en snel”",
+  "naam": "“Laatste pas: tik!” / “kort en snel”",
   "categorie": "cues",
   "onderdelen": [
     "horden"
@@ -13465,7 +13466,7 @@ const EXERCISES = [
 },
   {
   "id": "kijk-naar-je-horloge",
-  "naam": "“kijk naar je horloge”",
+  "naam": "“Kijk naar je horloge”",
   "categorie": "cues",
   "onderdelen": [
     "horden"
@@ -13479,12 +13480,12 @@ const EXERCISES = [
 },
   {
   "id": "tennisbal-in-hand",
-  "naam": "tennisbal in hand",
+  "naam": "Tennisbal in hand",
   "categorie": "techniek",
   "onderdelen": [
     "horden"
   ],
-  "doel": "handen bij je houden.",
+  "doel": "Handen bij je houden.",
   "materiaal": [],
   "variaties": [],
   "coaching": [
@@ -13495,16 +13496,16 @@ const EXERCISES = [
 },
   {
   "id": "walking-bijtrek-been-afzet",
-  "naam": "walking bijtrek been afzet",
+  "naam": "Walking bijtrek been afzet",
   "categorie": "techniek",
   "onderdelen": [
     "horden"
   ],
-  "doel": "actieve afzet & lean in horde",
+  "doel": "Actieve afzet & lean in horde",
   "materiaal": [],
   "variaties": [],
   "coaching": [
-    "actieve afzet in horizontale richting.",
+    "Actieve afzet in horizontale richting.",
     "Lean in horde, heupen bewegen over de horde. aanvals arm leid & trail leg in broekzak. negeer bijtrek- been op zij houding, wel dichtbij houden"
   ],
   "niveau": "Alle niveaus",
@@ -13512,12 +13513,12 @@ const EXERCISES = [
 },
   {
   "id": "walking-cut-step",
-  "naam": "walking cut step",
+  "naam": "Walking cut step",
   "categorie": "cues",
   "onderdelen": [
     "horden"
   ],
-  "doel": "wandelend over de kuiten, laatste pas = over de enkels&push in de horde",
+  "doel": "Wandelend over de kuiten, laatste pas = over de enkels&push in de horde",
   "materiaal": [],
   "variaties": [],
   "coaching": [
@@ -13553,7 +13554,7 @@ const EXERCISES = [
   "onderdelen": [
     "horden"
   ],
-  "doel": "laag over de horde",
+  "doel": "Laag over de horde",
   "materiaal": [],
   "variaties": [],
   "coaching": [],
@@ -13567,7 +13568,7 @@ const EXERCISES = [
   "onderdelen": [
     "horden"
   ],
-  "doel": "laag over de horde met bijtrek been ook vlak",
+  "doel": "Laag over de horde met bijtrek been ook vlak",
   "materiaal": [],
   "variaties": [],
   "coaching": [],
@@ -13581,7 +13582,7 @@ const EXERCISES = [
   "onderdelen": [
     "horden"
   ],
-  "doel": "vroeg landen met externe foucs",
+  "doel": "Vroeg landen met externe foucs",
   "materiaal": [],
   "variaties": [],
   "coaching": [],
@@ -13590,28 +13591,28 @@ const EXERCISES = [
 },
   {
   "id": "stip-hekje-afzet",
-  "naam": "stip/hekje afzet",
+  "naam": "Stip/hekje afzet",
   "categorie": "techniek",
   "onderdelen": [
     "horden"
   ],
-  "doel": "afzet fixeren en het hoogte punt voor de horde krijgen",
+  "doel": "Afzet fixeren en het hoogte punt voor de horde krijgen",
   "materiaal": [],
   "variaties": [],
   "coaching": [
-    "5-6 ft voor horde"
+    "5-6 Ft voor horde"
   ],
   "niveau": "Alle niveaus",
   "resources": []
 },
   {
   "id": "hekjes-w-afzet",
-  "naam": "hekjes \\w afzet",
+  "naam": "Hekjes \\w afzet",
   "categorie": "techniek",
   "onderdelen": [
     "horden"
   ],
-  "doel": "tussen pion ver afzetten voor hekje. focus op actieve knie.",
+  "doel": "Tussen pion ver afzetten voor hekje. focus op actieve knie.",
   "materiaal": [],
   "variaties": [],
   "coaching": [
@@ -13628,60 +13629,60 @@ const EXERCISES = [
 },
   {
   "id": "hekjes-op-wedstrijd-afstand",
-  "naam": "hekjes op wedstrijd afstand",
+  "naam": "Hekjes op wedstrijd afstand",
   "categorie": "techniek",
   "onderdelen": [
     "horden"
   ],
-  "doel": "sprinten tussen hordes, snelheid behoud",
+  "doel": "Sprinten tussen hordes, snelheid behoud",
   "materiaal": [],
   "variaties": [],
   "coaching": [
-    "sprinten tussen de hordes, snelheid behoud. kort over de horde, snel landen"
+    "Sprinten tussen de hordes, snelheid behoud. kort over de horde, snel landen"
   ],
   "niveau": "Alle niveaus",
   "resources": []
 },
   {
   "id": "3-3-5-3-3-step",
-  "naam": "3-3-5-3-3 step",
+  "naam": "3-3-5-3-3 Step",
   "categorie": "techniek",
   "onderdelen": [
     "horden"
   ],
-  "doel": "op hoge snelheid horde passeren",
+  "doel": "Op hoge snelheid horde passeren",
   "materiaal": [],
   "variaties": [],
   "coaching": [
-    "door blijven sprinten tussen de hordes"
+    "Door blijven sprinten tussen de hordes"
   ],
   "niveau": "Alle niveaus",
   "resources": []
 },
   {
   "id": "1-step-to-extend",
-  "naam": "1 step to extend",
+  "naam": "1 Step to extend",
   "categorie": "techniek",
   "onderdelen": [
     "horden"
   ],
-  "doel": "snel naar de grond over brengen in drie pas. ritme aanpassen, coördinatie",
+  "doel": "Snel naar de grond over brengen in drie pas. ritme aanpassen, coördinatie",
   "materiaal": [],
   "variaties": [],
   "coaching": [
-    "snel naar de grond over hekjes, dit overbrengen op de driepas"
+    "Snel naar de grond over hekjes, dit overbrengen op de driepas"
   ],
   "niveau": "Alle niveaus",
   "resources": []
 },
   {
   "id": "verkorte-3-pas",
-  "naam": "verkorte 3 pas",
+  "naam": "Verkorte 3 pas",
   "categorie": "techniek",
   "onderdelen": [
     "horden"
   ],
-  "doel": "op lage snelheid werken aan techniek",
+  "doel": "Op lage snelheid werken aan techniek",
   "materiaal": [],
   "variaties": [],
   "coaching": [],
@@ -13690,16 +13691,16 @@ const EXERCISES = [
 },
   {
   "id": "1-pas",
-  "naam": "1 pas",
+  "naam": "1 Pas",
   "categorie": "techniek",
   "onderdelen": [
     "horden"
   ],
-  "doel": "knie inzet , actieve afzet.",
+  "doel": "Knie inzet , actieve afzet.",
   "materiaal": [],
   "variaties": [],
   "coaching": [
-    "1 pas, is voor fixatie van knie inzet, kort aan de grond"
+    "1 Pas, is voor fixatie van knie inzet, kort aan de grond"
   ],
   "niveau": "Alle niveaus",
   "resources": []
@@ -13711,11 +13712,11 @@ const EXERCISES = [
   "onderdelen": [
     "horden"
   ],
-  "doel": "horde start verbeteren",
+  "doel": "Horde start verbeteren",
   "materiaal": [],
   "variaties": [],
   "coaching": [
-    "hard doorlopen en blijven versnellen.",
+    "Hard doorlopen en blijven versnellen.",
     "Houd de passen onder de COM, zo min mogelijk reachen"
   ],
   "niveau": "Alle niveaus",
@@ -13728,7 +13729,7 @@ const EXERCISES = [
   "onderdelen": [
     "horden"
   ],
-  "doel": "durven de eerste horde aan te vallen",
+  "doel": "Durven de eerste horde aan te vallen",
   "materiaal": [],
   "variaties": [],
   "coaching": [],
@@ -13737,12 +13738,12 @@ const EXERCISES = [
 },
   {
   "id": "progressive-3-pas",
-  "naam": "progressive 3 pas",
+  "naam": "Progressive 3 pas",
   "categorie": "techniek",
   "onderdelen": [
     "horden"
   ],
-  "doel": "steeds meer wennen aan langere meer wedstrijd gerichte tussen afstanden",
+  "doel": "Steeds meer wennen aan langere meer wedstrijd gerichte tussen afstanden",
   "materiaal": [],
   "variaties": [],
   "coaching": [],
@@ -13751,32 +13752,32 @@ const EXERCISES = [
 },
   {
   "id": "heen-en-weer",
-  "naam": "heen en weer",
+  "naam": "Heen en weer",
   "categorie": "techniek",
   "onderdelen": [
     "horden"
   ],
-  "doel": "ritme en uithoudingsvermogen verbeteren. Goed voor in de winter.",
+  "doel": "Ritme en uithoudingsvermogen verbeteren. Goed voor in de winter.",
   "materiaal": [],
   "variaties": [],
   "coaching": [
-    "loop op ritme en focus op techniek."
+    "Loop op ritme en focus op techniek."
   ],
   "niveau": "Alle niveaus",
   "resources": []
 },
   {
   "id": "bijna-wedstrijd-afstand",
-  "naam": "bijna wedstrijd afstand",
+  "naam": "Bijna wedstrijd afstand",
   "categorie": "techniek",
   "onderdelen": [
     "horden"
   ],
-  "doel": "op veel snelheid lopen voor wedstrijd speciale stimulans",
+  "doel": "Op veel snelheid lopen voor wedstrijd speciale stimulans",
   "materiaal": [],
   "variaties": [],
   "coaching": [
-    "houd de snelheid hoog en weinig loopjes, kwaliteit blijft hoog."
+    "Houd de snelheid hoog en weinig loopjes, kwaliteit blijft hoog."
   ],
   "niveau": "Alle niveaus",
   "resources": []
@@ -13788,27 +13789,27 @@ const EXERCISES = [
   "onderdelen": [
     "horden"
   ],
-  "doel": "actieve afzet vanaf de voorvoet forceren",
+  "doel": "Actieve afzet vanaf de voorvoet forceren",
   "materiaal": [],
   "variaties": [],
   "coaching": [
-    "korte afzet pas, lean in de horde"
+    "Korte afzet pas, lean in de horde"
   ],
   "niveau": "Alle niveaus",
   "resources": []
 },
   {
   "id": "quick-three-step-drill",
-  "naam": "quick three step drill",
+  "naam": "Quick three step drill",
   "categorie": "techniek",
   "onderdelen": [
     "horden"
   ],
-  "doel": "leren drie passen op hoge frequentie",
+  "doel": "Leren drie passen op hoge frequentie",
   "materiaal": [],
   "variaties": [],
   "coaching": [
-    "houd ritme hoog. snelle bewegingen op de voorvoet. blijf wel rechtop lopen, in de zin van geen bolle rug."
+    "Houd ritme hoog. snelle bewegingen op de voorvoet. blijf wel rechtop lopen, in de zin van geen bolle rug."
   ],
   "niveau": "Alle niveaus",
   "resources": []
@@ -13834,7 +13835,7 @@ const EXERCISES = [
   "onderdelen": [
     "horden"
   ],
-  "doel": "aanpassings vermogen voor de 400m horde ontwikkelen",
+  "doel": "Aanpassings vermogen voor de 400m horde ontwikkelen",
   "materiaal": [],
   "variaties": [],
   "coaching": [],
@@ -13862,7 +13863,7 @@ const EXERCISES = [
   "onderdelen": [
     "kogel"
   ],
-  "doel": "explosiviteit in de benen voor achterwaartste beweging & uitstrekken",
+  "doel": "Explosiviteit in de benen voor achterwaartste beweging & uitstrekken",
   "materiaal": [],
   "variaties": [],
   "coaching": [],
@@ -13899,48 +13900,48 @@ const EXERCISES = [
 },
   {
   "id": "standworp-reach",
-  "naam": "standworp reach",
+  "naam": "Standworp reach",
   "categorie": "techniek",
   "onderdelen": [
     "kogel"
   ],
-  "doel": "timing van plaatsen en indraaien",
+  "doel": "Timing van plaatsen en indraaien",
   "materiaal": [],
   "variaties": [],
   "coaching": [
-    "bij plaating de heupen naar voren brengen, kogel pas naar voor als voet is geplaatst"
+    "Bij plaating de heupen naar voren brengen, kogel pas naar voor als voet is geplaatst"
   ],
   "niveau": "Alle niveaus",
   "resources": []
 },
   {
   "id": "standworp-walk",
-  "naam": "standworp walk",
+  "naam": "Standworp walk",
   "categorie": "techniek",
   "onderdelen": [
     "kogel"
   ],
-  "doel": "timing van plaatsen en indraaien",
+  "doel": "Timing van plaatsen en indraaien",
   "materiaal": [],
   "variaties": [],
   "coaching": [
-    "lichaamsgewicht verplaatsen van achterste naar voorste been"
+    "Lichaamsgewicht verplaatsen van achterste naar voorste been"
   ],
   "niveau": "Alle niveaus",
   "resources": []
 },
   {
   "id": "straigt-standing-standworp",
-  "naam": "straigt standing standworp",
+  "naam": "Straigt standing standworp",
   "categorie": "techniek",
   "onderdelen": [
     "kogel"
   ],
-  "doel": "pure focus op hoge elleboog",
+  "doel": "Pure focus op hoge elleboog",
   "materiaal": [],
   "variaties": [],
   "coaching": [
-    "vingers in de nek houden.",
+    "Vingers in de nek houden.",
     "Hoog open blokkeren.",
     "Elleboog hoog houden"
   ],
@@ -13949,16 +13950,16 @@ const EXERCISES = [
 },
   {
   "id": "op-de-knieen",
-  "naam": "op de knieen",
+  "naam": "Op de knieen",
   "categorie": "techniek",
   "onderdelen": [
     "kogel"
   ],
-  "doel": "pure focus op hoge elleboog",
+  "doel": "Pure focus op hoge elleboog",
   "materiaal": [],
   "variaties": [],
   "coaching": [
-    "vingers in de nek houden.",
+    "Vingers in de nek houden.",
     "Hoog open blokkeren.",
     "Elleboog hoog houden"
   ],
@@ -13972,11 +13973,11 @@ const EXERCISES = [
   "onderdelen": [
     "kogel"
   ],
-  "doel": "pure focus op hoge elleboog",
+  "doel": "Pure focus op hoge elleboog",
   "materiaal": [],
   "variaties": [],
   "coaching": [
-    "vingers in de nek houden.",
+    "Vingers in de nek houden.",
     "Hoog open blokkeren.",
     "Elleboog hoog houden"
   ],
@@ -13985,12 +13986,12 @@ const EXERCISES = [
 },
   {
   "id": "horde-leun-standworp",
-  "naam": "horde leun standworp",
+  "naam": "Horde leun standworp",
   "categorie": "techniek",
   "onderdelen": [
     "kogel"
   ],
-  "doel": "stoten met focus op het bovenlichaam",
+  "doel": "Stoten met focus op het bovenlichaam",
   "materiaal": [],
   "variaties": [],
   "coaching": [],
@@ -13999,12 +14000,12 @@ const EXERCISES = [
 },
   {
   "id": "houd-je-vingers-in-je-nek",
-  "naam": "\"houd je vingers in je nek\"",
+  "naam": "\"Houd je vingers in je nek\"",
   "categorie": "cues",
   "onderdelen": [
     "kogel"
   ],
-  "doel": "hoge ellboog, vingers blijven naar binnen wijzen",
+  "doel": "Hoge ellboog, vingers blijven naar binnen wijzen",
   "materiaal": [],
   "variaties": [],
   "coaching": [],
@@ -14013,7 +14014,7 @@ const EXERCISES = [
 },
   {
   "id": "hoog-gordijntje-open",
-  "naam": "\"hoog gordijntje open\"",
+  "naam": "\"Hoog gordijntje open\"",
   "categorie": "cues",
   "onderdelen": [
     "kogel"
@@ -14027,76 +14028,76 @@ const EXERCISES = [
 },
   {
   "id": "stok-in-nek",
-  "naam": "stok in nek",
+  "naam": "Stok in nek",
   "categorie": "techniek",
   "onderdelen": [
     "kogel"
   ],
-  "doel": "uitstrekken bij afstoot",
+  "doel": "Uitstrekken bij afstoot",
   "materiaal": [],
   "variaties": [],
   "coaching": [
-    "schouders en bovenlichaam recht boven voorste voet"
+    "Schouders en bovenlichaam recht boven voorste voet"
   ],
   "niveau": "Alle niveaus",
   "resources": []
 },
   {
   "id": "medbal-stoot-op-achterste-voet",
-  "naam": "medbal stoot op achterste voet",
+  "naam": "Medbal stoot op achterste voet",
   "categorie": "techniek",
   "onderdelen": [
     "kogel"
   ],
-  "doel": "exploviteit benen/armen & achterste been uitstrekken",
+  "doel": "Exploviteit benen/armen & achterste been uitstrekken",
   "materiaal": [],
   "variaties": [],
   "coaching": [
-    "goede strekken van het achterste been"
+    "Goede strekken van het achterste been"
   ],
   "niveau": "Alle niveaus",
   "resources": []
 },
   {
   "id": "pion-van-plateau-pakkenk",
-  "naam": "pion van plateau pakkenk",
+  "naam": "Pion van plateau pakkenk",
   "categorie": "techniek",
   "onderdelen": [
     "kogel"
   ],
-  "doel": "laag beginnen",
+  "doel": "Laag beginnen",
   "materiaal": [],
   "variaties": [],
   "coaching": [
-    "van laag naar hoog bewegen, niet alleen de rug, maar ook door de benen zakken"
+    "Van laag naar hoog bewegen, niet alleen de rug, maar ook door de benen zakken"
   ],
   "niveau": "Alle niveaus",
   "resources": []
 },
   {
   "id": "medbal-van-pion-pakken",
-  "naam": "medbal van pion pakken",
+  "naam": "Medbal van pion pakken",
   "categorie": "techniek",
   "onderdelen": [
     "kogel"
   ],
-  "doel": "laag beginnen en hoog eindigen. Heup als eerst indraaien",
+  "doel": "Laag beginnen en hoog eindigen. Heup als eerst indraaien",
   "materiaal": [],
   "variaties": [],
   "coaching": [
-    "van laag naar hoog bewegen, niet alleen de rug, maar ook door de benen zakken"
+    "Van laag naar hoog bewegen, niet alleen de rug, maar ook door de benen zakken"
   ],
   "niveau": "Alle niveaus",
   "resources": []
 },
   {
   "id": "eerst-grond-vegen-dan-ook-gordeintje-openen",
-  "naam": "\"eerst grond vegen, dan ook gordeintje openen\"",
+  "naam": "\"Eerst grond vegen, dan ook gordeintje openen\"",
   "categorie": "cues",
   "onderdelen": [
     "kogel"
   ],
-  "doel": "van laag achter, naar hoog voor",
+  "doel": "Van laag achter, naar hoog voor",
   "materiaal": [],
   "variaties": [],
   "coaching": [],
@@ -14105,7 +14106,7 @@ const EXERCISES = [
 },
   {
   "id": "elastiek",
-  "naam": "elastiek",
+  "naam": "Elastiek",
   "categorie": "techniek",
   "onderdelen": [
     "kogel"
@@ -14114,67 +14115,67 @@ const EXERCISES = [
   "materiaal": [],
   "variaties": [],
   "coaching": [
-    "blijf met schouders achter de standvoet, zodat je ook naar achter blijft hangen als je gestapt hebt"
+    "Blijf met schouders achter de standvoet, zodat je ook naar achter blijft hangen als je gestapt hebt"
   ],
   "niveau": "Alle niveaus",
   "resources": []
 },
   {
   "id": "stap-stap-w-medbal",
-  "naam": "stap-stap \\w medbal",
+  "naam": "Stap-stap \\w medbal",
   "categorie": "techniek",
   "onderdelen": [
     "kogel"
   ],
-  "doel": "naar achterblijven kijken zonder focus op stoten",
+  "doel": "Naar achterblijven kijken zonder focus op stoten",
   "materiaal": [],
   "variaties": [],
   "coaching": [
-    "bij voet plaatsing bij de balk ben je nog steeds laag achter"
+    "Bij voet plaatsing bij de balk ben je nog steeds laag achter"
   ],
   "niveau": "Alle niveaus",
   "resources": []
 },
   {
   "id": "stap-stap-zonder-indraai",
-  "naam": "stap-stap zonder indraai",
+  "naam": "Stap-stap zonder indraai",
   "categorie": "techniek",
   "onderdelen": [
     "kogel"
   ],
-  "doel": "naar achterblijven kijken zonder focus op stoten",
+  "doel": "Naar achterblijven kijken zonder focus op stoten",
   "materiaal": [],
   "variaties": [],
   "coaching": [
-    "bij voet plaatsing bij de balk ben je nog steeds laag achter. met zowel benen als bovenlichaam"
+    "Bij voet plaatsing bij de balk ben je nog steeds laag achter. met zowel benen als bovenlichaam"
   ],
   "niveau": "Alle niveaus",
   "resources": []
 },
   {
   "id": "achter-een-horde-stok-blijven",
-  "naam": "achter een horde/stok blijven",
+  "naam": "Achter een horde/stok blijven",
   "categorie": "techniek",
   "onderdelen": [
     "kogel"
   ],
-  "doel": "focus op achterblijven en dus het uitstellen van de worp",
+  "doel": "Focus op achterblijven en dus het uitstellen van de worp",
   "materiaal": [],
   "variaties": [],
   "coaching": [
-    "lang laag achter blijven, dusdanig dat je met je schouders achter de horde blijft op het moment van indraaien."
+    "Lang laag achter blijven, dusdanig dat je met je schouders achter de horde blijft op het moment van indraaien."
   ],
   "niveau": "Alle niveaus",
   "resources": []
 },
   {
   "id": "blijf-zo-vermogelijk-van-de-balk",
-  "naam": "\"blijf zo vermogelijk van de balk\"",
+  "naam": "\"Blijf zo vermogelijk van de balk\"",
   "categorie": "cues",
   "onderdelen": [
     "kogel"
   ],
-  "doel": "\"blijf zo vermogelijk van de balk\"",
+  "doel": "\"Blijf zo vermogelijk van de balk\"",
   "materiaal": [],
   "variaties": [],
   "coaching": [],
@@ -14183,28 +14184,28 @@ const EXERCISES = [
 },
   {
   "id": "stoot-over-touw",
-  "naam": "stoot over touw",
+  "naam": "Stoot over touw",
   "categorie": "techniek",
   "onderdelen": [
     "kogel"
   ],
-  "doel": "hoog afstoten",
+  "doel": "Hoog afstoten",
   "materiaal": [],
   "variaties": [],
   "coaching": [
-    "zorg dat het touw niet te hoog is"
+    "Zorg dat het touw niet te hoog is"
   ],
   "niveau": "Alle niveaus",
   "resources": []
 },
   {
   "id": "stoot-over-de-bomen-lanterenpaal",
-  "naam": "\"stoot over de bomen/lanterenpaal\"",
+  "naam": "\"Stoot over de bomen/lanterenpaal\"",
   "categorie": "cues",
   "onderdelen": [
     "kogel"
   ],
-  "doel": "hoog afstoten",
+  "doel": "Hoog afstoten",
   "materiaal": [],
   "variaties": [],
   "coaching": [],
@@ -14213,28 +14214,28 @@ const EXERCISES = [
 },
   {
   "id": "stand-w-horde",
-  "naam": "stand \\w horde",
+  "naam": "Stand \\w horde",
   "categorie": "techniek",
   "onderdelen": [
     "kogel"
   ],
-  "doel": "heup inzetten maar wel blokken",
+  "doel": "Heup inzetten maar wel blokken",
   "materiaal": [],
   "variaties": [],
   "coaching": [
-    "niet doordraaien of door de horde vallen en de horde blijft staan"
+    "Niet doordraaien of door de horde vallen en de horde blijft staan"
   ],
   "niveau": "Alle niveaus",
   "resources": []
 },
   {
   "id": "read-leg-straigth-up-medbal-standwerp",
-  "naam": "read-leg straigth-up medbal standwerp",
+  "naam": "Read-leg straigth-up medbal standwerp",
   "categorie": "techniek",
   "onderdelen": [
     "kogel"
   ],
-  "doel": "uitstrekken van het achterste been",
+  "doel": "Uitstrekken van het achterste been",
   "materiaal": [],
   "variaties": [],
   "coaching": [],
@@ -14243,12 +14244,12 @@ const EXERCISES = [
 },
   {
   "id": "hekjes-met-knie-omstoten",
-  "naam": "hekjes met knie omstoten",
+  "naam": "Hekjes met knie omstoten",
   "categorie": "techniek",
   "onderdelen": [
     "kogel"
   ],
-  "doel": "indraaien, met knie hekje omstoten & terug en dan nog een keer met stoot",
+  "doel": "Indraaien, met knie hekje omstoten & terug en dan nog een keer met stoot",
   "materiaal": [],
   "variaties": [],
   "coaching": [
@@ -14259,12 +14260,12 @@ const EXERCISES = [
 },
   {
   "id": "stoot-w-voet-op-stip",
-  "naam": "stoot \\w voet op stip",
+  "naam": "Stoot \\w voet op stip",
   "categorie": "techniek",
   "onderdelen": [
     "kogel"
   ],
-  "doel": "aanleren van de juiste voethouding",
+  "doel": "Aanleren van de juiste voethouding",
   "materiaal": [],
   "variaties": [],
   "coaching": [
@@ -14275,12 +14276,12 @@ const EXERCISES = [
 },
   {
   "id": "stok-tussen-voeten",
-  "naam": "stok tussen voeten",
+  "naam": "Stok tussen voeten",
   "categorie": "techniek",
   "onderdelen": [
     "kogel"
   ],
-  "doel": "aanleren van de juiste voethouding",
+  "doel": "Aanleren van de juiste voethouding",
   "materiaal": [],
   "variaties": [],
   "coaching": [
@@ -14291,12 +14292,12 @@ const EXERCISES = [
 },
   {
   "id": "voethouding-veranderen",
-  "naam": "voethouding veranderen",
+  "naam": "Voethouding veranderen",
   "categorie": "techniek",
   "onderdelen": [
     "kogel"
   ],
-  "doel": "zoeken naar lekkere houdingen",
+  "doel": "Zoeken naar lekkere houdingen",
   "materiaal": [],
   "variaties": [],
   "coaching": [],
@@ -14305,32 +14306,32 @@ const EXERCISES = [
 },
   {
   "id": "stap-over-pion",
-  "naam": "stap over pion",
+  "naam": "Stap over pion",
   "categorie": "techniek",
   "onderdelen": [
     "kogel"
   ],
-  "doel": "afstand naar achter afleggen",
+  "doel": "Afstand naar achter afleggen",
   "materiaal": [],
   "variaties": [],
   "coaching": [
-    "zorg er voor dat bij de landing de knie voorbij enkel is schouders voorbij de voet, zodat er nog wel naar achter gehangen kan worden."
+    "Zorg er voor dat bij de landing de knie voorbij enkel is schouders voorbij de voet, zodat er nog wel naar achter gehangen kan worden."
   ],
   "niveau": "Alle niveaus",
   "resources": []
 },
   {
   "id": "achteruit-hink-naast-pion",
-  "naam": "achteruit hink naast pion",
+  "naam": "Achteruit hink naast pion",
   "categorie": "techniek",
   "onderdelen": [
     "kogel"
   ],
-  "doel": "afstand leren afleggen achteruit en balans houden hierin",
+  "doel": "Afstand leren afleggen achteruit en balans houden hierin",
   "materiaal": [],
   "variaties": [],
   "coaching": [
-    "blijf laag als er gehinkt wordt.",
+    "Blijf laag als er gehinkt wordt.",
     "Wel zomin mogelijk springen, maar naar achter bewegen"
   ],
   "niveau": "Alle niveaus",
@@ -14338,60 +14339,60 @@ const EXERCISES = [
 },
   {
   "id": "start-afstand-veranderen",
-  "naam": "start afstand veranderen",
+  "naam": "Start afstand veranderen",
   "categorie": "techniek",
   "onderdelen": [
     "kogel"
   ],
-  "doel": "meer afstand naar achter kunnen afleggen",
+  "doel": "Meer afstand naar achter kunnen afleggen",
   "materiaal": [],
   "variaties": [],
   "coaching": [
-    "nog steeds bij de balk uitkomen en dus sws afstand naar achter afleggen."
+    "Nog steeds bij de balk uitkomen en dus sws afstand naar achter afleggen."
   ],
   "niveau": "Alle niveaus",
   "resources": []
 },
   {
   "id": "pion-weg-tikken",
-  "naam": "pion weg tikken",
+  "naam": "Pion weg tikken",
   "categorie": "techniek",
   "onderdelen": [
     "kogel"
   ],
-  "doel": "indraai inzetten vanaf de voet",
+  "doel": "Indraai inzetten vanaf de voet",
   "materiaal": [],
   "variaties": [],
   "coaching": [
-    "beginnen van indraaien bij de voet, dan knie heup borst"
+    "Beginnen van indraaien bij de voet, dan knie heup borst"
   ],
   "niveau": "Alle niveaus",
   "resources": []
 },
   {
   "id": "langzaam-indraaien",
-  "naam": "langzaam indraaien",
+  "naam": "Langzaam indraaien",
   "categorie": "techniek",
   "onderdelen": [
     "kogel"
   ],
-  "doel": "voelen van twist spanning",
+  "doel": "Voelen van twist spanning",
   "materiaal": [],
   "variaties": [],
   "coaching": [
-    "beginnen van indraaien bij de voet, dan knie heup borst"
+    "Beginnen van indraaien bij de voet, dan knie heup borst"
   ],
   "niveau": "Alle niveaus",
   "resources": []
 },
   {
   "id": "maak-van-je-rug-een-elastiek-die-je-eerst-op-spanning-zet-dan-los-laat",
-  "naam": "\"maak van je rug een elastiek, die je eerst op spanning zet dan los laat\"",
+  "naam": "\"Maak van je rug een elastiek, die je eerst op spanning zet dan los laat\"",
   "categorie": "cues",
   "onderdelen": [
     "kogel"
   ],
-  "doel": "\"maak van je rug een elastiek, die je eerst op spanning zet dan los laat\"",
+  "doel": "\"Maak van je rug een elastiek, die je eerst op spanning zet dan los laat\"",
   "materiaal": [],
   "variaties": [],
   "coaching": [],
@@ -14400,12 +14401,12 @@ const EXERCISES = [
 },
   {
   "id": "sector-verkleinen",
-  "naam": "sector verkleinen",
+  "naam": "Sector verkleinen",
   "categorie": "cues",
   "onderdelen": [
     "kogel"
   ],
-  "doel": "rechtuit afstoten, hiervoor moet de heup wel voor stoppen met indraaien.",
+  "doel": "Rechtuit afstoten, hiervoor moet de heup wel voor stoppen met indraaien.",
   "materiaal": [],
   "variaties": [],
   "coaching": [],
@@ -14419,11 +14420,11 @@ const EXERCISES = [
   "onderdelen": [
     "sprint"
   ],
-  "doel": "reactiviteit",
+  "doel": "Reactiviteit",
   "materiaal": [],
   "variaties": [],
   "coaching": [
-    "op de baan, reactivteit, met geen on weinig extra gewicht"
+    "Op de baan, reactivteit, met geen on weinig extra gewicht"
   ],
   "niveau": "Alle niveaus",
   "resources": []
@@ -14435,7 +14436,7 @@ const EXERCISES = [
   "onderdelen": [
     "sprint"
   ],
-  "doel": "reactie spellen op commando",
+  "doel": "Reactie spellen op commando",
   "materiaal": [],
   "variaties": [],
   "coaching": [],
@@ -14458,12 +14459,12 @@ const EXERCISES = [
 },
   {
   "id": "sticky-grond",
-  "naam": "\"sticky grond\"",
+  "naam": "\"Sticky grond\"",
   "categorie": "cues",
   "onderdelen": [
     "sprint"
   ],
-  "doel": "blijf langer pushed in de grond tijdens de accleratie",
+  "doel": "Blijf langer pushed in de grond tijdens de accleratie",
   "materiaal": [],
   "variaties": [],
   "coaching": [],
@@ -14472,39 +14473,39 @@ const EXERCISES = [
 },
   {
   "id": "de-grond-is-je-vriend-of-andere-grond-gerelateerde-cue-s",
-  "naam": "\"de grond is je vriend\" of andere grond gerelateerde cue's",
+  "naam": "\"De grond is je vriend\" of andere grond gerelateerde cue's",
   "categorie": "cues",
   "onderdelen": [
     "sprint"
   ],
-  "doel": "tijdens accleratie is de grond belangrijk, dus gebruik dat als cue",
+  "doel": "Tijdens accleratie is de grond belangrijk, dus gebruik dat als cue",
   "materiaal": [],
   "variaties": [],
   "coaching": [
-    "\"duw de grond achter je weg\"",
+    "\"Duw de grond achter je weg\"",
     "\"Push down and back\"",
     "\"Roll the carpet\"",
     "\"Hips start the race\"",
     "\"Hips to the finish line\"",
-    "\"boom Booom\"",
-    "sprint_biomechanica.docx"
+    "\"Boom Booom\"",
+    "Sprint_biomechanica.docx"
   ],
   "niveau": "Alle niveaus",
   "resources": []
 },
   {
   "id": "air-based-cue-s-of-snel-van-de-grond-cue-s",
-  "naam": "\"air based cue's\" of \"snel van de grond cue's:\"",
+  "naam": "\"Air based cue's\" of \"snel van de grond cue's:\"",
   "categorie": "cues",
   "onderdelen": [
     "sprint"
   ],
-  "doel": "tijdens max-v in alles wat in de lucht gebeurt belangrijk & kort van de grond",
+  "doel": "Tijdens max-v in alles wat in de lucht gebeurt belangrijk & kort van de grond",
   "materiaal": [],
   "variaties": [],
   "coaching": [
-    "\"vloer = lava\", \"hete kolen\"",
-    "sprint_biomechanica.docx"
+    "\"Vloer = lava\", \"hete kolen\"",
+    "Sprint_biomechanica.docx"
   ],
   "niveau": "Alle niveaus",
   "resources": []
@@ -14516,12 +14517,12 @@ const EXERCISES = [
   "onderdelen": [
     "sprint"
   ],
-  "doel": "bijdragen aan herstel van max-training. Werken aan techniek.",
+  "doel": "Bijdragen aan herstel van max-training. Werken aan techniek.",
   "materiaal": [],
   "variaties": [],
   "coaching": [
-    "netjes op techniek lopen, 60-75% op max speed. 50-300m per rep & totaal volume van (800 tot 3000m)",
-    "sprint_biomechanica.docx"
+    "Netjes op techniek lopen, 60-75% op max speed. 50-300m per rep & totaal volume van (800 tot 3000m)",
+    "Sprint_biomechanica.docx"
   ],
   "niveau": "Alle niveaus",
   "resources": []
@@ -14537,10 +14538,10 @@ const EXERCISES = [
   "materiaal": [],
   "variaties": [],
   "coaching": [
-    "--juiste set-positie",
-    "--hard terug in het blok duwen, push&pull met voeten",
+    "--Juiste set-positie",
+    "--Hard terug in het blok duwen, push&pull met voeten",
     "--Terug de baan in duwen, elke pas lichtelijk iets hoger komen terwijl spine in 1 rechte lijn blijft",
-    "sprint_biomechanica.docx"
+    "Sprint_biomechanica.docx"
   ],
   "niveau": "Alle niveaus",
   "resources": []
@@ -14552,12 +14553,12 @@ const EXERCISES = [
   "onderdelen": [
     "sprint"
   ],
-  "doel": "onder weerstand acclereren, kracht & explosiviteit vergroten, meer tijd voor techniek",
+  "doel": "Onder weerstand acclereren, kracht & explosiviteit vergroten, meer tijd voor techniek",
   "materiaal": [],
   "variaties": [],
   "coaching": [
-    "kan veel volume bevatten, maar niet ten koste van qualiteit.",
-    "sprint_biomechanica.docx"
+    "Kan veel volume bevatten, maar niet ten koste van qualiteit.",
+    "Sprint_biomechanica.docx"
   ],
   "niveau": "Alle niveaus",
   "resources": []
@@ -14573,7 +14574,7 @@ const EXERCISES = [
   "materiaal": [],
   "variaties": [],
   "coaching": [
-    "sprint_biomechanica.docx"
+    "Sprint_biomechanica.docx"
   ],
   "niveau": "Alle niveaus",
   "resources": []
@@ -14585,25 +14586,25 @@ const EXERCISES = [
   "onderdelen": [
     "sprint"
   ],
-  "doel": "op maximale snelheid lopen",
+  "doel": "Op maximale snelheid lopen",
   "materiaal": [],
   "variaties": [],
   "coaching": [
-    "genoeg rust, volledig herstel",
-    "volume van <300/400m(zonder run-up)",
-    "sprint_biomechanica.docx"
+    "Genoeg rust, volledig herstel",
+    "Volume van <300/400m(zonder run-up)",
+    "Sprint_biomechanica.docx"
   ],
   "niveau": "Alle niveaus",
   "resources": []
 },
   {
   "id": "20-30m-flys",
-  "naam": "20-30m flys",
+  "naam": "20-30M flys",
   "categorie": "techniek",
   "onderdelen": [
     "sprint"
   ],
-  "doel": "op maximale snelheid lopen",
+  "doel": "Op maximale snelheid lopen",
   "materiaal": [],
   "variaties": [],
   "coaching": [],
@@ -14617,7 +14618,7 @@ const EXERCISES = [
   "onderdelen": [
     "sprint"
   ],
-  "doel": "strekking vanuit diepe houdingen bij wegsprinten",
+  "doel": "Strekking vanuit diepe houdingen bij wegsprinten",
   "materiaal": [],
   "variaties": [],
   "coaching": [
@@ -14635,7 +14636,7 @@ const EXERCISES = [
   "onderdelen": [
     "sprint"
   ],
-  "doel": "low heer recovery bij start",
+  "doel": "Low heer recovery bij start",
   "materiaal": [],
   "variaties": [],
   "coaching": [],
@@ -14644,12 +14645,12 @@ const EXERCISES = [
 },
   {
   "id": "pion-op-hand",
-  "naam": "pion op hand",
+  "naam": "Pion op hand",
   "categorie": "techniek",
   "onderdelen": [
     "sprint"
   ],
-  "doel": "arm inzet bij de start vanuit blok",
+  "doel": "Arm inzet bij de start vanuit blok",
   "materiaal": [],
   "variaties": [],
   "coaching": [],
@@ -14658,7 +14659,7 @@ const EXERCISES = [
 },
   {
   "id": "stok-met-schouder",
-  "naam": "stok met schouder",
+  "naam": "Stok met schouder",
   "categorie": "techniek",
   "onderdelen": [
     "sprint"
@@ -14672,7 +14673,7 @@ const EXERCISES = [
 },
   {
   "id": "val-start",
-  "naam": "val start",
+  "naam": "Val start",
   "categorie": "techniek",
   "onderdelen": [
     "sprint"
@@ -14686,12 +14687,12 @@ const EXERCISES = [
 },
   {
   "id": "voor-stip-stappen",
-  "naam": "voor stip stappen",
+  "naam": "Voor stip stappen",
   "categorie": "techniek",
   "onderdelen": [
     "sprint"
   ],
-  "doel": "snel terug in de baan duwen, zonder overstride",
+  "doel": "Snel terug in de baan duwen, zonder overstride",
   "materiaal": [],
   "variaties": [],
   "coaching": [],
@@ -14700,7 +14701,7 @@ const EXERCISES = [
 },
   {
   "id": "als-een-springveer-in-het-blok-zitten",
-  "naam": "\"als een springveer in het blok zitten",
+  "naam": "\"Als een springveer in het blok zitten",
   "categorie": "cues",
   "onderdelen": [
     "sprint"
@@ -14714,7 +14715,7 @@ const EXERCISES = [
 },
   {
   "id": "hekjes-loop-met-lange-aanloop",
-  "naam": "hekjes loop met lange aanloop",
+  "naam": "Hekjes loop met lange aanloop",
   "categorie": "techniek",
   "onderdelen": [
     "sprint"
@@ -14723,14 +14724,14 @@ const EXERCISES = [
   "materiaal": [],
   "variaties": [],
   "coaching": [
-    "frequentie hooghouden tijdens het vermoeid raken aan het einde van de sprint"
+    "Frequentie hooghouden tijdens het vermoeid raken aan het einde van de sprint"
   ],
   "niveau": "Alle niveaus",
   "resources": []
 },
   {
   "id": "acceleratie-tussen-hekjes",
-  "naam": "acceleratie tussen hekjes",
+  "naam": "Acceleratie tussen hekjes",
   "categorie": "techniek",
   "onderdelen": [
     "sprint"
@@ -14739,7 +14740,7 @@ const EXERCISES = [
   "materiaal": [],
   "variaties": [],
   "coaching": [
-    "hoor de GCT minder worden.",
+    "Hoor de GCT minder worden.",
     "Kniee naar voor brengen.",
     "Armen doorzwaaien.",
     "Voet onder COM in de grond"
@@ -14776,11 +14777,11 @@ const EXERCISES = [
   "onderdelen": [
     "sprint"
   ],
-  "doel": "terug leren duwen in de grond tijdens accleratie",
+  "doel": "Terug leren duwen in de grond tijdens accleratie",
   "materiaal": [],
   "variaties": [],
   "coaching": [
-    "push achter/onder je in de grond, lichaam in 1 rechte lijn, key is \" push in de grond\") Minder angle is makkelijker voor de core(miss beter voor jeugd)"
+    "Push achter/onder je in de grond, lichaam in 1 rechte lijn, key is \" push in de grond\") Minder angle is makkelijker voor de core(miss beter voor jeugd)"
   ],
   "niveau": "Alle niveaus",
   "resources": []
@@ -14821,7 +14822,7 @@ const EXERCISES = [
 },
   {
   "id": "zandbak-sprints",
-  "naam": "zandbak sprints",
+  "naam": "Zandbak sprints",
   "categorie": "techniek",
   "onderdelen": [
     "sprint"
@@ -14830,7 +14831,7 @@ const EXERCISES = [
   "materiaal": [],
   "variaties": [],
   "coaching": [
-    "arm gebruik, knie naar voor, terug onder de COM voet plaatsen"
+    "Arm gebruik, knie naar voor, terug onder de COM voet plaatsen"
   ],
   "niveau": "Alle niveaus",
   "resources": []
@@ -14846,14 +14847,14 @@ const EXERCISES = [
   "materiaal": [],
   "variaties": [],
   "coaching": [
-    "arm gebruik, knie naar voor, terug onder de COM voet plaatsen"
+    "Arm gebruik, knie naar voor, terug onder de COM voet plaatsen"
   ],
   "niveau": "Alle niveaus",
   "resources": []
 },
   {
   "id": "twee-tal-zijwaarts-sprint",
-  "naam": "twee-tal zijwaarts sprint",
+  "naam": "Twee-tal zijwaarts sprint",
   "categorie": "techniek",
   "onderdelen": [
     "sprint"
@@ -14862,14 +14863,14 @@ const EXERCISES = [
   "materiaal": [],
   "variaties": [],
   "coaching": [
-    "arm gebruik, knie naar voor, terug onder de COM voet plaatsen"
+    "Arm gebruik, knie naar voor, terug onder de COM voet plaatsen"
   ],
   "niveau": "Alle niveaus",
   "resources": []
 },
   {
   "id": "steen-papier-schaar-water-vuur",
-  "naam": "steen papier schaar / water & vuur",
+  "naam": "Steen papier schaar / water & vuur",
   "categorie": "techniek",
   "onderdelen": [
     "sprint"
@@ -14878,7 +14879,7 @@ const EXERCISES = [
   "materiaal": [],
   "variaties": [],
   "coaching": [
-    "arm gebruik, knie naar voor, terug onder de COM voet plaatsen"
+    "Arm gebruik, knie naar voor, terug onder de COM voet plaatsen"
   ],
   "niveau": "Alle niveaus",
   "resources": []
@@ -14899,7 +14900,7 @@ const EXERCISES = [
 },
   {
   "id": "medbal-stoot-sprint-in-tweetal",
-  "naam": "medbal stoot + sprint in tweetal",
+  "naam": "Medbal stoot + sprint in tweetal",
   "categorie": "techniek",
   "onderdelen": [
     "sprint"
@@ -14936,9 +14937,9 @@ const EXERCISES = [
   "materiaal": [],
   "variaties": [],
   "coaching": [
-    "arm gebruik, knie naar voor, terug onder de COM voet plaatsen.",
+    "Arm gebruik, knie naar voor, terug onder de COM voet plaatsen.",
     "Specificeer welk kant opdraaien & welke been eerst",
-    "10-20m is zat voor accleratie 4-6 stuks"
+    "10-20M is zat voor accleratie 4-6 stuks"
   ],
   "niveau": "Alle niveaus",
   "resources": []
@@ -14964,11 +14965,11 @@ const EXERCISES = [
   "onderdelen": [
     "sprint"
   ],
-  "doel": "vanuit vermoeidheid en andere houding(voor MiLa) accleratie verbeteren",
+  "doel": "Vanuit vermoeidheid en andere houding(voor MiLa) accleratie verbeteren",
   "materiaal": [],
   "variaties": [],
   "coaching": [
-    "lean naar voor, korte grond contacten en arm gebruik."
+    "Lean naar voor, korte grond contacten en arm gebruik."
   ],
   "niveau": "Alle niveaus",
   "resources": []
@@ -14980,75 +14981,75 @@ const EXERCISES = [
   "onderdelen": [
     "sprint"
   ],
-  "doel": "negatieve shin angle promoten",
+  "doel": "Negatieve shin angle promoten",
   "materiaal": [],
   "variaties": [],
   "coaching": [
-    "arm gebruik, knie naar voor, terug onder de COM voet plaatsen"
+    "Arm gebruik, knie naar voor, terug onder de COM voet plaatsen"
   ],
   "niveau": "Alle niveaus",
   "resources": []
 },
   {
   "id": "twee-punt-start",
-  "naam": "twee punt start",
+  "naam": "Twee punt start",
   "categorie": "techniek",
   "onderdelen": [
     "sprint"
   ],
-  "doel": "negatieve shin angle promoten",
+  "doel": "Negatieve shin angle promoten",
   "materiaal": [],
   "variaties": [],
   "coaching": [
-    "over de voet rollen en de schen laten droppen"
+    "Over de voet rollen en de schen laten droppen"
   ],
   "niveau": "Alle niveaus",
   "resources": []
 },
   {
   "id": "transitie-drills",
-  "naam": "transitie drills",
+  "naam": "Transitie drills",
   "categorie": "techniek",
   "onderdelen": [
     "sprint"
   ],
-  "doel": "langzaam omhoog van duwen over gaan naar vert pushen",
+  "doel": "Langzaam omhoog van duwen over gaan naar vert pushen",
   "materiaal": [],
   "variaties": [],
   "coaching": [
-    "stap gewijs omhoog komen, rechtop lopen en acclereren met lean en arm inzet"
+    "Stap gewijs omhoog komen, rechtop lopen en acclereren met lean en arm inzet"
   ],
   "niveau": "Alle niveaus",
   "resources": []
 },
   {
   "id": "standing-arm-swing",
-  "naam": "standing arm swing",
+  "naam": "Standing arm swing",
   "categorie": "techniek",
   "onderdelen": [
     "sprint"
   ],
-  "doel": "arm actie in start promoten",
+  "doel": "Arm actie in start promoten",
   "materiaal": [],
   "variaties": [],
   "coaching": [
-    "grote arm swing maken"
+    "Grote arm swing maken"
   ],
   "niveau": "Alle niveaus",
   "resources": []
 },
   {
   "id": "medbal-push-acc",
-  "naam": "medbal push acc",
+  "naam": "Medbal push acc",
   "categorie": "techniek",
   "onderdelen": [
     "sprint"
   ],
-  "doel": "heup naar voor projecteren, push met twee voeten weg",
+  "doel": "Heup naar voor projecteren, push met twee voeten weg",
   "materiaal": [],
   "variaties": [],
   "coaching": [
-    "volledige strekking bij weg duwen.",
+    "Volledige strekking bij weg duwen.",
     "Heupen naar voor bewegen"
   ],
   "niveau": "Alle niveaus",
@@ -15056,23 +15057,23 @@ const EXERCISES = [
 },
   {
   "id": "medal-drop-reaction-drill",
-  "naam": "medal drop reaction drill",
+  "naam": "Medal drop reaction drill",
   "categorie": "techniek",
   "onderdelen": [
     "sprint"
   ],
-  "doel": "reactie en explosieve eerste pas.",
+  "doel": "Reactie en explosieve eerste pas.",
   "materiaal": [],
   "variaties": [],
   "coaching": [
-    "alles moet in een beweging worden gedaan,"
+    "Alles moet in een beweging worden gedaan,"
   ],
   "niveau": "Alle niveaus",
   "resources": []
 },
   {
   "id": "haasje",
-  "naam": "haasje",
+  "naam": "Haasje",
   "categorie": "techniek",
   "onderdelen": [
     "sprint"
@@ -15086,7 +15087,7 @@ const EXERCISES = [
 },
   {
   "id": "kwartet",
-  "naam": "kwartet",
+  "naam": "Kwartet",
   "categorie": "techniek",
   "onderdelen": [
     "sprint"
@@ -15100,7 +15101,7 @@ const EXERCISES = [
 },
   {
   "id": "figuren-sprint",
-  "naam": "figuren sprint",
+  "naam": "Figuren sprint",
   "categorie": "techniek",
   "onderdelen": [
     "sprint"
@@ -15114,12 +15115,12 @@ const EXERCISES = [
 },
   {
   "id": "zijwaarts-sprint-start",
-  "naam": "zijwaarts sprint start",
+  "naam": "Zijwaarts sprint start",
   "categorie": "techniek",
   "onderdelen": [
     "sprint"
   ],
-  "doel": "in twee tal zijwaart aansluiten, 1 geef handje klap -> omdraaien en weg sprinten",
+  "doel": "In twee tal zijwaart aansluiten, 1 geef handje klap -> omdraaien en weg sprinten",
   "materiaal": [],
   "variaties": [],
   "coaching": [],
@@ -15128,7 +15129,7 @@ const EXERCISES = [
 },
   {
   "id": "bal-pakken",
-  "naam": "bal pakken :",
+  "naam": "Bal pakken :",
   "categorie": "techniek",
   "onderdelen": [
     "sprint"
@@ -15156,12 +15157,12 @@ const EXERCISES = [
 },
   {
   "id": "stokken-spel",
-  "naam": "stokken spel",
+  "naam": "Stokken spel",
   "categorie": "techniek",
   "onderdelen": [
     "sprint"
   ],
-  "doel": "reactie",
+  "doel": "Reactie",
   "materiaal": [],
   "variaties": [],
   "coaching": [],
@@ -15170,12 +15171,12 @@ const EXERCISES = [
 },
   {
   "id": "catch-each-other",
-  "naam": "catch each other",
+  "naam": "Catch each other",
   "categorie": "techniek",
   "onderdelen": [
     "sprint"
   ],
-  "doel": "2m uit elkaar starten en de achterste probeert de eerste in te halen",
+  "doel": "2M uit elkaar starten en de achterste probeert de eerste in te halen",
   "materiaal": [],
   "variaties": [],
   "coaching": [],
@@ -15184,44 +15185,44 @@ const EXERCISES = [
 },
   {
   "id": "opposite-side-sprint",
-  "naam": "opposite side sprint",
+  "naam": "Opposite side sprint",
   "categorie": "techniek",
   "onderdelen": [
     "sprint"
   ],
-  "doel": "houd acceleratie lean en push back. ook de armen",
+  "doel": "Houd acceleratie lean en push back. ook de armen",
   "materiaal": [],
   "variaties": [],
   "coaching": [
-    "20m is prima voor accleratie training"
+    "20M is prima voor accleratie training"
   ],
   "niveau": "Alle niveaus",
   "resources": []
 },
   {
   "id": "burst-sprints",
-  "naam": "burst sprints",
+  "naam": "Burst sprints",
   "categorie": "techniek",
   "onderdelen": [
     "sprint"
   ],
-  "doel": "acceleren en snelheid behouden",
+  "doel": "Acceleren en snelheid behouden",
   "materiaal": [],
   "variaties": [],
   "coaching": [
-    "zo min mogelijk afremmen en op techniek door lopen."
+    "Zo min mogelijk afremmen en op techniek door lopen."
   ],
   "niveau": "Alle niveaus",
   "resources": []
 },
   {
   "id": "steen-papier-schaar",
-  "naam": "steen papier schaar",
+  "naam": "Steen papier schaar",
   "categorie": "techniek",
   "onderdelen": [
     "sprint"
   ],
-  "doel": "verliezer draait om en probeert niet getikt te worden",
+  "doel": "Verliezer draait om en probeert niet getikt te worden",
   "materiaal": [],
   "variaties": [],
   "coaching": [],
@@ -15244,7 +15245,7 @@ const EXERCISES = [
 },
   {
   "id": "2vs2-stop-reactie",
-  "naam": "2vs2 stop reactie",
+  "naam": "2Vs2 stop reactie",
   "categorie": "techniek",
   "onderdelen": [
     "sprint"
@@ -15258,7 +15259,7 @@ const EXERCISES = [
 },
   {
   "id": "2vs2-stop-bij-pion",
-  "naam": "2vs2: stop bij pion",
+  "naam": "2Vs2: stop bij pion",
   "categorie": "techniek",
   "onderdelen": [
     "sprint"
@@ -15272,7 +15273,7 @@ const EXERCISES = [
 },
   {
   "id": "acc-draai-tegenovergesteld-om-paal-en-ren-schuin-terug",
-  "naam": "acc, draai tegenovergesteld om paal en ren schuin terug",
+  "naam": "Acc, draai tegenovergesteld om paal en ren schuin terug",
   "categorie": "techniek",
   "onderdelen": [
     "sprint"
@@ -15294,7 +15295,7 @@ const EXERCISES = [
 },
   {
   "id": "schaduw-sprint",
-  "naam": "schaduw sprint",
+  "naam": "Schaduw sprint",
   "categorie": "techniek",
   "onderdelen": [
     "sprint"
@@ -15308,7 +15309,7 @@ const EXERCISES = [
 },
   {
   "id": "levend-drie-op-een-rij",
-  "naam": "levend drie op een rij",
+  "naam": "Levend drie op een rij",
   "categorie": "techniek",
   "onderdelen": [
     "sprint"
@@ -15330,16 +15331,16 @@ const EXERCISES = [
 },
   {
   "id": "precies-op-tijd-terug-komen",
-  "naam": "precies op tijd terug komen",
+  "naam": "Precies op tijd terug komen",
   "categorie": "techniek",
   "onderdelen": [
     "middenafstand"
   ],
-  "doel": "aerobic capaciteit vergroten & eigen kunnen inschatten",
+  "doel": "Aerobic capaciteit vergroten & eigen kunnen inschatten",
   "materiaal": [],
   "variaties": [],
   "coaching": [
-    "blijf praten op “Ok to Hard to talk”",
+    "Blijf praten op “Ok to Hard to talk”",
     "Zone 3 -4 is aerobic, 5 wordt met lacaat aanmaak dus niet verstandig"
   ],
   "niveau": "Alle niveaus",
@@ -15347,16 +15348,16 @@ const EXERCISES = [
 },
   {
   "id": "fartlek-met-eigen-keuzes",
-  "naam": "fartlek met eigen keuzes",
+  "naam": "Fartlek met eigen keuzes",
   "categorie": "techniek",
   "onderdelen": [
     "middenafstand"
   ],
-  "doel": "aerobic capaciteit vergroten maar ook ATP-CP systeem trainen& eigen kunnen inschatten. Zelf keuzes laten maken.",
+  "doel": "Aerobic capaciteit vergroten maar ook ATP-CP systeem trainen& eigen kunnen inschatten. Zelf keuzes laten maken.",
   "materiaal": [],
   "variaties": [],
   "coaching": [
-    "5 tot 10 minuten lopen of 1 keer 15 min.",
+    "5 Tot 10 minuten lopen of 1 keer 15 min.",
     "Behoud tempo op “Ok / Hard to talk”"
   ],
   "niveau": "Alle niveaus",
@@ -15364,7 +15365,7 @@ const EXERCISES = [
 },
   {
   "id": "loop-afstand-x-in-tijd-x",
-  "naam": "loop afstand x in tijd x",
+  "naam": "Loop afstand x in tijd x",
   "categorie": "techniek",
   "onderdelen": [
     "middenafstand"
@@ -15392,7 +15393,7 @@ const EXERCISES = [
 },
   {
   "id": "twee-rondes-hetzelfde-tempo",
-  "naam": "twee rondes hetzelfde tempo",
+  "naam": "Twee rondes hetzelfde tempo",
   "categorie": "techniek",
   "onderdelen": [
     "middenafstand"
@@ -15411,7 +15412,7 @@ const EXERCISES = [
   "onderdelen": [
     "middenafstand"
   ],
-  "doel": "n",
+  "doel": "N",
   "materiaal": [],
   "variaties": [],
   "coaching": [],
@@ -15434,7 +15435,7 @@ const EXERCISES = [
 },
   {
   "id": "verschillende-rondjes-vierkanten-lopen-maar-in-dezelde-tijd",
-  "naam": "verschillende rondjes/vierkanten lopen maar in dezelde tijd",
+  "naam": "Verschillende rondjes/vierkanten lopen maar in dezelde tijd",
   "categorie": "techniek",
   "onderdelen": [
     "middenafstand"
@@ -15448,12 +15449,12 @@ const EXERCISES = [
 },
   {
   "id": "internval-estafette",
-  "naam": "internval estafette",
+  "naam": "Internval estafette",
   "categorie": "techniek",
   "onderdelen": [
     "middenafstand"
   ],
-  "doel": "in vierkant rennen, op fluit signaal, voorste weg en haalt eigen groep in, kan met estafette stokje",
+  "doel": "In vierkant rennen, op fluit signaal, voorste weg en haalt eigen groep in, kan met estafette stokje",
   "materiaal": [],
   "variaties": [],
   "coaching": [],
@@ -15462,7 +15463,7 @@ const EXERCISES = [
 },
   {
   "id": "in-tweetal-allebei-een-andere-kant-op-op-hetzelfde-moment-terug-komen",
-  "naam": "in tweetal allebei een andere kant op & op hetzelfde moment terug komen",
+  "naam": "In tweetal allebei een andere kant op & op hetzelfde moment terug komen",
   "categorie": "techniek",
   "onderdelen": [
     "middenafstand"
@@ -15476,7 +15477,7 @@ const EXERCISES = [
 },
   {
   "id": "200m-estafette",
-  "naam": "200m estafette",
+  "naam": "200M estafette",
   "categorie": "techniek",
   "onderdelen": [
     "middenafstand"
@@ -15490,12 +15491,12 @@ const EXERCISES = [
 },
   {
   "id": "score-loop",
-  "naam": "score loop;",
+  "naam": "Score loop;",
   "categorie": "techniek",
   "onderdelen": [
     "middenafstand"
   ],
-  "doel": "op plattegrond punten aan geven, zo veel mogelijk punten behalen door er heen te lopen",
+  "doel": "Op plattegrond punten aan geven, zo veel mogelijk punten behalen door er heen te lopen",
   "materiaal": [],
   "variaties": [],
   "coaching": [],
@@ -15504,7 +15505,7 @@ const EXERCISES = [
 },
   {
   "id": "cross-parkourje-lopen",
-  "naam": "cross parkourje lopen",
+  "naam": "Cross parkourje lopen",
   "categorie": "techniek",
   "onderdelen": [
     "middenafstand"
@@ -15523,7 +15524,7 @@ const EXERCISES = [
   "onderdelen": [
     "middenafstand"
   ],
-  "doel": "(gooi medbal\nhoe verder de bal, des te \nminder je moet lopen",
+  "doel": "(Gooi medbal\nhoe verder de bal, des te \nminder je moet lopen",
   "materiaal": [],
   "variaties": [],
   "coaching": [],
@@ -15532,7 +15533,7 @@ const EXERCISES = [
 },
   {
   "id": "pendel-estafette",
-  "naam": "pendel estafette",
+  "naam": "Pendel estafette",
   "categorie": "techniek",
   "onderdelen": [
     "middenafstand"
@@ -15546,7 +15547,7 @@ const EXERCISES = [
 },
   {
   "id": "vierkant-estafette",
-  "naam": "vierkant estafette",
+  "naam": "Vierkant estafette",
   "categorie": "techniek",
   "onderdelen": [
     "middenafstand"
@@ -15560,7 +15561,7 @@ const EXERCISES = [
 },
   {
   "id": "heen-en-weer-en-heen-esta",
-  "naam": "heen en weer en heen esta",
+  "naam": "Heen en weer en heen esta",
   "categorie": "techniek",
   "onderdelen": [
     "middenafstand"
@@ -15574,7 +15575,7 @@ const EXERCISES = [
 },
   {
   "id": "elke-pion-rechts-links-af",
-  "naam": "elke pion rechts/links af",
+  "naam": "Elke pion rechts/links af",
   "categorie": "techniek",
   "onderdelen": [
     "middenafstand"
@@ -15602,7 +15603,7 @@ const EXERCISES = [
 },
   {
   "id": "in-een-vak-het-stokje-overgeven-deze-verkleinen-om-foutloos-te-leren",
-  "naam": "in een vak het stokje overgeven(deze verkleinen om foutloos te leren)",
+  "naam": "In een vak het stokje overgeven(deze verkleinen om foutloos te leren)",
   "categorie": "cues",
   "onderdelen": [
     "middenafstand"
@@ -15616,7 +15617,7 @@ const EXERCISES = [
 },
   {
   "id": "hard-wegrennen-punt-van-max-speed-pion-plaatsen-en-daar-proberen-te-wisselen",
-  "naam": "hard wegrennen, punt van max speed = pion plaatsen en daar proberen te wisselen",
+  "naam": "Hard wegrennen, punt van max speed = pion plaatsen en daar proberen te wisselen",
   "categorie": "techniek",
   "onderdelen": [
     "middenafstand"
@@ -15630,7 +15631,7 @@ const EXERCISES = [
 },
   {
   "id": "pion-neer-zetten-op-plek",
-  "naam": "pion neer zetten op plek",
+  "naam": "Pion neer zetten op plek",
   "categorie": "techniek",
   "onderdelen": [
     "middenafstand"
@@ -15644,7 +15645,7 @@ const EXERCISES = [
 },
   {
   "id": "tape-om-stokje-voor-het-plaatsen-van-het-stokje-in-de-hand",
-  "naam": "tape om stokje(voor het plaatsen van het stokje in de hand)",
+  "naam": "Tape om stokje(voor het plaatsen van het stokje in de hand)",
   "categorie": "techniek",
   "onderdelen": [
     "middenafstand"
@@ -15658,7 +15659,7 @@ const EXERCISES = [
 },
   {
   "id": "tweetal-versnelling",
-  "naam": "tweetal versnelling",
+  "naam": "Tweetal versnelling",
   "categorie": "techniek",
   "onderdelen": [
     "middenafstand"
@@ -15672,7 +15673,7 @@ const EXERCISES = [
 },
   {
   "id": "stilstaan-treintje",
-  "naam": "(stilstaan)treintje",
+  "naam": "(Stilstaan)treintje",
   "categorie": "techniek",
   "onderdelen": [
     "middenafstand"
@@ -15686,7 +15687,7 @@ const EXERCISES = [
 },
   {
   "id": "zandbak-drill",
-  "naam": "zandbak drill",
+  "naam": "Zandbak drill",
   "categorie": "techniek",
   "onderdelen": [
     "middenafstand"
@@ -15700,7 +15701,7 @@ const EXERCISES = [
 },
   {
   "id": "in-plankhouding-estafette-trein",
-  "naam": "in plankhouding estafette trein",
+  "naam": "In plankhouding estafette trein",
   "categorie": "techniek",
   "onderdelen": [
     "middenafstand"
@@ -15714,7 +15715,7 @@ const EXERCISES = [
 },
   {
   "id": "op-commando-springen-naar-juiste-kant-wanneer-in-balans-roep-pak-en-geef-door",
-  "naam": "op commando; springen naar juiste kant,\n wanneer in balans, roep 'pak' en geef door",
+  "naam": "Op commando; springen naar juiste kant,\n wanneer in balans, roep 'pak' en geef door",
   "categorie": "techniek",
   "onderdelen": [
     "middenafstand"
@@ -15733,7 +15734,7 @@ const EXERCISES = [
   "onderdelen": [
     "middenafstand"
   ],
-  "doel": "600m",
+  "doel": "600M",
   "materiaal": [],
   "variaties": [],
   "coaching": [],
@@ -15747,7 +15748,7 @@ const EXERCISES = [
   "onderdelen": [
     "middenafstand"
   ],
-  "doel": "800m",
+  "doel": "800M",
   "materiaal": [],
   "variaties": [],
   "coaching": [],
@@ -15761,7 +15762,7 @@ const EXERCISES = [
   "onderdelen": [
     "middenafstand"
   ],
-  "doel": "350m",
+  "doel": "350M",
   "materiaal": [],
   "variaties": [],
   "coaching": [],
@@ -15775,7 +15776,7 @@ const EXERCISES = [
   "onderdelen": [
     "middenafstand"
   ],
-  "doel": "300m",
+  "doel": "300M",
   "materiaal": [],
   "variaties": [],
   "coaching": [],
@@ -15789,7 +15790,7 @@ const EXERCISES = [
   "onderdelen": [
     "middenafstand"
   ],
-  "doel": "400m",
+  "doel": "400M",
   "materiaal": [],
   "variaties": [],
   "coaching": [],
@@ -15803,7 +15804,7 @@ const EXERCISES = [
   "onderdelen": [
     "middenafstand"
   ],
-  "doel": "700m",
+  "doel": "700M",
   "materiaal": [],
   "variaties": [],
   "coaching": [],
@@ -15817,7 +15818,7 @@ const EXERCISES = [
   "onderdelen": [
     "middenafstand"
   ],
-  "doel": "400m",
+  "doel": "400M",
   "materiaal": [],
   "variaties": [],
   "coaching": [],
@@ -15831,7 +15832,7 @@ const EXERCISES = [
   "onderdelen": [
     "middenafstand"
   ],
-  "doel": "600m",
+  "doel": "600M",
   "materiaal": [],
   "variaties": [],
   "coaching": [],
@@ -15845,7 +15846,7 @@ const EXERCISES = [
   "onderdelen": [
     "middenafstand"
   ],
-  "doel": "450m",
+  "doel": "450M",
   "materiaal": [],
   "variaties": [],
   "coaching": [],
@@ -15859,7 +15860,7 @@ const EXERCISES = [
   "onderdelen": [
     "middenafstand"
   ],
-  "doel": "500m",
+  "doel": "500M",
   "materiaal": [],
   "variaties": [],
   "coaching": [],
@@ -15873,7 +15874,7 @@ const EXERCISES = [
   "onderdelen": [
     "middenafstand"
   ],
-  "doel": "400m",
+  "doel": "400M",
   "materiaal": [],
   "variaties": [],
   "coaching": [],
@@ -15887,7 +15888,7 @@ const EXERCISES = [
   "onderdelen": [
     "middenafstand"
   ],
-  "doel": "200m",
+  "doel": "200M",
   "materiaal": [],
   "variaties": [],
   "coaching": [],
@@ -15901,7 +15902,7 @@ const EXERCISES = [
   "onderdelen": [
     "middenafstand"
   ],
-  "doel": "150m",
+  "doel": "150M",
   "materiaal": [],
   "variaties": [],
   "coaching": [],
@@ -15915,11 +15916,40 @@ const EXERCISES = [
   "onderdelen": [
     "middenafstand"
   ],
-  "doel": "550m",
+  "doel": "550M",
   "materiaal": [],
   "variaties": [],
   "coaching": [],
   "niveau": "Alle niveaus",
   "resources": []
+},
+  {
+    "id": "tennisbal-kracht",
+    "naam": "Tennisbal (kracht)",
+    "categorie": "kracht",
+    "onderdelen": [
+      "algemeen"
+    ],
+    "doel": "Corekracht en coördinatie ontwikkelen met een tennisbal.",
+    "materiaal": [
+      "Tennisbal",
+      "Matje of vloer"
+    ],
+    "variaties": [
+      "Kreeft: Gooi de tennisbal onder één been door terwijl de andere voet van de grond is en vang hem weer op.",
+      "Kreeft: Gooi de tennisbal van hand naar hand.",
+      "Ligsteun: Gooi de tennisbal achter de steunarm langs omhoog en vang hem met dezelfde hand.",
+      "Rugbyplank: Gooi de tennisbal van hand naar hand.",
+      "Core-schaar: Breng de tennisbal onder de benen door; houd de benen zoveel mogelijk gestrekt."
+    ],
+    "coaching": [],
+    "niveau": "Alle niveaus",
+    "resources": [
+      {
+        "type": "link",
+        "url": "https://www.instagram.com/p/DPjrnegkqTh/?img_index=5&igsh=MXRzdHdtc2xrM3BicQ==",
+        "titel": "Voorbeeld"
+      }
+    ]
 }
 ];
