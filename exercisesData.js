@@ -115,7 +115,8 @@ const EVENT_GROUPS = {
   "speer": "Speerwerpen",
   "discus": "Discuswerpen",
   "estafette": "Estafette",
-  "mila": "MiLa"
+  "mila": "MiLa",
+  "algemene_atletische_vorming": "Algemene atletische vorming"
 };
 
 const EXERCISES = [
@@ -719,7 +720,7 @@ const EXERCISES = [
     "naam": "\"onder je\"",
     "omschrijving": "",
     "materiaal": [],
-    "doel": "",
+    "doel": "voet onder COM plaatsen",
     "url": "",
     "categorieen": [
       "loopscholing",
@@ -735,7 +736,7 @@ const EXERCISES = [
     "naam": "\"voet naar de grond\"",
     "omschrijving": "",
     "materiaal": [],
-    "doel": "",
+    "doel": "active voet strike",
     "url": "",
     "categorieen": [
       "loopscholing",
@@ -751,7 +752,7 @@ const EXERCISES = [
     "naam": "“sla met je hammer zo hard mogelijk in de grond”",
     "omschrijving": "",
     "materiaal": [],
-    "doel": "",
+    "doel": "hard in de grond duwen tijdens de strike",
     "url": "",
     "categorieen": [
       "loopscholing",
@@ -767,7 +768,7 @@ const EXERCISES = [
     "naam": "“trek je tenen naar je neus”",
     "omschrijving": "",
     "materiaal": [],
-    "doel": "",
+    "doel": "dorsiflex te voeten voor voorspanning",
     "url": "",
     "categorieen": [
       "loopscholing",
@@ -783,7 +784,7 @@ const EXERCISES = [
     "naam": "“houd de kop van de hammer gespannen”",
     "omschrijving": "",
     "materiaal": [],
-    "doel": "",
+    "doel": "dorsiflex te voeten voor voorspanning",
     "url": "",
     "categorieen": [
       "loopscholing",
@@ -799,7 +800,7 @@ const EXERCISES = [
     "naam": "“De vloer is lava”",
     "omschrijving": "",
     "materiaal": [],
-    "doel": "",
+    "doel": "Zo kort mogelijk op de grond)",
     "url": "",
     "categorieen": [
       "loopscholing",
@@ -815,7 +816,7 @@ const EXERCISES = [
     "naam": "“Je loopt over hete kolen”",
     "omschrijving": "",
     "materiaal": [],
-    "doel": "",
+    "doel": "Zo kort mogelijk op de grond)",
     "url": "",
     "categorieen": [
       "loopscholing",
@@ -831,7 +832,7 @@ const EXERCISES = [
     "naam": "“Loop door een smal steegje, bij elke afwijkende beweging raak je de muur”",
     "omschrijving": "",
     "materiaal": [],
-    "doel": "",
+    "doel": "bovenlichaam en armen recht naar voren",
     "url": "",
     "categorieen": [
       "loopscholing",
@@ -847,7 +848,7 @@ const EXERCISES = [
     "naam": "“Trek je voet direct weer naar voren.”",
     "omschrijving": "",
     "materiaal": [],
-    "doel": "",
+    "doel": "snellere back-side recovery",
     "url": "",
     "categorieen": [
       "loopscholing",
@@ -863,7 +864,7 @@ const EXERCISES = [
     "naam": "“Armen in 90 graden”/ “houd ze gebogen. Houd je handen bij je”",
     "omschrijving": "",
     "materiaal": [],
-    "doel": "",
+    "doel": "Arm houding in hoeken van 90 graden",
     "url": "",
     "categorieen": [
       "loopscholing",
@@ -871,6 +872,51 @@ const EXERCISES = [
     ],
     "onderdelen": [
       "loopscholing"
+    ],
+    "variatie": ""
+  },
+  {
+    "id": "kneeling-jumps",
+    "naam": "Kneeling jumps",
+    "omschrijving": "Op twee knieen zitten en omhoog springen",
+    "materiaal": [],
+    "doel": "Triple extention. Vanuit doep range explosief omhoog springen",
+    "url": "",
+    "categorieen": [
+      "explosiviteit"
+    ],
+    "onderdelen": [
+      "algemene_atletische_vorming"
+    ],
+    "variatie": ""
+  },
+  {
+    "id": "seated-jumps",
+    "naam": "Seated jumps",
+    "omschrijving": "Vanaf verhoging naar voor springen, door voeten op de grond te plaatsen en direct naar voor te springen",
+    "materiaal": [],
+    "doel": "Triple extention. Explosiviteit in accleratie houdingen, quad & hamstring kracht vergroten",
+    "url": "",
+    "categorieen": [
+      "explosiviteit"
+    ],
+    "onderdelen": [
+      "algemene_atletische_vorming"
+    ],
+    "variatie": ""
+  },
+  {
+    "id": "squat-sprongen",
+    "naam": "Squat sprongen",
+    "omschrijving": "Vanuit squat omhoog springen, houd laag vast voor iso.",
+    "materiaal": [],
+    "doel": "Triple extention. Explosiviteit in accleratie houdingen, quad & hamstring kracht vergroten",
+    "url": "",
+    "categorieen": [
+      "explosiviteit"
+    ],
+    "onderdelen": [
+      "algemene_atletische_vorming"
     ],
     "variatie": ""
   }
