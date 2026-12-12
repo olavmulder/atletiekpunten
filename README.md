@@ -4,12 +4,17 @@ https://olavmulder.github.io/atletiekpunten/
 
 ## Oefeningen
 
-Pagina: `exercises.html` (zoeken, filteren op type en onderdeel, detail per oefening).
+Pagina: `exercises.html` (zoeken, filteren op categorie, materiaal en onderdeel, detail per oefening).
 
-### Oefening toevoegen
-1. Open `exercisesData.js` en kopieer een bestaand blok in de lijst `EXERCISES`.
-2. Geef het een unieke `id` en vul `naam`, `categorie`, `onderdelen`, `doel`, `materiaal`, `variaties`, `coaching` en `resources` in.
-3. Foto's/schema's: zet het bestand in `img/oefeningen/` en verwijs ernaar met `{ type: "image", url: "img/oefeningen/naam.jpg", titel: "..." }`. Links en video's: `type: "link"` of `"video"` met een volledige URL.
-4. Commit en push; GitHub Pages werkt de site vanzelf bij.
+### Oefeningen bijwerken
+`exercise_database.xlsx` is de bron voor de oefeningenpagina. `exercisesData.js` wordt hieruit gegenereerd en moet niet rechtstreeks worden aangepast.
 
-Nieuwe categorie of onderdeel nodig? Voeg het toe aan `CATEGORIES` of `EVENT_GROUPS` bovenin `exercisesData.js`. Een directe link naar één oefening kan met `exercises.html#<id>`.
+1. Installeer de Python-dependency: `python3 -m pip install -r requirements.txt`.
+2. Bewerk de tabbladen `materials`, `categorie` en `onderdeel` voor ID/label-keuzelijsten.
+3. Bewerk de oefeningstabbladen. Op dit moment bevat `Loopscholing` de oefeningen; elke rij is één oefening.
+4. Genereer de webdata met `python3 generate_exercises.py`.
+5. Controleer de wijzigingen en commit zowel de Excel-bron als `exercisesData.js`. GitHub Pages werkt na push vanzelf bij.
+
+De oefeningstabbladen gebruiken de kolommen `Naam`, `Omschrijving`, `Materiaal`, `Doel / KPI`, `Link/URL`, `Catergorie`, `Onderdeel` en `Variatie`. Materiaal, categorie en onderdeel zijn ID's uit de overeenkomstige keuzelijsttabbladen. Meerdere ID's kunnen met puntkomma's worden gescheiden. De website toont de leesbare labels en biedt filters voor materiaal, categorie en onderdeel.
+
+Een ander Excel-bestand gebruiken kan met `python3 generate_exercises.py pad/naar/bestand.xlsx --output exercisesData.js`. De exporter-tests draaien met `python3 -m unittest discover -s tests`.

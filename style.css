@@ -265,6 +265,10 @@
   text-align: left;
 }
 
+.exercise-detail .exercise-text {
+  white-space: pre-line;
+}
+
 .exercise-detail ul,
 .exercise-detail ol {
   padding-left: 1.25rem;
